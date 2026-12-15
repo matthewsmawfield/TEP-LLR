@@ -5,76 +5,76 @@
     "n_raw": 26207,
     "n_outliers_removed": 762,
     "n_observations": 25445,
-    "observed_abs_eta": 0.00040611545725110945,
-    "required_amplitude_m": 0.005279500944264423,
-    "required_amplitude_cm": 0.5279500944264424,
+    "observed_abs_eta": 0.00038094616158064313,
+    "required_amplitude_m": 0.004952300100548361,
+    "required_amplitude_cm": 0.49523001005483613,
     "systematics": {
         "ephemeris": {
-            "known_amplitude_m": 0.003551881982746923,
-            "known_eta": 0.00027322169098053254,
-            "required_amplitude_m": 0.005279500944264423,
-            "ratio_required_to_known": 1.48639537290634,
+            "known_amplitude_m": 0.005343659394637594,
+            "known_eta": 0.0004110507226644303,
+            "required_amplitude_m": 0.004952300100548361,
+            "ratio_required_to_known": 0.9267619312559544,
             "monte_carlo": {
                 "n_mc": 2000,
-                "mean_abs_eta": 5.018601102987766e-05,
-                "std_abs_eta": 3.753400535755947e-05,
-                "max_abs_eta": 0.00020822084462942392,
+                "mean_abs_eta": 5.04467703404215e-05,
+                "std_abs_eta": 3.787607567698434e-05,
+                "max_abs_eta": 0.00020884014855707456,
                 "p_exceed_observed": 0.0,
                 "percentile_of_observed": 100.0
             }
         },
         "atmospheric": {
-            "known_amplitude_m": -0.0007998380028211011,
-            "known_eta": -6.152600021700777e-05,
-            "required_amplitude_m": 0.005279500944264423,
-            "ratio_required_to_known": 6.600712801396214,
+            "known_amplitude_m": -0.001076829495760669,
+            "known_eta": -8.283303813543606e-05,
+            "required_amplitude_m": 0.004952300100548361,
+            "ratio_required_to_known": 4.598964014307643,
             "monte_carlo": {
                 "n_mc": 2000,
-                "mean_abs_eta": 5.129684416949356e-05,
-                "std_abs_eta": 3.9589054004869644e-05,
-                "max_abs_eta": 0.00023606093555570662,
+                "mean_abs_eta": 5.190547807442595e-05,
+                "std_abs_eta": 3.9936009755600385e-05,
+                "max_abs_eta": 0.00024333785564433592,
                 "p_exceed_observed": 0.0,
                 "percentile_of_observed": 100.0
             }
         },
         "instrumental": {
-            "known_amplitude_m": 9.774929479535906e-05,
-            "known_eta": 7.519176522719928e-06,
-            "required_amplitude_m": 0.005279500944264423,
-            "ratio_required_to_known": 54.01062949167264,
+            "known_amplitude_m": 9.592148258442395e-05,
+            "known_eta": 7.378575583417227e-06,
+            "required_amplitude_m": 0.004952300100548361,
+            "ratio_required_to_known": 51.62868595353146,
             "monte_carlo": {
                 "n_mc": 2000,
-                "mean_abs_eta": 5.1562766246605464e-05,
-                "std_abs_eta": 3.91337726489264e-05,
-                "max_abs_eta": 0.00022482675762505757,
+                "mean_abs_eta": 5.189026082769503e-05,
+                "std_abs_eta": 3.944191529074921e-05,
+                "max_abs_eta": 0.00022240030719283314,
                 "p_exceed_observed": 0.0,
                 "percentile_of_observed": 100.0
             }
         },
         "tidal": {
-            "known_amplitude_m": -9.11793526730031e-05,
-            "known_eta": -7.013796359461777e-06,
-            "required_amplitude_m": 0.005279500944264423,
-            "ratio_required_to_known": 57.90237361300776,
+            "known_amplitude_m": 0.00018039814174197627,
+            "known_eta": 1.3876780133998175e-05,
+            "required_amplitude_m": 0.004952300100548361,
+            "ratio_required_to_known": 27.452057170475975,
             "monte_carlo": {
                 "n_mc": 2000,
-                "mean_abs_eta": 4.95075881803677e-05,
-                "std_abs_eta": 3.715906118894574e-05,
-                "max_abs_eta": 0.00021387315599725602,
+                "mean_abs_eta": 5.001352036331122e-05,
+                "std_abs_eta": 3.762666174666025e-05,
+                "max_abs_eta": 0.00021322759117704682,
                 "p_exceed_observed": 0.0,
                 "percentile_of_observed": 100.0
             }
         },
         "thermal": {
-            "known_amplitude_m": -0.0005561137860496165,
-            "known_eta": -4.277798354227819e-05,
-            "required_amplitude_m": 0.005279500944264423,
-            "ratio_required_to_known": 9.493562426796926,
+            "known_amplitude_m": 8.685067705989644e-05,
+            "known_eta": 6.680821312299726e-06,
+            "required_amplitude_m": 0.004952300100548361,
+            "ratio_required_to_known": 57.02085773186333,
             "monte_carlo": {
                 "n_mc": 2000,
-                "mean_abs_eta": 4.961780991366692e-05,
-                "std_abs_eta": 3.813339451306737e-05,
-                "max_abs_eta": 0.00026888578577337785,
+                "mean_abs_eta": 5.001373494084517e-05,
+                "std_abs_eta": 3.770378308112283e-05,
+                "max_abs_eta": 0.00026526586358262256,
                 "p_exceed_observed": 0.0,
                 "percentile_of_observed": 100.0
             }
@@ -82,163 +82,163 @@
     },
     "adversarial_pca": {
         "basis_n_terms": 82,
-        "basis_condition_number": 9.423701848848938e+19,
+        "basis_condition_number": 4.168222346310967e+22,
         "pca_n_components_used": 20,
         "pc_ranked_by_residual_correlation": true,
         "top_pc_residual_correlations": [
-            -0.03487617264994663,
-            -0.025431457840539667,
-            0.02176464822247687,
-            0.01957875046910325,
-            -0.015823145175141266
+            -0.04178031646655174,
+            -0.02397436085358578,
+            0.018898021883838184,
+            -0.017238107118235087,
+            0.014141650260393261
         ],
         "baseline_cosd_only": {
-            "eta": -0.00031772666444063755,
-            "eta_err": 6.051938437550738e-05,
-            "snr": 5.249998289295616,
-            "p_two_sided": 1.5210062276338476e-07,
+            "eta": -0.00028391625895292843,
+            "eta_err": 6.062193120934533e-05,
+            "snr": 4.683391856529318,
+            "p_two_sided": 2.8216635195033035e-06,
             "n_obs": 25445,
-            "amplitude_m": -0.004130446637728288
+            "amplitude_m": -0.0036909113663880695
         },
         "full_systematic": {
-            "eta": -0.00040611545725110945,
-            "eta_err": 6.57779989203431e-05,
-            "snr": 6.1740318026839605,
-            "p_two_sided": 6.657014939293049e-10,
+            "eta": -0.00038094616158064313,
+            "eta_err": 6.619820884869792e-05,
+            "snr": 5.754629440976728,
+            "p_two_sided": 8.683205043880093e-09,
             "n_obs": 25445,
-            "amplitude_m": -0.005279500944264423
+            "amplitude_m": -0.004952300100548361
         },
         "joint_cosd_plus_all_pcs": {
-            "eta": -0.00029268432604201455,
-            "eta_err": 9.918101872681452e-05,
-            "snr": 2.951011491908427,
-            "p_two_sided": 0.0031673513231866846,
+            "eta": -0.00027302570613026264,
+            "eta_err": 0.00010145907563025933,
+            "snr": 2.6909934319255218,
+            "p_two_sided": 0.007123959739100849,
             "n_obs": 25445,
-            "amplitude_m": -0.003804896238546189
+            "amplitude_m": -0.003549334179693414
         },
         "pca_by_n_components": {
             "1": {
-                "eta": -0.0002819329433073273,
-                "eta_err": 6.068179025891203e-05,
-                "snr": 4.646088095034758,
-                "p_two_sided": 3.382885868985497e-06,
+                "eta": -0.00023073429326879316,
+                "eta_err": 6.09098444525702e-05,
+                "snr": 3.788128098873464,
+                "p_two_sided": 0.00015178658841685788,
                 "n_obs": 25445,
-                "amplitude_m": -0.003665128262995255,
-                "absorption_fraction": 0.11265570422402416,
-                "survival_fraction": 0.8873442957759758,
-                "variance_explained_cumulative": 0.019603280004342936
+                "amplitude_m": -0.002999545812494311,
+                "absorption_fraction": 0.18731567498201118,
+                "survival_fraction": 0.8126843250179888,
+                "variance_explained_cumulative": 0.019696865325351573
             },
             "3": {
-                "eta": -0.0002216005705272834,
-                "eta_err": 6.663336830066598e-05,
-                "snr": 3.325669648386491,
-                "p_two_sided": 0.0008820640361846266,
+                "eta": -0.00019214392496839352,
+                "eta_err": 6.687223591263215e-05,
+                "snr": 2.8732989460592804,
+                "p_two_sided": 0.004062095378083663,
                 "n_obs": 25445,
-                "amplitude_m": -0.002880807416854684,
-                "absorption_fraction": 0.30254336406604576,
-                "survival_fraction": 0.6974566359339542,
-                "variance_explained_cumulative": 0.07137489832337239
+                "amplitude_m": -0.002497871024589116,
+                "absorption_fraction": 0.32323733175052227,
+                "survival_fraction": 0.6767626682494777,
+                "variance_explained_cumulative": 0.07138003636409221
             },
             "5": {
-                "eta": -0.000256590625695501,
-                "eta_err": 6.675587512052636e-05,
-                "snr": 3.843716006002946,
-                "p_two_sided": 0.00012118523664605974,
+                "eta": -0.0001586941291244726,
+                "eta_err": 6.840971720935e-05,
+                "snr": 2.319760051614171,
+                "p_two_sided": 0.020353861246574345,
                 "n_obs": 25445,
-                "amplitude_m": -0.003335678134041513,
-                "absorption_fraction": 0.19241708546170477,
-                "survival_fraction": 0.8075829145382952,
-                "variance_explained_cumulative": 0.12360814742393621
+                "amplitude_m": -0.002063023678618144,
+                "absorption_fraction": 0.44105304250721644,
+                "survival_fraction": 0.5589469574927836,
+                "variance_explained_cumulative": 0.12163443120204454
             },
             "10": {
-                "eta": -0.00019965078443663487,
-                "eta_err": 7.766655348266527e-05,
-                "snr": 2.570614704580599,
-                "p_two_sided": 0.01015182017180094,
+                "eta": -0.00028052716052452486,
+                "eta_err": 8.754990408072528e-05,
+                "snr": 3.2041972343666436,
+                "p_two_sided": 0.0013543965802751412,
                 "n_obs": 25445,
-                "amplitude_m": -0.0025954601976762534,
-                "absorption_fraction": 0.3716272293730115,
-                "survival_fraction": 0.6283727706269885,
-                "variance_explained_cumulative": 0.29148007336237414
+                "amplitude_m": -0.003646853086818823,
+                "absorption_fraction": 0.011936964937839134,
+                "survival_fraction": 0.9880630350621609,
+                "variance_explained_cumulative": 0.3076401527201377
             },
             "20": {
-                "eta": -0.00029268432604201455,
-                "eta_err": 9.918101872681452e-05,
-                "snr": 2.951011491908427,
-                "p_two_sided": 0.0031673513231866846,
+                "eta": -0.00027302570613026264,
+                "eta_err": 0.00010145907563025933,
+                "snr": 2.6909934319255218,
+                "p_two_sided": 0.007123959739100849,
                 "n_obs": 25445,
-                "amplitude_m": -0.003804896238546189,
-                "absorption_fraction": 0.07881723884493741,
-                "survival_fraction": 0.9211827611550626,
-                "variance_explained_cumulative": 0.5428249537161278
+                "amplitude_m": -0.003549334179693414,
+                "absorption_fraction": 0.03835832742664935,
+                "survival_fraction": 0.9616416725733506,
+                "variance_explained_cumulative": 0.5428451033255178
             }
         },
         "cosd_survives_rich_pc_basis": true
     },
     "adversarial_gp": {
         "method": "2D binned elongation x time GP (Step 060-style bin means)",
-        "n_valid_bins": 455,
-        "gp_train_n": 455,
-        "kernel": "0.1**2 * RBF(length_scale=[1.74, 1.09]) + WhiteKernel(noise_level=0.000107)",
-        "log_marginal_likelihood": 1087.564826737643,
+        "n_valid_bins": 448,
+        "gp_train_n": 448,
+        "kernel": "0.1**2 * RBF(length_scale=[1.99, 1.51]) + WhiteKernel(noise_level=0.000124)",
+        "log_marginal_likelihood": 1101.8797860438963,
         "baseline_cosd_only": {
-            "eta": -0.00031772666444063755,
-            "eta_err": 6.051938437550738e-05,
-            "snr": 5.249998289295616,
-            "p_two_sided": 1.5210062276338476e-07,
+            "eta": -0.00028391625895292843,
+            "eta_err": 6.062193120934533e-05,
+            "snr": 4.683391856529318,
+            "p_two_sided": 2.8216635195033035e-06,
             "n_obs": 25445,
-            "amplitude_m": -0.004130446637728288
+            "amplitude_m": -0.0036909113663880695
         },
         "cosd_after_gp_subtraction": {
-            "eta": 5.346778485999434e-05,
-            "eta_err": 5.880928942025865e-05,
-            "snr": 0.909172434951675,
-            "p_two_sided": 0.3632591121269253,
+            "eta": 1.6958963398034776e-08,
+            "eta_err": 5.8961622384175434e-05,
+            "snr": 0.0002876271498693759,
+            "p_two_sided": 0.9997705067410159,
             "n_obs": 25445,
-            "amplitude_m": 0.0006950812031799264
+            "amplitude_m": 2.204665241744521e-07
         },
         "joint_cosd_plus_gp_mean": {
-            "eta": 1.797968933818586e-05,
-            "eta_err": 5.941841991297435e-05,
-            "snr": 0.30259453826808835,
-            "p_two_sided": 0.7621988772853481,
+            "eta": -5.263932514233644e-06,
+            "eta_err": 5.941343474197214e-05,
+            "snr": 0.08859835384192966,
+            "p_two_sided": 0.92940111638561,
             "n_obs": 25445,
-            "amplitude_m": 0.00023373596139641617
+            "amplitude_m": -6.843112268503738e-05
         },
-        "absorption_fraction_gp_subtract": 0.8317176653897614,
-        "survival_fraction_gp_subtract": 0.16828233461023856,
+        "absorption_fraction_gp_subtract": 0.9999402677273201,
+        "survival_fraction_gp_subtract": 5.97322726798577e-05,
         "cosd_survives_gp_nuisance": false,
         "cross_validated_gp": {
-            "n_train_bins": 318,
-            "n_test_bins": 137,
-            "rmse_in_sample": 0.01766461467169896,
-            "rmse_out_of_sample": 0.025043879793913412,
-            "overfit_ratio": 1.417742773299041,
+            "n_train_bins": 313,
+            "n_test_bins": 135,
+            "rmse_in_sample": 0.01696923548888952,
+            "rmse_out_of_sample": 0.022114219155762525,
+            "overfit_ratio": 1.3031947827137909,
             "cosd_after_cv_gp_subtraction": {
-                "eta": 2.452982318813301e-05,
-                "eta_err": 5.893255131286204e-05,
-                "snr": 0.4162355547430605,
-                "p_two_sided": 0.6772376449959174,
+                "eta": 2.2047570136675038e-05,
+                "eta_err": 5.896438377585119e-05,
+                "snr": 0.3739133477674806,
+                "p_two_sided": 0.7084687855129388,
                 "n_obs": 25445,
-                "amplitude_m": 0.00031888770144572915
+                "amplitude_m": 0.0002866184117767755
             },
             "cosd_survives_cv_gp": false
         },
         "aic_comparison": {
-            "aic_cosd_only": -141803.27458708244,
-            "aic_gp_only": -143253.25540565944,
-            "aic_joint": -141762.52057536406,
+            "aic_cosd_only": -141797.65129163832,
+            "aic_gp_only": -143203.4686524461,
+            "aic_joint": -141766.53003818335,
             "preferred_model": "gp_only"
         },
         "time_only_gp": {
-            "kernel": "0.1**2 * RBF(length_scale=1.46) + WhiteKernel(noise_level=0.000232)",
+            "kernel": "0.1**2 * RBF(length_scale=1.57) + WhiteKernel(noise_level=0.000193)",
             "cosd_after_time_gp_subtraction": {
-                "eta": -0.00032607194583258027,
-                "eta_err": 5.928530431557575e-05,
-                "snr": 5.500046758584537,
-                "p_two_sided": 3.796905456709965e-08,
+                "eta": -0.000300736393346447,
+                "eta_err": 5.950238018906979e-05,
+                "snr": 5.054190981786816,
+                "p_two_sided": 4.3221894374667613e-07,
                 "n_obs": 25445,
-                "amplitude_m": -0.004238935295823544
+                "amplitude_m": -0.003909573113503811
             },
             "cosd_survives_time_gp": true
         }
@@ -247,9 +247,9 @@
         "min_cell_n": 80,
         "n_cells_total": 60,
         "n_cells_fitted": 26,
-        "n_cells_negative_eta": 13,
-        "n_cells_significant_05": 9,
-        "fraction_negative_eta": 0.5,
+        "n_cells_negative_eta": 15,
+        "n_cells_significant_05": 10,
+        "fraction_negative_eta": 0.5769230769230769,
         "cells": [
             {
                 "era": "pre_1990",
@@ -287,30 +287,30 @@
                 "era": "pre_1990",
                 "station": "Grasse",
                 "lunation_quartile": "Q0",
-                "n_obs": 454,
+                "n_obs": 445,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.0009639042266524984,
-                    "eta_err": 0.0023637020071701482,
-                    "snr": 0.4077943089816537,
-                    "p_two_sided": 0.6834246921014522,
-                    "n_obs": 454,
-                    "amplitude_m": -0.012530754946482479
+                    "eta": -0.0029030815779906524,
+                    "eta_err": 0.0024254336593563268,
+                    "snr": 1.1969329966176383,
+                    "p_two_sided": 0.23133267177289785,
+                    "n_obs": 445,
+                    "amplitude_m": -0.03774006051387848
                 }
             },
             {
                 "era": "pre_1990",
                 "station": "Grasse",
                 "lunation_quartile": "Q1",
-                "n_obs": 83,
+                "n_obs": 82,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.011048145371134771,
-                    "eta_err": 0.041093484464141454,
-                    "snr": 0.26885394400602564,
-                    "p_two_sided": 0.7880420797351273,
-                    "n_obs": 83,
-                    "amplitude_m": 0.14362588982475202
+                    "eta": 0.02334518200945603,
+                    "eta_err": 0.04345577851907206,
+                    "snr": 0.5372169779264269,
+                    "p_two_sided": 0.5911177450643139,
+                    "n_obs": 82,
+                    "amplitude_m": 0.30348736612292837
                 }
             },
             {
@@ -320,42 +320,42 @@
                 "n_obs": 549,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.0005100813841615933,
-                    "eta_err": 0.0025387732147509516,
-                    "snr": 0.20091648249551552,
-                    "p_two_sided": 0.8407638793405445,
+                    "eta": 0.0019466273196433682,
+                    "eta_err": 0.002478317118807531,
+                    "snr": 0.7854633714429609,
+                    "p_two_sided": 0.4321819379479308,
                     "n_obs": 549,
-                    "amplitude_m": 0.006631057994100713
+                    "amplitude_m": 0.025306155155363788
                 }
             },
             {
                 "era": "pre_1990",
                 "station": "Grasse",
                 "lunation_quartile": "Q3",
-                "n_obs": 196,
+                "n_obs": 206,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.06858094761847174,
-                    "eta_err": 0.02324370215432218,
-                    "snr": 2.9505173987836124,
-                    "p_two_sided": 0.0031724217618285255,
-                    "n_obs": 196,
-                    "amplitude_m": -0.8915523190401325
+                    "eta": -0.0853961840547574,
+                    "eta_err": 0.022724510274137393,
+                    "snr": 3.7578888620515714,
+                    "p_two_sided": 0.0001713529520490642,
+                    "n_obs": 206,
+                    "amplitude_m": -1.1101503927118463
                 }
             },
             {
                 "era": "pre_1990",
                 "station": "Haleakala",
                 "lunation_quartile": "Q0",
-                "n_obs": 237,
+                "n_obs": 252,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.012170025670557963,
-                    "eta_err": 0.006731930153706591,
-                    "snr": 1.8078062892344722,
-                    "p_two_sided": 0.0706366545908097,
-                    "n_obs": 237,
-                    "amplitude_m": -0.15821033371725352
+                    "eta": -0.01439083258646404,
+                    "eta_err": 0.006957532129475728,
+                    "snr": 2.0683817650653715,
+                    "p_two_sided": 0.0386041385310012,
+                    "n_obs": 252,
+                    "amplitude_m": -0.18708082362403253
                 }
             },
             {
@@ -373,27 +373,27 @@
                 "n_obs": 160,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.02917650812686951,
-                    "eta_err": 0.009158547204787627,
-                    "snr": 3.1857135716478595,
-                    "p_two_sided": 0.0014439748017895937,
+                    "eta": -0.03197059219536154,
+                    "eta_err": 0.008869845379421003,
+                    "snr": 3.6044136991989464,
+                    "p_two_sided": 0.0003128583822307185,
                     "n_obs": 160,
-                    "amplitude_m": -0.3792946056493037
+                    "amplitude_m": -0.4156176985397
                 }
             },
             {
                 "era": "pre_1990",
                 "station": "Haleakala",
                 "lunation_quartile": "Q3",
-                "n_obs": 227,
+                "n_obs": 212,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.019311396131749536,
-                    "eta_err": 0.01683621297320088,
-                    "snr": 1.1470154340817937,
-                    "p_two_sided": 0.2513752421636908,
-                    "n_obs": 227,
-                    "amplitude_m": 0.251048149712744
+                    "eta": 0.027488781167871935,
+                    "eta_err": 0.019130053462148303,
+                    "snr": 1.436942203128843,
+                    "p_two_sided": 0.15073441683453015,
+                    "n_obs": 212,
+                    "amplitude_m": 0.35735415518233515
                 }
             },
             {
@@ -440,7 +440,7 @@
                 "era": "pre_1990",
                 "station": "McDonald2",
                 "lunation_quartile": "Q1",
-                "n_obs": 3,
+                "n_obs": 2,
                 "sufficient_n": false,
                 "fit": null
             },
@@ -448,7 +448,7 @@
                 "era": "pre_1990",
                 "station": "McDonald2",
                 "lunation_quartile": "Q2",
-                "n_obs": 65,
+                "n_obs": 66,
                 "sufficient_n": false,
                 "fit": null
             },
@@ -496,60 +496,60 @@
                 "era": "era_1990s",
                 "station": "Grasse",
                 "lunation_quartile": "Q0",
-                "n_obs": 1515,
+                "n_obs": 1649,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.0029837984693883196,
-                    "eta_err": 0.0007624828207636643,
-                    "snr": 3.913266486974615,
-                    "p_two_sided": 9.105595162184343e-05,
-                    "n_obs": 1515,
-                    "amplitude_m": -0.03878938010204815
+                    "eta": -0.002681423149413693,
+                    "eta_err": 0.0007112028791334738,
+                    "snr": 3.7702647557905364,
+                    "p_two_sided": 0.00016307445549146315,
+                    "n_obs": 1649,
+                    "amplitude_m": -0.03485850094237801
                 }
             },
             {
                 "era": "era_1990s",
                 "station": "Grasse",
                 "lunation_quartile": "Q1",
-                "n_obs": 243,
+                "n_obs": 242,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.024934775263394562,
-                    "eta_err": 0.01794750058920624,
-                    "snr": 1.3893174227496903,
-                    "p_two_sided": 0.16473624819912658,
-                    "n_obs": 243,
-                    "amplitude_m": 0.3241520784241293
+                    "eta": 0.026177406666890765,
+                    "eta_err": 0.021409349639211466,
+                    "snr": 1.2227091017723652,
+                    "p_two_sided": 0.22143958801308994,
+                    "n_obs": 242,
+                    "amplitude_m": 0.34030628666957996
                 }
             },
             {
                 "era": "era_1990s",
                 "station": "Grasse",
                 "lunation_quartile": "Q2",
-                "n_obs": 2106,
+                "n_obs": 2110,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.00018846851897586734,
-                    "eta_err": 0.0008497876128491808,
-                    "snr": 0.22178308571004846,
-                    "p_two_sided": 0.824482747222981,
-                    "n_obs": 2106,
-                    "amplitude_m": -0.0024500907466862756
+                    "eta": -0.0009728378690108529,
+                    "eta_err": 0.0009122196630249332,
+                    "snr": 1.066451325752954,
+                    "p_two_sided": 0.2862196705782909,
+                    "n_obs": 2110,
+                    "amplitude_m": -0.012646892297141088
                 }
             },
             {
                 "era": "era_1990s",
                 "station": "Grasse",
                 "lunation_quartile": "Q3",
-                "n_obs": 1273,
+                "n_obs": 1136,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.0193333217334047,
-                    "eta_err": 0.0056824944876991265,
-                    "snr": 3.4022596546737467,
-                    "p_two_sided": 0.0006683110937628634,
-                    "n_obs": 1273,
-                    "amplitude_m": -0.25133318253426107
+                    "eta": -0.025737636514228165,
+                    "eta_err": 0.0063993726880096,
+                    "snr": 4.021899921917714,
+                    "p_two_sided": 5.773058736235903e-05,
+                    "n_obs": 1136,
+                    "amplitude_m": -0.33458927468496613
                 }
             },
             {
@@ -620,22 +620,22 @@
                 "era": "era_1990s",
                 "station": "McDonald2",
                 "lunation_quartile": "Q0",
-                "n_obs": 556,
+                "n_obs": 582,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.0005479706625553265,
-                    "eta_err": 0.0010983893249224828,
-                    "snr": 0.49888564111272543,
-                    "p_two_sided": 0.6178599501782858,
-                    "n_obs": 556,
-                    "amplitude_m": -0.007123618613219245
+                    "eta": -0.0007712635460877311,
+                    "eta_err": 0.0010670853217374337,
+                    "snr": 0.7227758927767425,
+                    "p_two_sided": 0.4698175803967457,
+                    "n_obs": 582,
+                    "amplitude_m": -0.010026426099140505
                 }
             },
             {
                 "era": "era_1990s",
                 "station": "McDonald2",
                 "lunation_quartile": "Q1",
-                "n_obs": 62,
+                "n_obs": 49,
                 "sufficient_n": false,
                 "fit": null
             },
@@ -643,150 +643,150 @@
                 "era": "era_1990s",
                 "station": "McDonald2",
                 "lunation_quartile": "Q2",
-                "n_obs": 1114,
+                "n_obs": 1124,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.0028059386649120018,
-                    "eta_err": 0.001055889522310637,
-                    "snr": 2.657416903590137,
-                    "p_two_sided": 0.007874199975382634,
-                    "n_obs": 1114,
-                    "amplitude_m": 0.036477202643856024
+                    "eta": 0.0023988853931255533,
+                    "eta_err": 0.0010709895690039133,
+                    "snr": 2.239877457776424,
+                    "p_two_sided": 0.025098879470104585,
+                    "n_obs": 1124,
+                    "amplitude_m": 0.031185510110632194
                 }
             },
             {
                 "era": "era_1990s",
                 "station": "McDonald2",
                 "lunation_quartile": "Q3",
-                "n_obs": 535,
+                "n_obs": 512,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.010410116072160506,
-                    "eta_err": 0.009805614796255272,
-                    "snr": 1.0616484828810622,
-                    "p_two_sided": 0.28839529493206206,
-                    "n_obs": 535,
-                    "amplitude_m": -0.13533150893808657
+                    "eta": -0.010793107975579733,
+                    "eta_err": 0.009602702903500624,
+                    "snr": 1.1239656255162442,
+                    "p_two_sided": 0.2610276089164918,
+                    "n_obs": 512,
+                    "amplitude_m": -0.14031040368253653
                 }
             },
             {
                 "era": "post_2000",
                 "station": "APO",
                 "lunation_quartile": "Q0",
-                "n_obs": 677,
+                "n_obs": 689,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.00013264851867595472,
-                    "eta_err": 0.00036720422728745317,
-                    "snr": 0.3612390839175046,
-                    "p_two_sided": 0.7179207272021975,
-                    "n_obs": 677,
-                    "amplitude_m": 0.0017244307427874113
+                    "eta": 0.0005871149203443793,
+                    "eta_err": 0.00045180587474469156,
+                    "snr": 1.299484918553015,
+                    "p_two_sided": 0.19377756584662054,
+                    "n_obs": 689,
+                    "amplitude_m": 0.00763249396447693
                 }
             },
             {
                 "era": "post_2000",
                 "station": "APO",
                 "lunation_quartile": "Q1",
-                "n_obs": 313,
+                "n_obs": 297,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.0032399209515274236,
-                    "eta_err": 0.01020018933701147,
-                    "snr": 0.31763341291826264,
-                    "p_two_sided": 0.7507630258546234,
-                    "n_obs": 313,
-                    "amplitude_m": 0.042118972369856504
+                    "eta": -0.007394688382334389,
+                    "eta_err": 0.01158840613486221,
+                    "snr": 0.6381109098419007,
+                    "p_two_sided": 0.5234014852254081,
+                    "n_obs": 297,
+                    "amplitude_m": -0.09613094897034706
                 }
             },
             {
                 "era": "post_2000",
                 "station": "APO",
                 "lunation_quartile": "Q2",
-                "n_obs": 942,
+                "n_obs": 950,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.002398369546554891,
-                    "eta_err": 0.0005807333538607363,
-                    "snr": 4.129898051507536,
-                    "p_two_sided": 3.62924133430198e-05,
-                    "n_obs": 942,
-                    "amplitude_m": -0.031178804105213585
+                    "eta": -0.00290515135428881,
+                    "eta_err": 0.0005501566859370982,
+                    "snr": 5.280589018636353,
+                    "p_two_sided": 1.2876924171401072e-07,
+                    "n_obs": 950,
+                    "amplitude_m": -0.03776696760575453
                 }
             },
             {
                 "era": "post_2000",
                 "station": "APO",
                 "lunation_quartile": "Q3",
-                "n_obs": 663,
+                "n_obs": 659,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.00027622520380273164,
-                    "eta_err": 0.0034957675949548743,
-                    "snr": 0.0790170388332973,
-                    "p_two_sided": 0.9370190704089936,
-                    "n_obs": 663,
-                    "amplitude_m": -0.0035909276494355113
+                    "eta": 0.0029883751037016325,
+                    "eta_err": 0.004269746727138882,
+                    "snr": 0.699895168185799,
+                    "p_two_sided": 0.48399277514084327,
+                    "n_obs": 659,
+                    "amplitude_m": 0.038848876348121224
                 }
             },
             {
                 "era": "post_2000",
                 "station": "Grasse",
                 "lunation_quartile": "Q0",
-                "n_obs": 4427,
+                "n_obs": 4570,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.001629566336017345,
-                    "eta_err": 0.00017292005617163054,
-                    "snr": 9.42381336263233,
+                    "eta": -0.0015164831445158076,
+                    "eta_err": 0.00016933187403273564,
+                    "snr": 8.955686300516804,
                     "p_two_sided": 0.0,
-                    "n_obs": 4427,
-                    "amplitude_m": -0.021184362368225487
+                    "n_obs": 4570,
+                    "amplitude_m": -0.019714280878705498
                 }
             },
             {
                 "era": "post_2000",
                 "station": "Grasse",
                 "lunation_quartile": "Q1",
-                "n_obs": 1449,
+                "n_obs": 1353,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.0053279003587260515,
-                    "eta_err": 0.0014770663768374503,
-                    "snr": 3.6070825538210607,
-                    "p_two_sided": 0.00030965916196845633,
-                    "n_obs": 1449,
-                    "amplitude_m": 0.06926270466343867
+                    "eta": 0.004159935079628807,
+                    "eta_err": 0.0015302797929526127,
+                    "snr": 2.7184146969636065,
+                    "p_two_sided": 0.006559556733767513,
+                    "n_obs": 1353,
+                    "amplitude_m": 0.05407915603517449
                 }
             },
             {
                 "era": "post_2000",
                 "station": "Grasse",
                 "lunation_quartile": "Q2",
-                "n_obs": 3845,
+                "n_obs": 3939,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 4.8893783235402934e-05,
-                    "eta_err": 0.00019474890917376875,
-                    "snr": 0.25106062695209475,
-                    "p_two_sided": 0.8017672362694952,
-                    "n_obs": 3845,
-                    "amplitude_m": 0.0006356191820602381
+                    "eta": -7.080286726770289e-05,
+                    "eta_err": 0.00019398158656312424,
+                    "snr": 0.3649978769745894,
+                    "p_two_sided": 0.7151129910151082,
+                    "n_obs": 3939,
+                    "amplitude_m": -0.0009204372744801375
                 }
             },
             {
                 "era": "post_2000",
                 "station": "Grasse",
                 "lunation_quartile": "Q3",
-                "n_obs": 2602,
+                "n_obs": 2461,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.00019406101130261028,
-                    "eta_err": 0.0016248457869280429,
-                    "snr": 0.11943349508232708,
-                    "p_two_sided": 0.9049319259643005,
-                    "n_obs": 2602,
-                    "amplitude_m": 0.0025227931469339335
+                    "eta": -0.0007191103070718917,
+                    "eta_err": 0.001554423895543834,
+                    "snr": 0.4626217527493054,
+                    "p_two_sided": 0.6436355137414629,
+                    "n_obs": 2461,
+                    "amplitude_m": -0.009348433991934591
                 }
             },
             {
@@ -825,15 +825,15 @@
                 "era": "post_2000",
                 "station": "Matera",
                 "lunation_quartile": "Q0",
-                "n_obs": 252,
+                "n_obs": 256,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": -0.002491931074135856,
-                    "eta_err": 0.0020230308857579534,
-                    "snr": 1.2317810329436585,
-                    "p_two_sided": 0.21803089030254608,
-                    "n_obs": 252,
-                    "amplitude_m": -0.03239510396376613
+                    "eta": -0.000440808274243548,
+                    "eta_err": 0.001955615908176962,
+                    "snr": 0.22540636553446344,
+                    "p_two_sided": 0.8216631600786337,
+                    "n_obs": 256,
+                    "amplitude_m": -0.005730507565166124
                 }
             },
             {
@@ -856,7 +856,7 @@
                 "era": "post_2000",
                 "station": "Matera",
                 "lunation_quartile": "Q3",
-                "n_obs": 42,
+                "n_obs": 38,
                 "sufficient_n": false,
                 "fit": null
             },
@@ -864,22 +864,22 @@
                 "era": "post_2000",
                 "station": "McDonald2",
                 "lunation_quartile": "Q0",
-                "n_obs": 172,
+                "n_obs": 176,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.0012094925108744358,
-                    "eta_err": 0.0020114837971374863,
-                    "snr": 0.6012936880702928,
-                    "p_two_sided": 0.5476443928835417,
-                    "n_obs": 172,
-                    "amplitude_m": 0.015723402641367665
+                    "eta": 0.0012312089091676356,
+                    "eta_err": 0.0019073917696302704,
+                    "snr": 0.6454934580148124,
+                    "p_two_sided": 0.5186074563937693,
+                    "n_obs": 176,
+                    "amplitude_m": 0.016005715819179263
                 }
             },
             {
                 "era": "post_2000",
                 "station": "McDonald2",
                 "lunation_quartile": "Q1",
-                "n_obs": 22,
+                "n_obs": 19,
                 "sufficient_n": false,
                 "fit": null
             },
@@ -887,30 +887,30 @@
                 "era": "post_2000",
                 "station": "McDonald2",
                 "lunation_quartile": "Q2",
-                "n_obs": 395,
+                "n_obs": 398,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.0016757186357845661,
-                    "eta_err": 0.0023738340664321254,
-                    "snr": 0.7059122874174489,
-                    "p_two_sided": 0.48024268577462825,
-                    "n_obs": 395,
-                    "amplitude_m": 0.02178434226519936
+                    "eta": 0.0019284090760795182,
+                    "eta_err": 0.0023225713129940533,
+                    "snr": 0.8302905772109895,
+                    "p_two_sided": 0.4063745143200941,
+                    "n_obs": 398,
+                    "amplitude_m": 0.025069317989033738
                 }
             },
             {
                 "era": "post_2000",
                 "station": "McDonald2",
                 "lunation_quartile": "Q3",
-                "n_obs": 153,
+                "n_obs": 149,
                 "sufficient_n": true,
                 "fit": {
-                    "eta": 0.1104962213555559,
-                    "eta_err": 0.03393479703211913,
-                    "snr": 3.256133262001589,
-                    "p_two_sided": 0.0011294072929193266,
-                    "n_obs": 153,
-                    "amplitude_m": 1.4364508776222267
+                    "eta": 0.09280289874348314,
+                    "eta_err": 0.0312965661111362,
+                    "snr": 2.965274158638805,
+                    "p_two_sided": 0.003024132952001324,
+                    "n_obs": 149,
+                    "amplitude_m": 1.2064376836652808
                 }
             }
         ],
@@ -918,83 +918,83 @@
             "pooled_full_systematic": {
                 "claim": "Primary pooled synodic coefficient (full systematic)",
                 "source_cell": "all_data",
-                "eta": -0.0004768429542390225,
-                "eta_err": 0.0003272624868948589,
-                "snr": 1.457065729602611,
-                "p_two_sided": 0.14509823720374637
+                "eta": -0.00040665928937572637,
+                "eta_err": 0.0003274886311327631,
+                "snr": 1.2417508600805982,
+                "p_two_sided": 0.21432849835554846
             },
             "per_era_pooled": {
                 "pre_1990": {
-                    "eta": -0.00014011318882860212,
-                    "eta_err": 0.0005616364924497084,
-                    "snr": 0.24947308572750643,
-                    "p_two_sided": 0.8029948573539005,
+                    "eta": 2.5015556823923023e-05,
+                    "eta_err": 0.000559903646071049,
+                    "snr": 0.04467832456434597,
+                    "p_two_sided": 0.9643637109341552,
                     "n_obs": 1995,
-                    "amplitude_m": -0.0018214714547718277
+                    "amplitude_m": 0.0003252022387109993
                 },
                 "era_1990s": {
-                    "eta": -0.0013543568414854797,
-                    "eta_err": 0.000217615686455942,
-                    "snr": 6.223617715902479,
-                    "p_two_sided": 4.858200508550681e-10,
+                    "eta": -0.0013144560915179882,
+                    "eta_err": 0.00021614774495933752,
+                    "snr": 6.081285242024006,
+                    "p_two_sided": 1.1922298703836987e-09,
                     "n_obs": 7445,
-                    "amplitude_m": -0.017606638939311237
+                    "amplitude_m": -0.017087929189733845
                 },
                 "post_2000": {
-                    "eta": -0.0004066054375439316,
-                    "eta_err": 4.577639637428554e-05,
-                    "snr": 8.882425654902322,
+                    "eta": -0.00041134429792519077,
+                    "eta_err": 4.614312967270926e-05,
+                    "snr": 8.914529656805549,
                     "p_two_sided": 0.0,
                     "n_obs": 16005,
-                    "amplitude_m": -0.00528587068807111
+                    "amplitude_m": -0.00534747587302748
                 }
             },
             "per_station_pooled": {
                 "APO": {
-                    "eta": -7.988255319498363e-05,
-                    "eta_err": 0.00010296614301930689,
-                    "snr": 0.7758137855081653,
-                    "p_two_sided": 0.43785894316355867,
+                    "eta": -6.92843568662221e-05,
+                    "eta_err": 0.00010546747378616846,
+                    "snr": 0.6569262956529486,
+                    "p_two_sided": 0.5112283092542627,
                     "n_obs": 2595,
-                    "amplitude_m": -0.0010384731915347872
+                    "amplitude_m": -0.0009006966392608873
                 },
                 "Grasse": {
-                    "eta": -0.0004799123114837171,
-                    "eta_err": 7.044747070248388e-05,
-                    "snr": 6.812342681691141,
-                    "p_two_sided": 9.602096895378054e-12,
+                    "eta": -0.00044161259472441243,
+                    "eta_err": 7.083694248894675e-05,
+                    "snr": 6.234213098530061,
+                    "p_two_sided": 4.54054571719098e-10,
                     "n_obs": 18742,
-                    "amplitude_m": -0.006238860049288322
+                    "amplitude_m": -0.0057409637314173615
                 },
                 "Haleakala": {
-                    "eta": -0.0004747375221657033,
-                    "eta_err": 0.002923427335247813,
-                    "snr": 0.1623907378992407,
-                    "p_two_sided": 0.8709981641188689,
+                    "eta": -0.0032672794746142226,
+                    "eta_err": 0.002873010841978639,
+                    "snr": 1.137231863825495,
+                    "p_two_sided": 0.2554413698621114,
                     "n_obs": 666,
-                    "amplitude_m": -0.006171587788154143
+                    "amplitude_m": -0.04247463316998489
                 },
                 "Matera": {
-                    "eta": 0.0005987505462615628,
-                    "eta_err": 0.0009034972661782234,
-                    "snr": 0.6627032185656371,
-                    "p_two_sided": 0.5075206480368046,
+                    "eta": 0.0010394179704717394,
+                    "eta_err": 0.0008994137416111708,
+                    "snr": 1.1556616520109768,
+                    "p_two_sided": 0.24781957955805334,
                     "n_obs": 345,
-                    "amplitude_m": 0.007783757101400317
+                    "amplitude_m": 0.013512433616132611
                 },
                 "McDonald2": {
-                    "eta": -0.0005467804098727859,
-                    "eta_err": 0.00045100489061779123,
-                    "snr": 1.2123602675877867,
-                    "p_two_sided": 0.2253745031679033,
+                    "eta": -0.0007007066728299672,
+                    "eta_err": 0.0004551693895257867,
+                    "snr": 1.5394415550658864,
+                    "p_two_sided": 0.12369653575318518,
                     "n_obs": 3097,
-                    "amplitude_m": -0.007108145328346216
+                    "amplitude_m": -0.009109186746789575
                 }
             }
         },
         "pooled_interaction_model": {
-            "eta_cosD": -0.0004768429542390225,
-            "eta_cosD_err": 0.0003272624868948589,
+            "eta_cosD": -0.00040665928937572637,
+            "eta_cosD_err": 0.0003274886311327631,
             "interaction_term_names": [
                 "cosD",
                 "cosD_x_era_1990s",
@@ -1011,210 +1011,210 @@
             {
                 "name": "Grid pre_1990 / Grasse / lunation Q0",
                 "category": "interaction_grid",
-                "sigma": 0.4077943089816537,
-                "p": 0.6834246921014522,
-                "n_obs": 454,
-                "eta": -0.0009639042266524984
+                "sigma": 1.1969329966176383,
+                "p": 0.23133267177289785,
+                "n_obs": 445,
+                "eta": -0.0029030815779906524
             },
             {
                 "name": "Grid pre_1990 / Grasse / lunation Q1",
                 "category": "interaction_grid",
-                "sigma": 0.26885394400602564,
-                "p": 0.7880420797351273,
-                "n_obs": 83,
-                "eta": 0.011048145371134771
+                "sigma": 0.5372169779264269,
+                "p": 0.5911177450643139,
+                "n_obs": 82,
+                "eta": 0.02334518200945603
             },
             {
                 "name": "Grid pre_1990 / Grasse / lunation Q2",
                 "category": "interaction_grid",
-                "sigma": 0.20091648249551552,
-                "p": 0.8407638793405445,
+                "sigma": 0.7854633714429609,
+                "p": 0.4321819379479308,
                 "n_obs": 549,
-                "eta": 0.0005100813841615933
+                "eta": 0.0019466273196433682
             },
             {
                 "name": "Grid pre_1990 / Grasse / lunation Q3",
                 "category": "interaction_grid",
-                "sigma": 2.9505173987836124,
-                "p": 0.0031724217618285255,
-                "n_obs": 196,
-                "eta": -0.06858094761847174
+                "sigma": 3.7578888620515714,
+                "p": 0.0001713529520490642,
+                "n_obs": 206,
+                "eta": -0.0853961840547574
             },
             {
                 "name": "Grid pre_1990 / Haleakala / lunation Q0",
                 "category": "interaction_grid",
-                "sigma": 1.8078062892344722,
-                "p": 0.0706366545908097,
-                "n_obs": 237,
-                "eta": -0.012170025670557963
+                "sigma": 2.0683817650653715,
+                "p": 0.0386041385310012,
+                "n_obs": 252,
+                "eta": -0.01439083258646404
             },
             {
                 "name": "Grid pre_1990 / Haleakala / lunation Q2",
                 "category": "interaction_grid",
-                "sigma": 3.1857135716478595,
-                "p": 0.0014439748017895937,
+                "sigma": 3.6044136991989464,
+                "p": 0.0003128583822307185,
                 "n_obs": 160,
-                "eta": -0.02917650812686951
+                "eta": -0.03197059219536154
             },
             {
                 "name": "Grid pre_1990 / Haleakala / lunation Q3",
                 "category": "interaction_grid",
-                "sigma": 1.1470154340817937,
-                "p": 0.2513752421636908,
-                "n_obs": 227,
-                "eta": 0.019311396131749536
+                "sigma": 1.436942203128843,
+                "p": 0.15073441683453015,
+                "n_obs": 212,
+                "eta": 0.027488781167871935
             },
             {
                 "name": "Grid era_1990s / Grasse / lunation Q0",
                 "category": "interaction_grid",
-                "sigma": 3.913266486974615,
-                "p": 9.105595162184343e-05,
-                "n_obs": 1515,
-                "eta": -0.0029837984693883196
+                "sigma": 3.7702647557905364,
+                "p": 0.00016307445549146315,
+                "n_obs": 1649,
+                "eta": -0.002681423149413693
             },
             {
                 "name": "Grid era_1990s / Grasse / lunation Q1",
                 "category": "interaction_grid",
-                "sigma": 1.3893174227496903,
-                "p": 0.16473624819912658,
-                "n_obs": 243,
-                "eta": 0.024934775263394562
+                "sigma": 1.2227091017723652,
+                "p": 0.22143958801308994,
+                "n_obs": 242,
+                "eta": 0.026177406666890765
             },
             {
                 "name": "Grid era_1990s / Grasse / lunation Q2",
                 "category": "interaction_grid",
-                "sigma": 0.22178308571004846,
-                "p": 0.824482747222981,
-                "n_obs": 2106,
-                "eta": -0.00018846851897586734
+                "sigma": 1.066451325752954,
+                "p": 0.2862196705782909,
+                "n_obs": 2110,
+                "eta": -0.0009728378690108529
             },
             {
                 "name": "Grid era_1990s / Grasse / lunation Q3",
                 "category": "interaction_grid",
-                "sigma": 3.4022596546737467,
-                "p": 0.0006683110937628634,
-                "n_obs": 1273,
-                "eta": -0.0193333217334047
+                "sigma": 4.021899921917714,
+                "p": 5.773058736235903e-05,
+                "n_obs": 1136,
+                "eta": -0.025737636514228165
             },
             {
                 "name": "Grid era_1990s / McDonald2 / lunation Q0",
                 "category": "interaction_grid",
-                "sigma": 0.49888564111272543,
-                "p": 0.6178599501782858,
-                "n_obs": 556,
-                "eta": -0.0005479706625553265
+                "sigma": 0.7227758927767425,
+                "p": 0.4698175803967457,
+                "n_obs": 582,
+                "eta": -0.0007712635460877311
             },
             {
                 "name": "Grid era_1990s / McDonald2 / lunation Q2",
                 "category": "interaction_grid",
-                "sigma": 2.657416903590137,
-                "p": 0.007874199975382634,
-                "n_obs": 1114,
-                "eta": 0.0028059386649120018
+                "sigma": 2.239877457776424,
+                "p": 0.025098879470104585,
+                "n_obs": 1124,
+                "eta": 0.0023988853931255533
             },
             {
                 "name": "Grid era_1990s / McDonald2 / lunation Q3",
                 "category": "interaction_grid",
-                "sigma": 1.0616484828810622,
-                "p": 0.28839529493206206,
-                "n_obs": 535,
-                "eta": -0.010410116072160506
+                "sigma": 1.1239656255162442,
+                "p": 0.2610276089164918,
+                "n_obs": 512,
+                "eta": -0.010793107975579733
             },
             {
                 "name": "Grid post_2000 / APO / lunation Q0",
                 "category": "interaction_grid",
-                "sigma": 0.3612390839175046,
-                "p": 0.7179207272021975,
-                "n_obs": 677,
-                "eta": 0.00013264851867595472
+                "sigma": 1.299484918553015,
+                "p": 0.19377756584662054,
+                "n_obs": 689,
+                "eta": 0.0005871149203443793
             },
             {
                 "name": "Grid post_2000 / APO / lunation Q1",
                 "category": "interaction_grid",
-                "sigma": 0.31763341291826264,
-                "p": 0.7507630258546234,
-                "n_obs": 313,
-                "eta": 0.0032399209515274236
+                "sigma": 0.6381109098419007,
+                "p": 0.5234014852254081,
+                "n_obs": 297,
+                "eta": -0.007394688382334389
             },
             {
                 "name": "Grid post_2000 / APO / lunation Q2",
                 "category": "interaction_grid",
-                "sigma": 4.129898051507536,
-                "p": 3.62924133430198e-05,
-                "n_obs": 942,
-                "eta": -0.002398369546554891
+                "sigma": 5.280589018636353,
+                "p": 1.2876924171401072e-07,
+                "n_obs": 950,
+                "eta": -0.00290515135428881
             },
             {
                 "name": "Grid post_2000 / APO / lunation Q3",
                 "category": "interaction_grid",
-                "sigma": 0.0790170388332973,
-                "p": 0.9370190704089936,
-                "n_obs": 663,
-                "eta": -0.00027622520380273164
+                "sigma": 0.699895168185799,
+                "p": 0.48399277514084327,
+                "n_obs": 659,
+                "eta": 0.0029883751037016325
             },
             {
                 "name": "Grid post_2000 / Grasse / lunation Q0",
                 "category": "interaction_grid",
-                "sigma": 9.42381336263233,
+                "sigma": 8.955686300516804,
                 "p": 0.0,
-                "n_obs": 4427,
-                "eta": -0.001629566336017345
+                "n_obs": 4570,
+                "eta": -0.0015164831445158076
             },
             {
                 "name": "Grid post_2000 / Grasse / lunation Q1",
                 "category": "interaction_grid",
-                "sigma": 3.6070825538210607,
-                "p": 0.00030965916196845633,
-                "n_obs": 1449,
-                "eta": 0.0053279003587260515
+                "sigma": 2.7184146969636065,
+                "p": 0.006559556733767513,
+                "n_obs": 1353,
+                "eta": 0.004159935079628807
             },
             {
                 "name": "Grid post_2000 / Grasse / lunation Q2",
                 "category": "interaction_grid",
-                "sigma": 0.25106062695209475,
-                "p": 0.8017672362694952,
-                "n_obs": 3845,
-                "eta": 4.8893783235402934e-05
+                "sigma": 0.3649978769745894,
+                "p": 0.7151129910151082,
+                "n_obs": 3939,
+                "eta": -7.080286726770289e-05
             },
             {
                 "name": "Grid post_2000 / Grasse / lunation Q3",
                 "category": "interaction_grid",
-                "sigma": 0.11943349508232708,
-                "p": 0.9049319259643005,
-                "n_obs": 2602,
-                "eta": 0.00019406101130261028
+                "sigma": 0.4626217527493054,
+                "p": 0.6436355137414629,
+                "n_obs": 2461,
+                "eta": -0.0007191103070718917
             },
             {
                 "name": "Grid post_2000 / Matera / lunation Q0",
                 "category": "interaction_grid",
-                "sigma": 1.2317810329436585,
-                "p": 0.21803089030254608,
-                "n_obs": 252,
-                "eta": -0.002491931074135856
+                "sigma": 0.22540636553446344,
+                "p": 0.8216631600786337,
+                "n_obs": 256,
+                "eta": -0.000440808274243548
             },
             {
                 "name": "Grid post_2000 / McDonald2 / lunation Q0",
                 "category": "interaction_grid",
-                "sigma": 0.6012936880702928,
-                "p": 0.5476443928835417,
-                "n_obs": 172,
-                "eta": 0.0012094925108744358
+                "sigma": 0.6454934580148124,
+                "p": 0.5186074563937693,
+                "n_obs": 176,
+                "eta": 0.0012312089091676356
             },
             {
                 "name": "Grid post_2000 / McDonald2 / lunation Q2",
                 "category": "interaction_grid",
-                "sigma": 0.7059122874174489,
-                "p": 0.48024268577462825,
-                "n_obs": 395,
-                "eta": 0.0016757186357845661
+                "sigma": 0.8302905772109895,
+                "p": 0.4063745143200941,
+                "n_obs": 398,
+                "eta": 0.0019284090760795182
             },
             {
                 "name": "Grid post_2000 / McDonald2 / lunation Q3",
                 "category": "interaction_grid",
-                "sigma": 3.256133262001589,
-                "p": 0.0011294072929193266,
-                "n_obs": 153,
-                "eta": 0.1104962213555559
+                "sigma": 2.965274158638805,
+                "p": 0.003024132952001324,
+                "n_obs": 149,
+                "eta": 0.09280289874348314
             }
         ]
     },
@@ -1239,20 +1239,20 @@
                     2019
                 ],
                 "train_eta_cosd_only": {
-                    "eta": -0.00031486090538162886,
-                    "eta_err": 7.715815468718421e-05,
-                    "snr": 4.080721041841175,
-                    "p_two_sided": 4.4896211121692176e-05,
+                    "eta": -0.000273556568935699,
+                    "eta_err": 7.711326256594414e-05,
+                    "snr": 3.5474645973092436,
+                    "p_two_sided": 0.00038895802240923594,
                     "n_obs": 18943,
-                    "amplitude_m": -0.004093191769961175
+                    "amplitude_m": -0.003556235396164087
                 },
                 "blind_test_eta": {
-                    "eta": -0.0005344503899441758,
-                    "eta_err": 7.883540310187406e-05,
-                    "snr": 6.779319555879469,
-                    "p_two_sided": 1.2074341526613352e-11,
+                    "eta": -0.0005573695621638164,
+                    "eta_err": 7.95356474699915e-05,
+                    "snr": 7.007795622385672,
+                    "p_two_sided": 2.4209523274976164e-12,
                     "n_obs": 6502,
-                    "amplitude_m": -0.006947855069274286
+                    "amplitude_m": -0.007245804308129614
                 }
             },
             {
@@ -1271,20 +1271,20 @@
                     2018
                 ],
                 "train_eta_cosd_only": {
-                    "eta": -0.0002706043659741393,
-                    "eta_err": 7.867016095729813e-05,
-                    "snr": 3.4397332188124334,
-                    "p_two_sided": 0.0005822878550298949,
+                    "eta": -0.00018941087597775267,
+                    "eta_err": 7.888642441621858e-05,
+                    "snr": 2.401057943485786,
+                    "p_two_sided": 0.016347747668135515,
                     "n_obs": 18834,
-                    "amplitude_m": -0.0035178567576638112
+                    "amplitude_m": -0.0024623413877107848
                 },
                 "blind_test_eta": {
-                    "eta": -0.0003433288405136204,
-                    "eta_err": 8.584940423594982e-05,
-                    "snr": 3.9991988712002025,
-                    "p_two_sided": 6.35572580796051e-05,
+                    "eta": -0.00038971855396496927,
+                    "eta_err": 8.582948205196952e-05,
+                    "snr": 4.540614071619304,
+                    "p_two_sided": 5.609062128542064e-06,
                     "n_obs": 6611,
-                    "amplitude_m": -0.0044632749266770655
+                    "amplitude_m": -0.005066341201544601
                 }
             },
             {
@@ -1303,20 +1303,20 @@
                     2017
                 ],
                 "train_eta_cosd_only": {
-                    "eta": -0.00030467943191893543,
-                    "eta_err": 6.644869759371523e-05,
-                    "snr": 4.585182899773678,
-                    "p_two_sided": 4.535891958923344e-06,
+                    "eta": -0.00026732120289535037,
+                    "eta_err": 6.65189543545266e-05,
+                    "snr": 4.018722264793977,
+                    "p_two_sided": 5.851459527472791e-05,
                     "n_obs": 21778,
-                    "amplitude_m": -0.003960832614946161
+                    "amplitude_m": -0.0034751756376395545
                 },
                 "blind_test_eta": {
-                    "eta": -0.0003310389513454333,
-                    "eta_err": 0.00014373465510355188,
-                    "snr": 2.303125513516141,
-                    "p_two_sided": 0.021271782190011468,
+                    "eta": -0.00034517335150835476,
+                    "eta_err": 0.00014452288766451788,
+                    "snr": 2.3883646188250016,
+                    "p_two_sided": 0.016923542204380082,
                     "n_obs": 3667,
-                    "amplitude_m": -0.004303506367490633
+                    "amplitude_m": -0.004487253569608612
                 }
             },
             {
@@ -1335,20 +1335,20 @@
                     1999
                 ],
                 "train_eta_cosd_only": {
-                    "eta": -0.0002757568374758241,
-                    "eta_err": 5.835393550344272e-05,
-                    "snr": 4.725591086475311,
-                    "p_two_sided": 2.294469556574086e-06,
+                    "eta": -0.00028553611610800296,
+                    "eta_err": 5.8514422270959237e-05,
+                    "snr": 4.879756221223341,
+                    "p_two_sided": 1.0621704942259669e-06,
                     "n_obs": 20030,
-                    "amplitude_m": -0.003584838887185713
+                    "amplitude_m": -0.0037119695094040388
                 },
                 "blind_test_eta": {
-                    "eta": -0.0007637889070149969,
-                    "eta_err": 0.00021510070318830598,
-                    "snr": 3.5508433756553175,
-                    "p_two_sided": 0.00038399886107476355,
+                    "eta": -0.00047234828654249436,
+                    "eta_err": 0.00021430383112827726,
+                    "snr": 2.2041056571674527,
+                    "p_two_sided": 0.02751691439939563,
                     "n_obs": 5415,
-                    "amplitude_m": -0.00992925579119496
+                    "amplitude_m": -0.006140527725052427
                 }
             },
             {
@@ -1367,74 +1367,74 @@
                     2014
                 ],
                 "train_eta_cosd_only": {
-                    "eta": -0.0004044777122385396,
-                    "eta_err": 6.0450638071289346e-05,
-                    "snr": 6.6910412386638445,
-                    "p_two_sided": 2.2158719303888574e-11,
+                    "eta": -0.00037409990816466464,
+                    "eta_err": 6.060726695933394e-05,
+                    "snr": 6.172525621649908,
+                    "p_two_sided": 6.720763945367025e-10,
                     "n_obs": 22195,
-                    "amplitude_m": -0.005258210259101015
+                    "amplitude_m": -0.004863298806140641
                 },
                 "blind_test_eta": {
-                    "eta": 0.0005184081074114251,
-                    "eta_err": 0.0002504874246392124,
-                    "snr": 2.069597338701175,
-                    "p_two_sided": 0.03849006749934847,
+                    "eta": 0.0005238067161847523,
+                    "eta_err": 0.0002498741506860625,
+                    "snr": 2.0962821274092245,
+                    "p_two_sided": 0.03605717123875096,
                     "n_obs": 3250,
-                    "amplitude_m": 0.006739305396348525
+                    "amplitude_m": 0.006809487310401779
                 }
             }
         ],
         "fold_etas": [
-            -0.0005344503899441758,
-            -0.0003433288405136204,
-            -0.0003310389513454333,
-            -0.0007637889070149969,
-            0.0005184081074114251
+            -0.0005573695621638164,
+            -0.00038971855396496927,
+            -0.00034517335150835476,
+            -0.00047234828654249436,
+            0.0005238067161847523
         ],
         "fold_errs": [
-            7.883540310187406e-05,
-            8.584940423594982e-05,
-            0.00014373465510355188,
-            0.00021510070318830598,
-            0.0002504874246392124
+            7.95356474699915e-05,
+            8.582948205196952e-05,
+            0.00014452288766451788,
+            0.00021430383112827726,
+            0.0002498741506860625
         ],
         "fold_snrs": [
-            6.779319555879469,
-            3.9991988712002025,
-            2.303125513516141,
-            3.5508433756553175,
-            2.069597338701175
+            7.007795622385672,
+            4.540614071619304,
+            2.3883646188250016,
+            2.2041056571674527,
+            2.0962821274092245
         ],
         "n_folds_negative_eta": 4,
         "n_folds_positive_eta": 1,
         "disjoint_inverse_variance_combined": {
-            "eta": -0.0004100148539085962,
-            "eta_err": 5.112846703864196e-05,
-            "snr": 8.019306614428993,
-            "p_two_sided": 1.1102230246251565e-15
+            "eta": -0.000420121233518343,
+            "eta_err": 5.1333174954681023e-05,
+            "snr": 8.184205124449107,
+            "p_two_sided": 2.220446049250313e-16
         },
         "concatenated_out_of_sample": {
-            "eta": -0.0003679334566584792,
-            "eta_err": 6.100032237445621e-05,
-            "snr": 6.031664134492357,
-            "p_two_sided": 1.6227978960614564e-09,
+            "eta": -0.0003465198704697238,
+            "eta_err": 6.108327511468776e-05,
+            "snr": 5.672909152613553,
+            "p_two_sided": 1.4039269080612371e-08,
             "n_obs": 25445
         },
         "inverse_variance_combined": {
-            "eta": -0.0003679334566584792,
-            "eta_err": 6.100032237445621e-05,
-            "snr": 6.031664134492357,
-            "p_two_sided": 1.6227978960614564e-09
+            "eta": -0.0003465198704697238,
+            "eta_err": 6.108327511468776e-05,
+            "snr": 5.672909152613553,
+            "p_two_sided": 1.4039269080612371e-08
         },
         "all_splits_negative_eta": false,
         "cell_tests_for_step_042": [
             {
                 "name": "Blind 5-fold year cross-validation (concatenated out-of-sample)",
                 "category": "validation",
-                "sigma": 6.031664134492357,
-                "p": 1.6227978960614564e-09,
+                "sigma": 5.672909152613553,
+                "p": 1.4039269080612371e-08,
                 "n_obs": 25445,
-                "eta": -0.0003679334566584792
+                "eta": -0.0003465198704697238
             }
         ]
     },
@@ -1442,219 +1442,219 @@
         {
             "name": "Grid pre_1990 / Grasse / lunation Q0",
             "category": "interaction_grid",
-            "sigma": 0.4077943089816537,
-            "p": 0.6834246921014522,
-            "n_obs": 454,
-            "eta": -0.0009639042266524984
+            "sigma": 1.1969329966176383,
+            "p": 0.23133267177289785,
+            "n_obs": 445,
+            "eta": -0.0029030815779906524
         },
         {
             "name": "Grid pre_1990 / Grasse / lunation Q1",
             "category": "interaction_grid",
-            "sigma": 0.26885394400602564,
-            "p": 0.7880420797351273,
-            "n_obs": 83,
-            "eta": 0.011048145371134771
+            "sigma": 0.5372169779264269,
+            "p": 0.5911177450643139,
+            "n_obs": 82,
+            "eta": 0.02334518200945603
         },
         {
             "name": "Grid pre_1990 / Grasse / lunation Q2",
             "category": "interaction_grid",
-            "sigma": 0.20091648249551552,
-            "p": 0.8407638793405445,
+            "sigma": 0.7854633714429609,
+            "p": 0.4321819379479308,
             "n_obs": 549,
-            "eta": 0.0005100813841615933
+            "eta": 0.0019466273196433682
         },
         {
             "name": "Grid pre_1990 / Grasse / lunation Q3",
             "category": "interaction_grid",
-            "sigma": 2.9505173987836124,
-            "p": 0.0031724217618285255,
-            "n_obs": 196,
-            "eta": -0.06858094761847174
+            "sigma": 3.7578888620515714,
+            "p": 0.0001713529520490642,
+            "n_obs": 206,
+            "eta": -0.0853961840547574
         },
         {
             "name": "Grid pre_1990 / Haleakala / lunation Q0",
             "category": "interaction_grid",
-            "sigma": 1.8078062892344722,
-            "p": 0.0706366545908097,
-            "n_obs": 237,
-            "eta": -0.012170025670557963
+            "sigma": 2.0683817650653715,
+            "p": 0.0386041385310012,
+            "n_obs": 252,
+            "eta": -0.01439083258646404
         },
         {
             "name": "Grid pre_1990 / Haleakala / lunation Q2",
             "category": "interaction_grid",
-            "sigma": 3.1857135716478595,
-            "p": 0.0014439748017895937,
+            "sigma": 3.6044136991989464,
+            "p": 0.0003128583822307185,
             "n_obs": 160,
-            "eta": -0.02917650812686951
+            "eta": -0.03197059219536154
         },
         {
             "name": "Grid pre_1990 / Haleakala / lunation Q3",
             "category": "interaction_grid",
-            "sigma": 1.1470154340817937,
-            "p": 0.2513752421636908,
-            "n_obs": 227,
-            "eta": 0.019311396131749536
+            "sigma": 1.436942203128843,
+            "p": 0.15073441683453015,
+            "n_obs": 212,
+            "eta": 0.027488781167871935
         },
         {
             "name": "Grid era_1990s / Grasse / lunation Q0",
             "category": "interaction_grid",
-            "sigma": 3.913266486974615,
-            "p": 9.105595162184343e-05,
-            "n_obs": 1515,
-            "eta": -0.0029837984693883196
+            "sigma": 3.7702647557905364,
+            "p": 0.00016307445549146315,
+            "n_obs": 1649,
+            "eta": -0.002681423149413693
         },
         {
             "name": "Grid era_1990s / Grasse / lunation Q1",
             "category": "interaction_grid",
-            "sigma": 1.3893174227496903,
-            "p": 0.16473624819912658,
-            "n_obs": 243,
-            "eta": 0.024934775263394562
+            "sigma": 1.2227091017723652,
+            "p": 0.22143958801308994,
+            "n_obs": 242,
+            "eta": 0.026177406666890765
         },
         {
             "name": "Grid era_1990s / Grasse / lunation Q2",
             "category": "interaction_grid",
-            "sigma": 0.22178308571004846,
-            "p": 0.824482747222981,
-            "n_obs": 2106,
-            "eta": -0.00018846851897586734
+            "sigma": 1.066451325752954,
+            "p": 0.2862196705782909,
+            "n_obs": 2110,
+            "eta": -0.0009728378690108529
         },
         {
             "name": "Grid era_1990s / Grasse / lunation Q3",
             "category": "interaction_grid",
-            "sigma": 3.4022596546737467,
-            "p": 0.0006683110937628634,
-            "n_obs": 1273,
-            "eta": -0.0193333217334047
+            "sigma": 4.021899921917714,
+            "p": 5.773058736235903e-05,
+            "n_obs": 1136,
+            "eta": -0.025737636514228165
         },
         {
             "name": "Grid era_1990s / McDonald2 / lunation Q0",
             "category": "interaction_grid",
-            "sigma": 0.49888564111272543,
-            "p": 0.6178599501782858,
-            "n_obs": 556,
-            "eta": -0.0005479706625553265
+            "sigma": 0.7227758927767425,
+            "p": 0.4698175803967457,
+            "n_obs": 582,
+            "eta": -0.0007712635460877311
         },
         {
             "name": "Grid era_1990s / McDonald2 / lunation Q2",
             "category": "interaction_grid",
-            "sigma": 2.657416903590137,
-            "p": 0.007874199975382634,
-            "n_obs": 1114,
-            "eta": 0.0028059386649120018
+            "sigma": 2.239877457776424,
+            "p": 0.025098879470104585,
+            "n_obs": 1124,
+            "eta": 0.0023988853931255533
         },
         {
             "name": "Grid era_1990s / McDonald2 / lunation Q3",
             "category": "interaction_grid",
-            "sigma": 1.0616484828810622,
-            "p": 0.28839529493206206,
-            "n_obs": 535,
-            "eta": -0.010410116072160506
+            "sigma": 1.1239656255162442,
+            "p": 0.2610276089164918,
+            "n_obs": 512,
+            "eta": -0.010793107975579733
         },
         {
             "name": "Grid post_2000 / APO / lunation Q0",
             "category": "interaction_grid",
-            "sigma": 0.3612390839175046,
-            "p": 0.7179207272021975,
-            "n_obs": 677,
-            "eta": 0.00013264851867595472
+            "sigma": 1.299484918553015,
+            "p": 0.19377756584662054,
+            "n_obs": 689,
+            "eta": 0.0005871149203443793
         },
         {
             "name": "Grid post_2000 / APO / lunation Q1",
             "category": "interaction_grid",
-            "sigma": 0.31763341291826264,
-            "p": 0.7507630258546234,
-            "n_obs": 313,
-            "eta": 0.0032399209515274236
+            "sigma": 0.6381109098419007,
+            "p": 0.5234014852254081,
+            "n_obs": 297,
+            "eta": -0.007394688382334389
         },
         {
             "name": "Grid post_2000 / APO / lunation Q2",
             "category": "interaction_grid",
-            "sigma": 4.129898051507536,
-            "p": 3.62924133430198e-05,
-            "n_obs": 942,
-            "eta": -0.002398369546554891
+            "sigma": 5.280589018636353,
+            "p": 1.2876924171401072e-07,
+            "n_obs": 950,
+            "eta": -0.00290515135428881
         },
         {
             "name": "Grid post_2000 / APO / lunation Q3",
             "category": "interaction_grid",
-            "sigma": 0.0790170388332973,
-            "p": 0.9370190704089936,
-            "n_obs": 663,
-            "eta": -0.00027622520380273164
+            "sigma": 0.699895168185799,
+            "p": 0.48399277514084327,
+            "n_obs": 659,
+            "eta": 0.0029883751037016325
         },
         {
             "name": "Grid post_2000 / Grasse / lunation Q0",
             "category": "interaction_grid",
-            "sigma": 9.42381336263233,
+            "sigma": 8.955686300516804,
             "p": 0.0,
-            "n_obs": 4427,
-            "eta": -0.001629566336017345
+            "n_obs": 4570,
+            "eta": -0.0015164831445158076
         },
         {
             "name": "Grid post_2000 / Grasse / lunation Q1",
             "category": "interaction_grid",
-            "sigma": 3.6070825538210607,
-            "p": 0.00030965916196845633,
-            "n_obs": 1449,
-            "eta": 0.0053279003587260515
+            "sigma": 2.7184146969636065,
+            "p": 0.006559556733767513,
+            "n_obs": 1353,
+            "eta": 0.004159935079628807
         },
         {
             "name": "Grid post_2000 / Grasse / lunation Q2",
             "category": "interaction_grid",
-            "sigma": 0.25106062695209475,
-            "p": 0.8017672362694952,
-            "n_obs": 3845,
-            "eta": 4.8893783235402934e-05
+            "sigma": 0.3649978769745894,
+            "p": 0.7151129910151082,
+            "n_obs": 3939,
+            "eta": -7.080286726770289e-05
         },
         {
             "name": "Grid post_2000 / Grasse / lunation Q3",
             "category": "interaction_grid",
-            "sigma": 0.11943349508232708,
-            "p": 0.9049319259643005,
-            "n_obs": 2602,
-            "eta": 0.00019406101130261028
+            "sigma": 0.4626217527493054,
+            "p": 0.6436355137414629,
+            "n_obs": 2461,
+            "eta": -0.0007191103070718917
         },
         {
             "name": "Grid post_2000 / Matera / lunation Q0",
             "category": "interaction_grid",
-            "sigma": 1.2317810329436585,
-            "p": 0.21803089030254608,
-            "n_obs": 252,
-            "eta": -0.002491931074135856
+            "sigma": 0.22540636553446344,
+            "p": 0.8216631600786337,
+            "n_obs": 256,
+            "eta": -0.000440808274243548
         },
         {
             "name": "Grid post_2000 / McDonald2 / lunation Q0",
             "category": "interaction_grid",
-            "sigma": 0.6012936880702928,
-            "p": 0.5476443928835417,
-            "n_obs": 172,
-            "eta": 0.0012094925108744358
+            "sigma": 0.6454934580148124,
+            "p": 0.5186074563937693,
+            "n_obs": 176,
+            "eta": 0.0012312089091676356
         },
         {
             "name": "Grid post_2000 / McDonald2 / lunation Q2",
             "category": "interaction_grid",
-            "sigma": 0.7059122874174489,
-            "p": 0.48024268577462825,
-            "n_obs": 395,
-            "eta": 0.0016757186357845661
+            "sigma": 0.8302905772109895,
+            "p": 0.4063745143200941,
+            "n_obs": 398,
+            "eta": 0.0019284090760795182
         },
         {
             "name": "Grid post_2000 / McDonald2 / lunation Q3",
             "category": "interaction_grid",
-            "sigma": 3.256133262001589,
-            "p": 0.0011294072929193266,
-            "n_obs": 153,
-            "eta": 0.1104962213555559
+            "sigma": 2.965274158638805,
+            "p": 0.003024132952001324,
+            "n_obs": 149,
+            "eta": 0.09280289874348314
         },
         {
             "name": "Blind 5-fold year cross-validation (concatenated out-of-sample)",
             "category": "validation",
-            "sigma": 6.031664134492357,
-            "p": 1.6227978960614564e-09,
+            "sigma": 5.672909152613553,
+            "p": 1.4039269080612371e-08,
             "n_obs": 25445,
-            "eta": -0.0003679334566584792
+            "eta": -0.0003465198704697238
         }
     ],
-    "interpretation": "Known systematics: to explain |eta|=4.06e-04 requires 0.53 cm; smallest ratio to a known systematic is 1.5x. Adversarial PCA (20 residual-ranked PCs): joint eta=-2.93e-04 (survival=True). Full-data GP absorbs 83% of cos(D) amplitude, but CV-GP overfit_ratio=1.42 and cosD survives CV-GP=False; AIC prefers gp_only; time-only GP cosD survival=True. Full-data absorption is overfitting, not a physical systematic. Interaction grid: 13/26 fitted cells have negative eta; blind 5-fold year cross-validation concatenated out-of-sample eta=-3.68e-04 (6.0\u03c3; disjoint combination 8.0\u03c3, 4/5 folds negative). Modeled known-systematic-only MC falsification remains below observed |eta|. Unmodeled or data-driven nuisances are additionally stress-tested above."
+    "interpretation": "Known systematics: to explain |eta|=3.81e-04 requires 0.50 cm; smallest ratio to a known systematic is 0.9x. Adversarial PCA (20 residual-ranked PCs): joint eta=-2.73e-04 (survival=True). Full-data GP absorbs 100% of cos(D) amplitude, but CV-GP overfit_ratio=1.30 and cosD survives CV-GP=False; AIC prefers gp_only; time-only GP cosD survival=True. Full-data absorption is overfitting, not a physical systematic. Interaction grid: 15/26 fitted cells have negative eta; blind 5-fold year cross-validation concatenated out-of-sample eta=-3.47e-04 (5.7\u03c3; disjoint combination 8.2\u03c3, 4/5 folds negative). Modeled known-systematic-only MC falsification remains below observed |eta|. Unmodeled or data-driven nuisances are additionally stress-tested above."
 }

@@ -87,30 +87,30 @@
  <tbody>
  <tr>
  <td>Precision-weighted full-systematic (primary headline)</td>
- <td>$-3.91 \pm 0.56$</td>
- <td>$6.94\sigma$</td>
+ <td>$-3.50 \pm 0.31$</td>
+ <td>$11.27\sigma$</td>
  <td>25,445</td>
  <td>Primary headline estimand — all observations retained</td>
  </tr>
  <tr>
  <td>Wild cluster bootstrap, Webb weights</td>
- <td>$-4.06 \pm 0.73$</td>
- <td>$95\%$ CI $[-5.37, -2.73]$ ($|t|=5.56$, $5.56\sigma$ nominal)</td>
+ <td>$-3.81 \pm 0.52$</td>
+ <td>$95\%$ CI $[-4.71, -2.90]$ ($|t|=7.33$, exact enumeration, $p=1.3 \times 10^{-4}$)</td>
  <td>25,445</td>
  <td>Co-primary small-$G$ uncertainty companion; OLS full-systematic</td>
  </tr>
  <tr>
  <td>Full-systematic OLS (no excision)</td>
- <td>$-4.06 \pm 0.66$</td>
- <td>$6.17\sigma$ ($6.52\sigma$ cluster)</td>
+ <td>$-3.81 \pm 0.66$</td>
+ <td>$5.75\sigma$ ($6.56\sigma$ cluster)</td>
  <td>25,445</td>
  <td>Sensitivity upper bound</td>
  </tr>
  <tr>
  <td>Cook's-Distance-excised full-systematic OLS</td>
- <td>$-3.87 \pm 0.50$</td>
- <td>$7.82\sigma$ ($8.65\sigma$ cluster)</td>
- <td>23,837</td>
+ <td>$-3.73 \pm 0.50$</td>
+ <td>$7.49\sigma$ ($8.27\sigma$ cluster)</td>
+ <td>23,833</td>
  <td>Secondary robustness check — leverage diagnostic</td>
  </tr>
  <tr>
@@ -122,38 +122,38 @@
  </tr>
  <tr>
  <td>Phase-locked new/full-moon differential</td>
- <td>$-5.95 \pm 1.01$</td>
- <td>$5.91\sigma$</td>
+ <td>$-6.51 \pm 0.97$</td>
+ <td>$6.68\sigma$</td>
  <td>—</td>
  <td>Robustness</td>
  </tr>
  <tr>
  <td>Precision-weighted full-systematic after Bonferroni / BH</td>
- <td>$-3.91 \pm 0.56$</td>
- <td>$6.75\sigma$ (both)</td>
+ <td>$-3.50 \pm 0.31$</td>
+ <td>$11.15\sigma$ (both)</td>
  <td>25,445</td>
  <td>Multiplicity on four independent hypotheses</td>
  </tr>
  <tr>
  <td>Full-systematic OLS after Bonferroni / BH</td>
- <td>$-4.06 \pm 0.66$</td>
- <td>$5.95\sigma$ ($6.06\sigma$ BH)</td>
+ <td>$-3.81 \pm 0.66$</td>
+ <td>$5.52\sigma$ ($5.64\sigma$ BH)</td>
  <td>25,445</td>
  <td>Multiplicity (unweighted sensitivity member)</td>
  </tr>
  <tr>
  <td>cosD-only OLS</td>
- <td>$-3.18 \pm 0.61$</td>
- <td>$5.25\sigma$</td>
+ <td>$-2.84 \pm 0.61$</td>
+ <td>$4.68\sigma$</td>
  <td>25,445</td>
  <td>Baseline</td>
  </tr>
  <tr>
- <td>LOSO meta (four powered exclusions)</td>
- <td>$-4.21$ (descriptive weighted mean)</td>
+ <td>LOSO robustness (four powered exclusions)</td>
+ <td>$-3.92$ (descriptive mean)</td>
  <td>Not combined: overlapping subsets</td>
- <td>22,348–25,100 per retained exclusion</td>
- <td>Estimator stability; $I^2 = 0.0\%$ — not independent significance</td>
+ <td>22,348–25,100 observations per powered exclusion</td>
+ <td>Descriptive range $[-4.10,-3.78]$</td>
  </tr>
  <tr>
  <td>Prediction-interval calibration</td>
@@ -168,41 +168,38 @@
  <p>
  Four complementary synodic checks converge before the station-by-station
  narrative: (i) the precision-weighted full-systematic consensus
- ($\eta = -3.91 \times 10^{-4}$, $6.94\sigma$), which
+ ($\eta = -3.50 \times 10^{-4}$, $11.27\sigma$), which
  retains every observation and objectively down-weights high-variance
  epochs by station-level inverse variance without deleting any data;
  (i-a) a wild cluster bootstrap with Webb 6-point weights on the same
- full-systematic design gives $\eta = -4.06 \times 10^{-4}$ with a
- $95\%$ percentile interval $[-5.37, -2.73] \times 10^{-4}$
- ($|t|=5.56$, $5.56\sigma$ nominal; wild cluster bootstrap), confirming that the detection survives
+ full-systematic design gives $\eta = -3.81 \times 10^{-4}$ with a
+ $95\%$ percentile interval $[-4.71, -2.90] \times 10^{-4}$
+ ($|t|=7.33$, exact-enumeration wild cluster bootstrap, $p=1.3 \times 10^{-4}$), confirming that the detection survives
  even when the small-$G$ ($G=5$) unreliability of analytical
  cluster-robust standard errors is corrected by resampling;
  (ii) a common-$\eta$ mixed model with station-specific systematics
  ($\eta = -4.32 \times 10^{-4}$, $6.40\sigma$;
  $F(4, 25{,}410) = 1.19$, $p = 0.31$); (iii) a phase-locked
  new/full-moon differential
- ($\eta = -5.95 \times 10^{-4} \pm 1.01 \times 10^{-4}$,
- $5.91\sigma$); and (iv) a frequency-specific null scan with no
+ ($\eta = -6.51 \times 10^{-4} \pm 0.97 \times 10^{-4}$,
+ $6.68\sigma$); and (iv) a frequency-specific null scan with no
  significant detections at 55 tested non-synodic factors after
- correction. Leave-one-station-out meta-analysis (
- Section 4.4.1) gives a descriptive weighted mean
- $\eta_{\rm meta} = -4.21 \times 10^{-4}$ across four powered exclusions;
- their overlap precludes treating the combined precision as an independent significance. The
+ correction. Leave-one-station-out sensitivity (Section 4.4.1) gives a descriptive mean $\eta = -3.92 \times 10^{-4}$ across four powered exclusions. The
  full-systematic model without weighting or excision
- ($\eta = -4.06 \times 10^{-4}$, $6.17\sigma$ / $6.52\sigma$)
+ ($\eta = -3.81 \times 10^{-4}$, $5.75\sigma$ / $6.56\sigma$)
  is reported as a sensitivity upper bound on the same synodic estimand.
- A formal Cook's-Distance leverage diagnostic excises 1,608 high-leverage
+ A formal Cook's-Distance leverage diagnostic excises 1,612 high-leverage
  points and returns a consistent
- $\eta = -3.87 \times 10^{-4}$ ($7.82\sigma$ / $8.65\sigma$),
+ $\eta = -3.73 \times 10^{-4}$ ($7.49\sigma$ / $8.27\sigma$),
  confirming that the signal is not driven by a small subset of
  influential observations. Multiplicity control is applied to
  four designated tests while treating 47 sensitivity
  analyses as bounds on the same synodic claim (Section 4.2). The canonical estimator hierarchy consolidates these into one unified framework. A matched-window ephemeris comparison on 2014–2018 adds: INPOP19a and
- DE430 both yield negative $\eta$ at $10.0\sigma$ and $5.96\sigma$
+ DE430 both yield negative $\eta$ at $10.59\sigma$ and $7.34\sigma$
  respectively (cosD-only), with
- $\Delta\eta = +3.42 \times 10^{-4}$ ($2.77\sigma$), and the
- canonical full-systematic model gives $7.73\sigma$ and $5.04\sigma$
- on the same window ($\Delta\eta = +3.10 \times 10^{-4}$, $2.49\sigma$).
+ $\Delta\eta = +4.87 \times 10^{-4}$ ($3.95\sigma$), and the
+ canonical full-systematic model gives $7.80\sigma$ and $7.10\sigma$
+ on the same window ($\Delta\eta = +5.69 \times 10^{-4}$, $4.52\sigma$).
  </p>
 
  <p>
@@ -214,22 +211,32 @@
  $F(1, 25{,}440) = 121.49$, $p = 1.1 \times 10^{-16}$), and falsification testing
  excludes aliasing, multicollinearity, and permutation artifacts for the
  orientation term. Sky-scrambling Monte Carlo (100,000 draws) is only
- marginal ($p_F \approx 0.096$; correlation-matched $p_F \approx 0.266$;
+ marginal ($p_F \approx 0.089$; correlation-matched $p_F \approx 0.268$;
  composite specificity $Z = 1.45$, $p = 0.074$),
  while a synodic phase null rejects chance alignment
  ($p_{F,{\rm eff}} \approx 6 \times 10^{-4}$). A dual-axis fit (test H) shows
  galactic and Planck orientation predictors are $98.4\%$ collinear and do not
  form two independent channels when fit together. The falsification testing is scored as
- 4/5 diagnostics: strong directional-anatomy and phase-coupling support,
+ 3/5 diagnostics: strong directional-anatomy and phase-coupling support,
  not proof of a unique CMB-frame origin. The Planck-axis joint layer is
  therefore not a replacement estimator for the headline $\eta$, but it is
  retained as corroborative fixed-sky structure on the same residual channel.
- DE430 fragility (Section 4.13) is an independent
- cross-ephemeris replication of the sign of the INPOP19a headline
- estimand; the $2.77\sigma$ matched-window amplitude discrepancy means
- it does not replicate the amplitude itself, and its decomposition
- locates the gap in the composition- and absorber-dependent residual
- channel (Step 081; Section 4.13).
+ DE430 fragility (Section 4.13) is a cross-ephemeris sign-consistency test
+ for the INPOP19a headline estimand, not an independent replication because
+ both ephemeris products are fitted to overlapping LLR normal-point archives.
+ The $3.95\sigma$ matched-window amplitude discrepancy under
+ the static $\cos D$ template is located in the composition- and
+ absorber-dependent residual channel (Step 081; Section 4.13). The hash-locked
+ Step 056b comparison fits a numerically integrated Nordtvedt response template
+ with the 6-parameter homogeneous initial-state transient projected out per block;
+ it is a common prescribed DE421-geometry response template, not a physical INPOP
+ or DE430 production-ephemeris refit. On the full archives INPOP19a and DE430 give
+ $\eta_{\rm int} = -4.80 \pm 0.66 \times 10^{-4}$ ($7.28\sigma$)
+ and $-7.59 \pm 1.17 \times 10^{-4}$ ($6.51\sigma$), respectively, a nominal
+ zero-covariance difference of $2.79 \pm 1.34 \times 10^{-4}$ ($2.08\sigma$).
+ On the exact DE430 time window the difference is $5.17 \pm 1.23 \times 10^{-4}$
+ ($4.21\sigma$), so amplitude agreement is not claimed; the invariant result is
+ significant negative sign consistency in both reduction chains.
  </p>
 
  <h3>4.2 Multiple-Testing Consolidation</h3>
@@ -243,9 +250,9 @@
  or <code>validation</code>). Bonferroni and Benjamini–Hochberg
  correction applied only to the independent set leave the
  precision-weighted full-systematic headline estimand at
- $6.75\sigma$ and $6.75\sigma$ respectively, and the unweighted
- full-systematic OLS sensitivity bound at $5.95\sigma$ and
- $6.06\sigma$. Station-level and diagnostic regressions
+ $11.15\sigma$ and $11.15\sigma$ respectively, and the unweighted
+ full-systematic OLS sensitivity bound at $5.52\sigma$ and
+ $5.64\sigma$. Station-level and diagnostic regressions
  are not multiplied into the headline $\eta$ claim.
  </p>
 
@@ -261,8 +268,8 @@
  ($6.40\sigma$) with no evidence for station-specific deviations
  ($F(4, 25{,}410)=1.19$, $p=0.31$). A wild cluster bootstrap with
  Webb 6-point weights on the full-systematic OLS design
- gives a $95\%$ percentile interval $[-5.37, -2.73] \times 10^{-4}$
- ($|t|=5.56$, $5.56\sigma$ nominal), while a station block bootstrap on the
+ gives a $95\%$ percentile interval $[-4.71, -2.90] \times 10^{-4}$
+ ($|t|=7.33$, exact-enumeration, $p=1.3 \times 10^{-4}$), while a station block bootstrap on the
  precision-weighted design gives $P(\eta&lt;0)=0.945$ (94.5%).
  Individual stations and balance-enforced subsamples remain below
  the $3\sigma$ powered-detection threshold where phase coverage or
@@ -297,7 +304,7 @@
  To consolidate multi-station data without manual
  station excision, precision-weighted regression (weighting by inverse station variance)
  provides a cross-observatory diagnostic. This method yields
- $\eta_{\rm WLS} = -3.21 \times 10^{-4} \pm 5.12 \times 10^{-5}$ at $6.27\sigma$
+ $\eta_{\rm WLS} = -3.00 \times 10^{-4} \pm 5.13 \times 10^{-5}$ at $5.84\sigma$
  (precision-weighted robustness check). The precision-weighted approach naturally down-weights low-precision stations
  without manual intervention: Haleakala (10.6 cm cleaned RMS, N=666), McDonald2 (severe
  phase truncation), and Matera are automatically assigned lower weights due to their
@@ -327,20 +334,20 @@
  <ul>
  <li>
  <em>Full archive.</em> Full-systematic
- $\eta = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5}$
- ($6.17\sigma$; $N = 25{,}445$).
+ $\eta = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5}$
+ ($5.75\sigma$; $N = 25{,}445$).
  </li>
  <li>
  <em>Equal-$N$ subsample.</em> Each station contributes 346
- observations ($N = 1{,}710$ after cleaning). Full-systematic
- $\eta = -7.6 \times 10^{-5} \pm 3.99 \times 10^{-4}$
- ($0.08\sigma$); cosD-only $0.51\sigma$.
+ observations ($N = 1{,}698$ after cleaning). Full-systematic
+ $\eta = -8.40 \times 10^{-5} \pm 4.00 \times 10^{-4}$
+ ($0.21\sigma$); cosD-only $0.13\sigma$.
  </li>
  <li>
  <em>Grasse-capped subsample.</em> Grasse is downsampled to APO's
  count ($N = 9{,}283$ after cleaning). Full-systematic
- $\eta = -2.77 \times 10^{-4} \pm 1.36 \times 10^{-4}$
- ($2.04\sigma$); cosD-only $1.77\sigma$.
+ $\eta = -2.78 \times 10^{-4} \pm 1.38 \times 10^{-4}$
+ ($2.02\sigma$); cosD-only $1.61\sigma$.
  </li>
  <li>
  <em>Balanced bootstrap.</em> Two hundred equal-$N$ iterations on
@@ -374,7 +381,7 @@
  failure rather than genuine station dominance. The stability report
  confirms that random equal-$N$, stratified equal-$N$, and the
  200-draw stratified bootstrap all retain the negative sign of the
- full-archive $\eta = -4.06 \times 10^{-4}$ ($6.52\sigma$ cluster-robust),
+ full-archive $\eta = -3.81 \times 10^{-4}$ ($6.56\sigma$ cluster-robust),
  while SNR falls to $0.29\sigma$ (random) and $0.75\sigma$ (stratified);
  stratification improves SNR by a factor $2.6$ over random equal-$N$
  without reaching discovery threshold—consistent with underpowered balance,
@@ -389,7 +396,7 @@
  $\sigma_\eta \approx 3.99\times 10^{-4}$ (JSON output), so the
  <em>expected</em> signal-to-noise ratio would be only
  $|\eta|/\sigma_\eta \approx 1.0$—well below conventional discovery
- thresholds. The observed SNR ($0.19\sigma$ on that subsample) is
+ thresholds. The observed SNR ($0.21\sigma$ on that subsample) is
  therefore compatible with sampling noise in a partition that is
  underpowered by construction, not with a refutation of the full-archive
  estimand. The Grasse-capped partition ($N_{\rm used}=9{,}283$,
@@ -401,63 +408,52 @@
  phase coverage and precision.
  </p>
 
- <h4>4.4.1 Leave-one-station-out meta-analysis</h4>
+ <h4>4.4.1 Leave-one-station-out sensitivity</h4>
 
  <p>
  Equal-$N$ subsampling is underpowered by construction. A more
- informative test is leave-one-station-out (LOSO) meta-analysis (Step 072):
+ informative test is leave-one-station-out (LOSO) sensitivity analysis (Step 072):
  the full-systematic model with cluster-robust standard errors is
  fit five times, each time excluding one station. The resulting
  five $\eta$ estimates are reported below with OLS uncertainties and SNRs.
  The four exclusions above the observed-SNR threshold are summarised
- descriptively using inverse cluster-variance weights; no combined
- discovery significance is assigned to these overlapping subsets.
+ by their descriptive mean and range. The subsets share most of their observations.
  </p>
 
  <ul>
  <li>
- Full sample: $\eta = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5}$
- ($6.17\sigma$)
+ Full sample: $\eta = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5}$
+ ($5.75\sigma$)
  </li>
  <li>
- Excluding APO: $\eta = -4.12 \times 10^{-4} \pm 7.29 \times 10^{-5}$
- ($5.65\sigma$); shift $\Delta = +0.10\sigma$ [powered]
+ Excluding APO: $\eta = -3.78 \times 10^{-4} \pm 7.33 \times 10^{-5}$
+ ($5.16\sigma$); shift $\Delta = +0.05\sigma$ [powered]
  </li>
  <li>
- Excluding Grasse: $\eta = -1.65 \times 10^{-4} \pm 1.80 \times 10^{-4}$
- ($0.92\sigma$); shift $\Delta = +3.88\sigma$ [underpowered]
+ Excluding Grasse: $\eta = -1.92 \times 10^{-4} \pm 1.83 \times 10^{-4}$
+ ($1.05\sigma$); shift $\Delta = +3.25\sigma$ [underpowered]
  </li>
  <li>
- Excluding Haleakala: $\eta = -4.18 \times 10^{-4} \pm 6.43 \times 10^{-5}$
- ($6.49\sigma$); shift $\Delta = +0.19\sigma$ [powered]
+ Excluding Haleakala: $\eta = -3.86 \times 10^{-4} \pm 6.48 \times 10^{-5}$
+ ($5.96\sigma$); shift $\Delta = +0.09\sigma$ [powered]
  </li>
  <li>
- Excluding Matera: $\eta = -4.18 \times 10^{-4} \pm 6.60 \times 10^{-5}$
- ($6.34\sigma$); shift $\Delta = +0.20\sigma$ [powered]
+ Excluding Matera: $\eta = -3.95 \times 10^{-4} \pm 6.64 \times 10^{-5}$
+ ($5.94\sigma$); shift $\Delta = +0.24\sigma$ [powered]
  </li>
  <li>
- Excluding McDonald2: $\eta = -4.32 \times 10^{-4} \pm 6.45 \times 10^{-5}$
- ($6.71\sigma$); shift $\Delta = +0.42\sigma$ [powered]
+ Excluding McDonald2: $\eta = -4.10 \times 10^{-4} \pm 6.49 \times 10^{-5}$
+ ($6.31\sigma$); shift $\Delta = +0.50\sigma$ [powered]
  </li>
  </ul>
 
  <p>
  Four of five exclusions are individually powered (SNR $> 3\sigma$)
  and all four return the same negative sign as the full sample.
- The maximum powered shift is $0.42\sigma$ (McDonald2 exclusion),
+ The maximum powered shift is $0.50\sigma$ (McDonald2 exclusion),
  expressed in units of the full-sample cluster-robust standard error;
  this is a descriptive shift, not a covariance-adjusted difference test.
- Excluding Grasse reduces OLS SNR to $0.92\sigma$ and leaves a negative,
- imprecise estimate. This alone cannot distinguish reduced sensitivity
- from a Grasse-specific contribution. The inverse-variance summary of
- the four powered exclusions gives $\eta_{\rm meta} = -4.21 \times 10^{-4}$.
- The nominal Cochran's $Q = 0.050$ ($\mathrm{df}=3$) and $I^2 = 0.0\%$
- describe their small dispersion (Step 072), but are not calibrated
- heterogeneity tests because the estimates are correlated. Each retained
- exclusion contains 87.8&ndash;98.6% of the full sample. These results
- measure <em>estimator stability across station configurations</em>;
- the combined standard error and significance obtained by treating the
- subsets as independent are not reported as inferential results.
+ Excluding Grasse leaves a negative, imprecise estimate (OLS SNR $1.05\sigma$, station-clustered SNR $1.24\sigma$). The four powered exclusions have a descriptive mean $\eta = -3.92 \times 10^{-4}$ and span $[-4.10,-3.78]\times10^{-4}$ (Step 072). Each retains 87.8&ndash;98.6% of the full sample, so the range measures estimator stability across station configurations.
  </p>
 
  <figure id="fig-05-loso-forest">
@@ -469,7 +465,7 @@
  Each row shows the recovered $\eta$ when one
  observatory is excluded, with cluster-robust $1\sigma$ error bars.
  Four of five exclusions are powered (SNR $> 3\sigma$) and remain
- negative; excluding Grasse is underpowered ($0.92\sigma$) because
+ negative; excluding Grasse is underpowered ($1.05\sigma$) because
  the remaining network lacks Grasse's precision and phase coverage.
  </figcaption>
  </figure>
@@ -559,7 +555,7 @@
  corresponding to $\eta_{\rm GP} = -5.32 \times 10^{-4}$. Shape
  fidelity to a pure sinusoid is excellent: $R^2 = 0.985$ on the
  sine-component projection. The GP amplitude is $67.5\%$ larger than
- the parametric OLS estimate ($\eta_{\rm OLS} = -3.18 \times 10^{-4}$),
+ the parametric OLS estimate ($\eta_{\rm OLS} = -2.84 \times 10^{-4}$),
  consistent with subsampling variance across the 48-bin representation.
  The key result is that the non-parametric model confirms a coherent
  periodic structure locked to the synodic phase, not an arbitrary
@@ -571,24 +567,23 @@
  <p>
  The systematic sensitivity analysis quantifies systematic risks to the signal. Comparisons in
  this section use the full-systematic OLS sensitivity estimand
- ($\eta = -4.06 \times 10^{-4}$) for like-with-like Monte Carlo and
+ ($\eta = -3.81 \times 10^{-4}$) for like-with-like Monte Carlo and
  hold-out tests; the primary headline remains the precision-weighted
- full-systematic result ($\eta = -3.91 \times 10^{-4}$ at $6.94\sigma$;
- .
+ full-systematic result ($\eta = -3.50 \times 10^{-4}$ at $11.27\sigma$).
  </p>
 
  <p>
  The analysis first quantifies how large each known systematic would need to be
- to fully explain the observed $|\eta| = 4.06 \times 10^{-4}$.
- The required systematic amplitude is $0.53$ cm. The smallest
- exclusion ratio is $1.5\times$ (ephemeris differences);
- atmospheric, thermal, instrumental, and tidal effects require
- $6.6\times$,
- $9.5\times$,
- $54.0\times$, and
- $57.9\times$ their
- known amplitudes respectively. Every known systematic is too small
- by at least a factor of $1.5$.
+ to fully explain the observed $|\eta| = 3.81 \times 10^{-4}$.
+ The required systematic amplitude is $0.495$ cm. The amplitude-scaling
+ ratios are $0.93\times$ (ephemeris differences),
+ $4.60\times$ (atmospheric),
+ $27.5\times$ (tidal),
+ $51.6\times$ (instrumental), and
+ $57.0\times$ (thermal) their
+ known amplitudes respectively. Only the cross-ephemeris difference reaches
+ order-unity amplitude scaling; every other known systematic is too small
+ by a factor of $4.6$ or more.
  </p>
 
  <p>
@@ -600,7 +595,7 @@
  produces a spurious $|\eta|$ as large as the observed value. The
  systematic-only simulations cluster at
  $|\eta| \sim 5 \times 10^{-5}$, well below the observed
- $4.06 \times 10^{-4}$. This rules against the modelled
+ $3.81 \times 10^{-4}$. This rules against the modelled
  known-systematic-only explanations, while leaving unmodelled or
  coupled systematics as residual risk.
  </p>
@@ -618,8 +613,8 @@
  excluding $\cos D$): the top 20 principal components are ranked by
  correlation with nuisance-stripped residuals, then added jointly with
  $\cos(D)$. The joint fit gives $\eta = -2.93 \times 10^{-4}$
- ($2.95\sigma$) versus $\eta = -3.18 \times 10^{-4}$ ($5.25\sigma$) for
- $\cos(D)$-only and $\eta = -4.06 \times 10^{-4}$ ($6.17\sigma$) for the
+ ($2.95\sigma$) versus $\eta = -2.84 \times 10^{-4}$ ($4.68\sigma$) for
+ $\cos(D)$-only and $\eta = -3.81 \times 10^{-4}$ ($5.75\sigma$) for the
  full-systematic row. Even with 20 adversarial PCs, $|\eta|$ retains
  $\gtrsim 75\%$ of the $\cos(D)$-only amplitude; the synodic coefficient
  is not absorbed by the high-dimensional linear nuisance manifold.
@@ -682,10 +677,10 @@
 
     <p>
     Concatenating out-of-sample predictions across all five disjoint test folds yields
-    $\eta_{\rm resid} = -3.68 \times 10^{-4} \pm 6.10 \times 10^{-5}$ ($6.03\sigma$, $p = 1.6 \times 10^{-9}$, $N = 25{,}445$),
-    with each observation used once as a test observation. The inverse-variance combination across
-    the five test folds gives $\eta_{\rm resid} = -4.10 \times 10^{-4} \pm 5.11 \times 10^{-5}$ (nominal $8.02\sigma$, $p = 1.1 \times 10^{-15}$),
-    with 4 of 5 folds exhibiting strictly negative coefficients (individual fold SNRs reaching up to $6.78\sigma$).
+    $\eta_{\rm resid} = -3.47 \times 10^{-4} \pm 6.11 \times 10^{-5}$ ($5.67\sigma$, $p = 1.4 \times 10^{-8}$, $N = 25{,}445$),
+    with each observation used once as a test observation. The disjoint inverse-variance combination across
+    the five test folds gives $\eta_{\rm resid} = -4.20 \times 10^{-4} \pm 5.13 \times 10^{-5}$ (nominal $8.18\sigma$, $p = 2.2 \times 10^{-16}$),
+    with 4 of 5 folds exhibiting strictly negative coefficients (individual fold SNRs reaching up to $7.01\sigma$).
     The negative coefficient therefore persists in out-of-sample predictions.
     The training sets overlap across folds, however, and fitted nuisance coefficients
     carry estimation uncertainty. Both quoted standard errors condition on the fitted
@@ -705,10 +700,10 @@
  </p>
 
  <ul>
- <li>Pearson correlation coefficient: $r = -0.0329$</li>
- <li>P-value: $p = 1.55 \times 10^{-7}$</li>
- <li>Significance: $5.25\sigma$ (Pearson $t$-diagnostic on the cleaned sample; headline
- precision-weighted is $6.94\sigma$)</li>
+ <li>Pearson correlation coefficient: $r = -0.0293$</li>
+ <li>P-value: $p = 2.84 \times 10^{-6}$</li>
+ <li>Significance: $4.68\sigma$ (Pearson $t$-diagnostic on the cleaned sample; headline
+ precision-weighted is $11.27\sigma$)</li>
  </ul>
 
  <p>
@@ -720,18 +715,18 @@
  </p>
 
  <p>
- The correlation coefficient $r = -0.0329$ and $r^2 \approx 0.0011$ reflect the
+ The correlation coefficient $r = -0.0293$ and $r^2 \approx 0.0011$ reflect the
  subtle nature of the gravitational modulation: the TEP-compatible
  amplitude ($\approx 4.7$–$5.3$ mm for cosD-only and primary
  full-systematic $\eta$) is small compared to the 9.5 cm residual RMS.
  While the variance-explained is low (about 0.11% on the cleaned sample), the statistical significance of
- $5.25\sigma$ ($p = 1.55 \times 10^{-7}$) across $N = 25{,}445$ observations
+ $4.68\sigma$ ($p = 2.84 \times 10^{-6}$) across $N = 25{,}445$ observations
  provides high confidence in the rejection of the null hypothesis.
  Importantly, this is not a case of detecting a vanishingly small effect in
  noisy data—the signal stabilizes rather than disappears as measurement
  precision improves. As shown in Section 4.9.2, Cook's Distance excision of
  high-leverage points (primarily early-era noise) yields
- $\eta = -3.31 \times 10^{-4}$ at $5.65\sigma$ (Cook's Distance leverage-excised robustness check),
+ $\eta = -3.07 \times 10^{-4}$ at $5.25\sigma$ (Cook's Distance leverage-excised robustness check),
  consistent with the full-model AR(1) GLS result. More compellingly,
  partitioning by hardware era (Section 4.12) reveals that the modern C-SPAD
  epoch (2009–2019) achieves ~2 cm RMS precision while maintaining stable
@@ -755,8 +750,8 @@
  in a measurement dominated by 9.5 cm RMS noise. However, statistical significance
  is determined by the signal-to-noise ratio scaled by $\sqrt{N}$, not by $r^2$ alone.
  With $N = 25{,}445$ observations, the standard error of the correlation coefficient
- is $\sigma_r \approx 1/\sqrt{N} = 0.0063$, making the observed $r = -0.0329$
- significant at $5.25\sigma$. The distinction is important: the effect is
+ is $\sigma_r \approx 1/\sqrt{N} = 0.0063$, making the observed $r = -0.0293$
+ significant at $4.68\sigma$. The distinction is important: the effect is
  statistically significant (unlikely to be due to chance) but practically small
  (explains little variance). This is characteristic of precision metrology where
  large $N$ enables detection of signals that would be invisible in smaller datasets.
@@ -797,11 +792,11 @@
 
  <p>
  For comparison, the naïve full-sample OLS (cosD-only, no systematic controls)
- yields $\eta = -3.18 \times 10^{-4} \pm 6.04 \times 10^{-5}$
- at $5.25\sigma$ significance (naïve OLS robustness check).
+ yields $\eta = -2.84 \times 10^{-4} \pm 6.06 \times 10^{-5}$
+ at $4.68\sigma$ significance (naïve OLS robustness check).
  Bayesian MCMC (32 walkers, 5,000 steps, 1,000 burn-in) gives
- $\eta = -2.87 \times 10^{-4} \pm 6.63 \times 10^{-5}$ at
- $4.32\sigma$ significance (MCMC robustness check), achieving convergence
+ $\eta = -2.78 \times 10^{-4} \pm 6.65 \times 10^{-5}$ at
+ $4.17\sigma$ significance (MCMC robustness check), achieving convergence
  (Gelman-Rubin statistic $\hat{R}_\eta = 0.999$, acceptance fraction $= 0.72$).
  </p>
 
@@ -819,9 +814,9 @@
  <ul>
  <li>
  <strong>Primary Nordtvedt parameter (headline):</strong>
- $\eta = -3.91 \times 10^{-4} \pm 5.63 \times 10^{-5}$
+ $\eta = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$
  </li>
- <li>Signal-to-noise ratio: $6.94\sigma$ (WLS), $6.78\sigma$ (cluster-robust)</li>
+ <li>Signal-to-noise ratio: $11.27\sigma$ (WLS), $14.25\sigma$ (station-clustered coefficient-to-SE ratio)</li>
  <li>Number of observations: $N = 25{,}445$ (full cleaned sample; no Cook excision)</li>
  <li>Effective sample size (Kish): $\approx 1.74 \times 10^{4}$ (heterogeneous weights)</li>
  <li>AR(1) parameter on unweighted full-model residuals (context): $\rho = 0.412$, DW = 1.18</li>
@@ -840,21 +835,21 @@
  <ul>
  <li>
  <strong>Cook's-Distance-excised Nordtvedt parameter (secondary):</strong>
- $\eta = -3.87 \times 10^{-4} \pm 4.95 \times 10^{-5}$
+ $\eta = -3.73 \times 10^{-4} \pm 4.98 \times 10^{-5}$
  </li>
- <li>Signal-to-noise ratio: $7.82\sigma$ (OLS), $8.65\sigma$ (cluster-robust)</li>
- <li>Number of observations: $N = 23{,}837$ after excision</li>
+ <li>Signal-to-noise ratio: $7.49\sigma$ (OLS), $8.27\sigma$ (cluster-robust)</li>
+ <li>Number of observations: $N = 23{,}833$ after excision</li>
  <li>AIC: $-142{,}028$ on the excised sample (best among tested OLS variants)</li>
  </ul>
 
  <p>
- The synodic significance rises from $5.25\sigma$ ($\cos D$-only) to
- $6.17\sigma$ once annual, monthly, and thermal aliases are included in
- unweighted OLS, and to $6.94\sigma$ under precision weighting on the same
+ The synodic significance rises from $4.68\sigma$ ($\cos D$-only) to
+ $5.75\sigma$ once annual, monthly, and thermal aliases are included in
+ unweighted OLS, and to $11.27\sigma$ under precision weighting on the same
  full sample—the pattern expected when a genuine $\cos D$ component is
  partially diluted by co-fitted systematics while noisy epochs are
  down-weighted. Cook's-Distance excision on the unweighted full-systematic
- row reaches $7.82\sigma$ with a central value consistent with the
+ row reaches $7.49\sigma$ with a central value consistent with the
  headline, confirming that the signal is not driven solely by
  high-leverage outliers. The cosD-only AR(1) GLS estimate
  $\eta = -3.28 \times 10^{-4} \pm 9.36 \times 10^{-5}$ ($3.51\sigma$ cluster-robust;
@@ -868,14 +863,21 @@
  station-level clustering. The combined cluster-robust + AR(1)
  estimator applies Cochrane-Orcutt pre-whitening followed
  by a cluster-robust sandwich on the transformed residuals. On the
- unweighted full-systematic model this yields
- $\eta = -4.45 \times 10^{-4} \pm 9.87 \times 10^{-5}$ at
- $4.51\sigma$ (cluster-robust on pre-whitened residuals), with
+ unweighted full-systematic model the GLS step yields
+ $\eta = -4.26 \times 10^{-4} \pm 9.77 \times 10^{-5}$ ($4.36\sigma$), with
  effective sample size $N_{\rm eff} \approx 10{,}500$. The
- pure cluster-robust (no AR(1)) on the same unweighted design gives
- $\eta = -4.06 \times 10^{-4}$ at $6.52\sigma$, confirming that
- correcting for both forms of residual correlation is more
- conservative than either correction alone. The combined estimator
+ cluster-robust sandwich on the pre-whitened residuals, however,
+ collapses to a degenerate small-$G$ value ($2.2 \times 10^{-5}$): with
+ only $G=5$ clusters the sandwich meat has rank at most five, and the
+ Cochrane-Orcutt transformed cluster score sums happen to cancel, so
+ that row is reported as a diagnostic of the small-$G$ failure mode
+ rather than as evidence. The valid small-$G$ uncertainty companions
+ are the pure cluster-robust (no AR(1)) value on the same unweighted
+ design,
+ $\eta = -3.81 \times 10^{-4}$ at $6.56\sigma$ (corrected Liang-Zeger
+ meat with CR1 finite-sample factor), and the exact-enumeration wild
+ cluster bootstrap ($7.33\sigma$; Section 3.4.25), which agrees with it
+ to within 12%. The combined estimator
  disciplines the unweighted sensitivity row but does not replace the
  precision-weighted headline, which keeps every observation in the fit.
  </p>
@@ -883,21 +885,29 @@
  <p>
  <strong>Canonical estimator consensus.</strong> The headline
  precision-weighted estimate is
- $\eta = -3.91 \times 10^{-4}$ ($6.94\sigma$; $6.78\sigma$ cluster-robust).
+ $\eta = -3.50 \times 10^{-4}$ ($11.27\sigma$; $14.25\sigma$ station-clustered coefficient-to-SE ratio).
  It is bracketed on the same cleaned INPOP19a sample by unweighted
  full-systematic OLS
- $\eta = -4.06 \times 10^{-4}$ ($6.17\sigma$; $6.52\sigma$ cluster-robust;
+ $\eta = -3.81 \times 10^{-4}$ ($5.75\sigma$; $6.56\sigma$ cluster-robust;
  sensitivity upper bound), Cook's-Distance-excised full-systematic OLS
- $\eta = -3.87 \times 10^{-4}$ ($7.82\sigma$; leverage diagnostic),
+ $\eta = -3.73 \times 10^{-4}$ ($7.49\sigma$; leverage diagnostic),
  naïve $\cos D$-only OLS
- $\eta = -3.18 \times 10^{-4}$ ($5.25\sigma$), Cook's-distance
- leverage-excised cosD-only OLS $\eta = -3.31 \times 10^{-4}$ ($5.65\sigma$;
- $N = 25{,}176$),
+ $\eta = -2.84 \times 10^{-4}$ ($4.68\sigma$), Cook's-distance
+ leverage-excised cosD-only OLS $\eta = -3.07 \times 10^{-4}$ ($5.25\sigma$;
+ $N = 25{,}166$),
  full-model AR(1) GLS
- $\eta = -4.45 \times 10^{-4}$ ($4.51\sigma$), weighted biweight
+ $\eta = -4.26 \times 10^{-4}$ ($4.36\sigma$), weighted biweight
  M-estimator $\eta = -3.64 \times 10^{-4}$ ($9.15\sigma$ cluster-robust;
  a weighted biweight M-estimator), and Theil-Sen $\eta = -2.94 \times 10^{-4}$ (known to be
- biased toward zero under heteroskedasticity). The physical amplitude
+ biased toward zero under heteroskedasticity). Extending the
+ full-systematic design with the prespecified lunar-physics nuisance
+ periods (anomalistic, draconic, evection, semi-annual, and harmonics;
+ Section 3.4.26) yields
+ $\eta = -5.02 \times 10^{-4}$ ($7.58\sigma$; $5.21\sigma$
+ cluster-robust; Step 050 Model 6) — the largest amplitude in the
+ hierarchy — because the additional terms remove genuine lunar-physics
+ power that otherwise partially absorbs into the $\cos D$ regressor.
+ The physical amplitude
  therefore lies in a narrow negative band rather than depending on a
  single estimator choice.
  </p>
@@ -907,29 +917,31 @@
  <p>
  To quantify leverage on the heavy-tailed LLR telemetry, Cook's distance
  with threshold $D > 4/n$ is evaluated on both the cosD-only and the
- full-systematic designs. On the full-systematic row, excising 1,608
+ full-systematic designs. On the full-systematic row, excising 1,612
  structurally unstable high-leverage points (dominated by early-epoch
  noise) returns the secondary diagnostic quoted above and matches the
  headline sign.
  </p>
 
  <p>
-On the cosD-only model, the same Cook's Distance boundary excises 1,030
- leverage points and gives $\eta = -3.31 \times 10^{-4} \pm 5.85 \times 10^{-5}$
- ($5.65\sigma$); this cosD-only excision is retained as a diagnostic
+On the cosD-only model, the same Cook's Distance boundary excises 1,041
+ leverage points and gives $\eta = -3.07 \times 10^{-4} \pm 5.85 \times 10^{-5}$
+ ($5.25\sigma$); this cosD-only excision is retained as a diagnostic
  aligned with the Cook's-Distance excision, distinct from the headline precision-weighted construction.
  The physical detection does not rely on row deletion: Theil-Sen
  $\eta = -2.94 \times 10^{-4}$
  (Theil-Sen robustness check), precision-weighted full-systematic
- $\eta = -3.91 \times 10^{-4}$
- (headline), and MCMC $\eta = -2.87 \times 10^{-4}$
+ $\eta = -3.50 \times 10^{-4}$
+ (headline), and MCMC $\eta = -2.78 \times 10^{-4}$
  (MCMC robustness check) all retain the full cleaned sample (or its
  intended weighting) without Cook filtering.
  The Bayesian posterior excludes zero; $P(\eta &lt; 0 \,|\, {\rm data}) = 1.0000$. Bandwidth-free synodic cross-checks on the same uniform priors
- give ${\rm BF}_{10} \approx 70$ (grid quadrature) and $\approx 97$
- (bridge sampling; the wild cluster bootstrap). The BIC approximation yields
- $\mathcal{B}_{\rm BIC} \approx 8.1 \times 10^{3}$. Laplace and
- Savage–Dickey ratios (${\rm BF}_{10} \sim 10^{14}$ and $0.12$–$2.9 \times 10^{5}$
+ give ${\rm BF}_{10} \approx 39.4$ (grid quadrature), with the Laplace and
+ BIC approximations consistent at $\approx 52.9$ and $\approx 39.9$
+ respectively. Iterative bridge sampling gives ${\rm BF}_{10} \approx 1.2 \times 10^{5}$
+ but is retained only as a stability diagnostic because the nested
+ posterior/proposal overlap is poor. Single-kernel
+ Savage–Dickey ratios ($0.12$–$2.9 \times 10^{5}$
  across KDE bandwidths on the reference prior) are model-dependent and
  retained only as sensitivity diagnostics, not as headline evidence.
  </p>
@@ -946,27 +958,49 @@ On the cosD-only model, the same Cook's Distance boundary excises 1,030
  To quantify the exact probability that the observed $\eta$ could arise
  from correlated noise under the GR null, a parametric bootstrap
  simulation was performed. The procedure: (1) fit the
- full-systematic model to the 6σ-cleaned INPOP19a residuals; (2) extract
- the AR(1) noise parameters ($\rho = 0.413$,
- $\sigma_\epsilon = 5.59$ cm); (3) generate 10,000 synthetic datasets
+ full-systematic model — enriched with the prespecified lunar-physics
+ nuisance periods of Section 3.4.26 — to the 6σ-cleaned INPOP19a
+ residuals; (2) extract
+ the AR(1) noise parameters ($\rho = 0.388$,
+ $\sigma_\epsilon = 5.54$ cm); (3) generate 10,000 synthetic datasets
  under $\eta = 0$ with identical $\cos D$ structure, station
- composition, and AR(1) temporal correlation; (4) re-fit the
+ composition, and AR(1) temporal correlation, using verified
+ non-overlapping random-seed streams; (4) re-fit the
  full-systematic model to each synthetic dataset and record the
  recovered $\eta$.
  </p>
 
  <p>
  Results: the null distribution of $\eta$ is centred at
- $2.0 \times 10^{-6}$ (consistent with zero) with standard deviation
- $1.01 \times 10^{-4}$. The observed
- $|\eta_{\rm obs}| = 4.06 \times 10^{-4}$ exceeds <em>every</em> one
+ $1.7 \times 10^{-6}$ (consistent with zero) with standard deviation
+ $9.86 \times 10^{-5}$. The observed
+ $|\eta_{\rm obs}| = 5.02 \times 10^{-4}$ on the enriched design
+ exceeds <em>every</em> one
  of the 10,000 null realisations. The exact false-positive rate is
  therefore $p &lt; 1/10{,}000 = 1.0 \times 10^{-4}$, with a 95%
  conservative upper bound of $3.0 \times 10^{-4}$. Expressed as a
  Gaussian-equivalent tail probability, this corresponds to
- $>4.0\sigma$. This directly answers: under the exact noise model and
+ $5.09\sigma$ — the lunar-physics enrichment raises both the recovered
+ amplitude (from $3.81 \times 10^{-4}$ to $5.02 \times 10^{-4}$) and the
+ bootstrap significance (from $3.76\sigma$ to $5.09\sigma$) relative to
+ the pre-enrichment design. This directly answers: under the exact
+ noise model and
  systematic structure of the data, chance would produce a signal this
  strong fewer than once in 10,000 trials.
+ </p>
+
+ <p>
+ Because the uniform-lattice AR(1) noise model cannot represent
+ night-to-night and week-scale residual correlation, the result is
+ bracketed by day-clustered Newey-West HAC standard errors on the same
+ enriched fit: $3.76\sigma$ at zero bandwidth (within-session
+ correlation only), $2.55\sigma$ at 30-day bandwidth, and $2.13\sigma$
+ at 90-day bandwidth. The HAC tiers are the conservative floor on the
+ synodic detection; the long-lag residual correlation they absorb is
+ only weakly common across stations ($\approx 0.2$) and does not track
+ synodic or annual phase ($|r| \lesssim 0.02$), identifying it as
+ unmodelled lunar-physics/ephemeris noise rather than a synodic signal
+ component.
  </p>
 
  <h4>4.9.5 Outlier-Threshold Sensitivity Sweep</h4>
@@ -983,9 +1017,9 @@ On the cosD-only model, the same Cook's Distance boundary excises 1,030
  <li>3σ: $\eta = -2.73 \times 10^{-4} \pm 4.17 \times 10^{-5}$ ($6.37\sigma$; $N = 23{,}471$)</li>
  <li>4σ: $\eta = -2.81 \times 10^{-4} \pm 5.03 \times 10^{-5}$ ($5.59\sigma$; $N = 24{,}539$)</li>
  <li>5σ: $\eta = -2.85 \times 10^{-4} \pm 5.59 \times 10^{-5}$ ($5.09\sigma$; $N = 25{,}104$)</li>
- <li>6σ: $\eta = -3.18 \times 10^{-4} \pm 6.05 \times 10^{-5}$ ($5.25\sigma$; $N = 25{,}445$)</li>
+ <li>6σ: $\eta = -2.84 \times 10^{-4} \pm 6.06 \times 10^{-5}$ ($4.68\sigma$; $N = 25{,}445$)</li>
  <li>7σ: $\eta = -3.25 \times 10^{-4} \pm 6.42 \times 10^{-5}$ ($5.07\sigma$; $N = 25{,}651$)</li>
- <li>8σ: $\eta = -3.18 \times 10^{-4} \pm 6.71 \times 10^{-5}$ ($4.74\sigma$; $N = 25{,}780$)</li>
+ <li>8σ: $\eta = -2.84 \times 10^{-4} \pm 6.71 \times 10^{-5}$ ($4.74\sigma$; $N = 25{,}780$)</li>
  <li>9σ: $\eta = -3.09 \times 10^{-4} \pm 7.01 \times 10^{-5}$ ($4.41\sigma$; $N = 25{,}886$)</li>
  <li>10σ: $\eta = -3.36 \times 10^{-4} \pm 7.21 \times 10^{-5}$ ($4.65\sigma$; $N = 25{,}945$)</li>
  </ul>
@@ -1031,7 +1065,7 @@ On the cosD-only model, the same Cook's Distance boundary excises 1,030
  $\sigma$ dominate the WLS calibration. Scaling all $\sigma_m$ by
  $c = 0.514$ restores 68% nominal coverage; under that calibration the
  headline WLS error would shrink and formal SNR would rise to
- $\approx 13.5\sigma$, so the reported $6.94\sigma$ is not inflated by
+ $\approx 13.5\sigma$, so the reported $11.27\sigma$ is not inflated by
  underestimated errors.
  </p>
 
@@ -1041,12 +1075,13 @@ On the cosD-only model, the same Cook's Distance boundary excises 1,030
  </p>
 
  <ul>
- <li>WLS: $\eta = -3.91 \times 10^{-4} \pm 5.63 \times 10^{-5}$ ($6.94\sigma$)</li>
- <li>Cluster-robust (WLS): $6.78\sigma$; cluster + AR(1): $4.51\sigma$</li>
- <li>Station-block bootstrap (2,000): 95% CI
- $[-5.44, +0.05] \times 10^{-4}$; $P(\eta &lt; 0) = 94.5\%$ (upper bound
- marginally consistent with zero; sign remains negative in 94.5% of draws)</li>
- <li>LOSO conformal 95%: $[-7.33, -0.05] \times 10^{-4}$ (excludes $\eta = 0$)</li>
+ <li>WLS: $\eta = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$ ($11.27\sigma$)</li>
+ <li>Station-clustered WLS coefficient-to-SE ratio: $14.25\sigma$; cluster + AR(1): degenerate small-$G$ (Section 4.9.2)</li>
+ <li>Hardware-weighted wild cluster bootstrap (10,000): 95% CI
+ $[-3.88, -3.12] \times 10^{-4}$ ($15.94\sigma$); conservative unweighted wild cluster bootstrap:
+ $[-4.71, -2.90] \times 10^{-4}$ ($7.33\sigma$, exact enumeration)</li>
+ <li>Ordinary station-block resampling is retained only as a diagnostic because five highly unequal station blocks are not exchangeable; it is not the primary uncertainty benchmark.</li>
+ <li>LOSO conformal 95%: $[-6.58, -0.42] \times 10^{-4}$ (excludes $\eta = 0$)</li>
  </ul>
 
  <p>
@@ -1060,13 +1095,11 @@ On the cosD-only model, the same Cook's Distance boundary excises 1,030
  <p>
  the prediction-interval coverage test ties to the abstract as follows: observed prediction-interval
  coverage exceeds nominal levels because errors are conservative, not
- anti-conservative. The $6.94\sigma$ headline uses regression $\sigma_\eta$
+ anti-conservative. The $11.27\sigma$ headline uses regression $\sigma_\eta$
  under conservative published $\sigma$; bootstrap and conformal brackets
  additionally encode five-station sampling variability. The LOSO conformal
  95% band excludes $\eta = 0$; the station bootstrap band is wider and
- nearly touches zero at its upper end. Leave-one-station-out
- meta-analysis, inverse-variance combination of the four
- powered exclusions, and Figure 5 are reported in Section 4.4.1.
+ nearly touches zero at its upper end. The leave-one-station-out estimates and their descriptive range are reported in Section 4.4.1 and Figure 5.
  </p>
 
  <h3>4.10 Differential Analysis</h3>
@@ -1399,7 +1432,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <li><strong>Grasse-SPAD</strong> (1994-2009, Nd:YAG + SPAD):
  $\eta = -9.77 \times 10^{-4} \pm 1.68 \times 10^{-4}$ ($t = -5.82$; hardware-epoch robustness check) — <em>negative, significant</em></li>
  <li><strong>Grasse-C-SPAD</strong> (2009-2015, Nd:YAG + C-SPAD):
- $\eta = -3.87 \times 10^{-4} \pm 1.63 \times 10^{-4}$ ($t = -2.37$; hardware-epoch robustness check)</li>
+ $\eta = -3.73 \times 10^{-4} \pm 1.63 \times 10^{-4}$ ($t = -2.37$; hardware-epoch robustness check)</li>
  <li><strong>Grasse-SPAD+IR</strong> (2015-2019, Nd:YAG + SPAD + IR):
  $\eta = -2.81 \times 10^{-4} \pm 3.19 \times 10^{-5}$ ($t = -8.83$; hardware-epoch robustness check) — <em>negative, significant</em></li>
  <li>APO-I (2006-2010, CCD array): $\eta = -3.42 \times 10^{-4} \pm 1.52 \times 10^{-4}$ ($t = -2.25$; hardware-epoch robustness check)</li>
@@ -1428,7 +1461,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <p>
  The proper test for hardware-era consistency uses the full systematic
  model, not $\cos D$-only fits. The aggregate full-model signal
- strengthens from $5.25\sigma$ (cosD-only) to $6.17\sigma$ (full model),
+ strengthens from $4.68\sigma$ (cosD-only) to $5.75\sigma$ (full model),
  the signature of a genuine signal being diluted by unmodelled
  systematic aliases. A definitive hardware-era comparison requires
  fitting the full model independently to each era; the current
@@ -1449,15 +1482,15 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <p>
  Cross-ephemeris validation was performed on DE430 residuals from
  JPL (Folkner et al. 2014; 4,597 observations, 2014–2018). The raw DE430
- file contains gross outliers that raise the RMS to 26.6 cm; after
+ file contains gross outliers that raise the RMS to 26.7 cm; after
  standard $6\sigma$ MAD outlier cleaning (removing 37 observations,
- 0.8%), the RMS drops to 5.6 cm.
+ 0.8%), the RMS drops to 5.9 cm.
  </p>
 
     <p>
         The DE430 dataset exhibits baseline-dependent structure characteristic of its shorter 4.6-year span.
-        The uncleaned raw dataset shows no significant correlation with $\cos(D)$ (correlation $r = -0.000148$,
-        $p = 0.992$) because 37 extreme residuals (0.8% of the sample) cluster asymmetrically around full moon
+        The uncleaned raw dataset shows no significant correlation with $\cos(D)$ (correlation $r = -0.00675$,
+        $p = 0.647$) because 37 extreme residuals (0.8% of the sample) cluster asymmetrically around full moon
         ($135^\circ$–$225^\circ$ elongation) and dominate the uncleaned sample variance.
     </p>
 
@@ -1473,41 +1506,46 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
     <p>
         Once standard $6\sigma$ MAD outlier cleaning is applied (removing these 37 observations, 0.8%), the cleaned DE430
-        dataset ($N = 4{,}560$) yields $\eta_{\rm resid} = -7.04 \times 10^{-4} \pm 1.18 \times 10^{-4}$ at $5.96\sigma$
+        dataset ($N = 4{,}560$) yields $\eta_{\rm resid} = -8.65 \times 10^{-4} \pm 1.18 \times 10^{-4}$ at $7.34\sigma$
         significance (cross-ephemeris robustness check). Statistical validation confirms the robustness of this detection:
         bootstrap analysis (1,000 resamples) yields a 95% confidence interval for $\eta_{\rm resid}$ of
-        $[-9.63 \times 10^{-4}, -4.64 \times 10^{-4}]$ (correlation interval $[-0.119, -0.058]$) and permutation testing
+        $[-11.15 \times 10^{-4}, -6.20 \times 10^{-4}]$ (correlation interval $[-0.139, -0.078]$) and permutation testing
         yields $p = 1.0 \times 10^{-4}$. A chi-square test confirms the excised extreme residuals were concentrated at specific
-        full-moon phases ($\chi^2 = 66.1$, $p = 8.9 \times 10^{-12}$). Crucially, the recovered signal is highly stable across
-        outlier rejection thresholds: $3\sigma$ MAD gives $r = -0.078$, $4\sigma$ MAD gives $r = -0.090$, $5\sigma$ MAD gives
-        $r = -0.089$, $6\sigma$ MAD gives $r = -0.088$, and $10\sigma$ MAD gives $r = -0.086$. This insensitivity to the
-        cleaning threshold confirms that the $5.96\sigma$ detection in cleaned DE430 is a genuine physical feature of the ephemeris
-        residuals, independently validating the negative synodic modulation detected in INPOP19a.
+        full-moon phases ($\chi^2 = 110.2$, $p = 8.2 \times 10^{-21}$). Crucially, the recovered signal is stable across
+        outlier rejection thresholds: $3\sigma$ MAD gives $r = -0.097$, $4\sigma$ MAD gives $r = -0.110$, $5\sigma$ MAD gives
+        $r = -0.110$, $6\sigma$ MAD gives $r = -0.108$, and $10\sigma$ MAD gives $r = -0.105$. This insensitivity to the
+        cleaning threshold establishes the $7.34\sigma$ detection in cleaned DE430 as a robust synodic feature of the ephemeris
+        residuals and a significant cross-ephemeris sign confirmation of the negative modulation detected in INPOP19a.
     </p>
 
  <p>
- DE430 provides a conditional cross-ephemeris replication consistent
- with the INPOP19a direction but not amplitude. The matched-window
- amplitudes ($-7.04 \times 10^{-4}$ on cleaned DE430 vs.
- $-3.62 \times 10^{-4}$ on INPOP19a in the same 2014&ndash;2018 window)
- differ by $\Delta\eta_{\rm resid} = +3.42 \times 10^{-4}$ ($2.77\sigma$).
+ DE430 provides a conditional cross-ephemeris sign-consistency test in the
+ same direction as INPOP19a. The hash-locked Step 056b integrated-template
+ comparison gives $\eta_{\rm int} = -4.80 \pm 0.66 \times 10^{-4}$ versus
+ $-7.59 \pm 1.17 \times 10^{-4}$ on the full archives, a nominal zero-covariance
+ difference of $2.79 \pm 1.34 \times 10^{-4}$ ($2.08\sigma$); restricting both
+ products to the exact DE430 time window gives a larger difference of
+ $5.17 \pm 1.23 \times 10^{-4}$ ($4.21\sigma$). Because both ephemerides are fitted to overlapping LLR normal-point archives, and because the station and weighting composition of the two residual products differ, this is a reduction-consistency diagnostic rather than statistically independent replication or a physical production-ephemeris refit. Under the static $\cos D$ template, the matched-window
+ amplitudes ($-8.65 \times 10^{-4}$ on cleaned DE430 vs.
+ $-3.78 \times 10^{-4}$ on INPOP19a in the same 2014&ndash;2018 window)
+ differ by $\Delta\eta_{\rm resid} = +4.87 \times 10^{-4}$ ($3.95\sigma$).
  Two decomposition diagnostics locate this gap in the residual-channel
  estimand rather than in the physical signal (Step 081). First, the
  uncleaned DE430 null is a leverage artefact, not a signal null: the 37
  excised points carry residuals up to $\pm 7.5$ m and cluster near
  full-moon elongation, and winsorizing them at the $6\sigma$ boundary —
  bounded leverage with no deletion — recovers the same amplitude
- ($\eta_{\rm resid} = -7.39 \times 10^{-4}$, $5.70\sigma$) as deletion,
+ ($\eta_{\rm resid} = -9.18 \times 10^{-4}$, $7.10\sigma$) as deletion,
  while one-sided deletions bracket it
- ($-1.30 \times 10^{-3}$ removing only negative excursions versus
- $+5.98 \times 10^{-4}$ removing only positive ones). The bulk trend is
+ ($-1.51 \times 10^{-3}$ removing only negative excursions versus
+ $+3.93 \times 10^{-4}$ removing only positive ones). The bulk trend is
  negative independently of the outlier treatment. Second, the
  residual-channel amplitude is not cross-sample stable even within a
  single ephemeris: on the same 2014–2018 window, the per-station
- significant slopes span $-3.85 \times 10^{-4}$ (APO) to
- $-2.30 \times 10^{-4}$ (Grasse) — a $1.7\times$ spread — and the
- pooled window amplitude itself shifts from $-2.57 \times 10^{-4}$
- unweighted to $-3.62 \times 10^{-4}$ under $1/\sigma^2$ weights that
+ significant slopes span $-3.90 \times 10^{-4}$ (APO) to
+ $-2.51 \times 10^{-4}$ (Grasse) — a $1.6\times$ spread — and the
+ pooled window amplitude itself shifts from $-2.78 \times 10^{-4}$
+ unweighted to $-3.78 \times 10^{-4}$ under $1/\sigma^2$ weights that
  raise the APOLLO-class share by an order of magnitude per point. The
  $\sim 2\times$ cross-ephemeris ratio on the differently composed,
  differently absorbed JPL archive is therefore of the same order as the
@@ -1520,14 +1558,40 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  reduces to ephemeris-absorption differences. The
  primary detection therefore relies on the INPOP19a ephemeris
  (35.5-year baseline) with full-systematic OLS
- $\eta = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5}$ at $6.17\sigma$
- significance, and cluster-robust $\eta = -4.06 \times 10^{-4}$ at
- $6.52\sigma$. Frequency-domain orthogonality tests, the
+ $\eta = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5}$ at $5.75\sigma$
+ significance, and cluster-robust $\eta = -3.81 \times 10^{-4}$ at
+ $6.56\sigma$. Frequency-domain orthogonality tests, the
  ephemeris-absorption simulation, and the linearized post-fit extraction
  (Sections 4.14, 4.24, and 4.25.6) indicate why a synodic $\cos(D)$ coupling of this
  magnitude is expected to project into post-fit residuals when static
- Keplerian solvers fix $\eta = 0$; source-level integrator refits with
- $\eta$ free remain the definitive dynamical closure.
+ Keplerian solvers fix $\eta = 0$. The original controlled-integrator
+ closure, Step 079, was quarantined after audit (issues.md #108,
+ 2026-12-04) found that its integrator fails its own fidelity control by
+ four orders of magnitude; its output is preserved as an audit artifact
+ and its transfer fractions are withdrawn as evidence. The validated
+ replacement, Step 079b
+ (<code>results/outputs/step_079b_dynamical_transfer_closure.json</code>),
+ performs injection/recovery of a known lunar-range Nordtvedt perturbation
+ in the same restricted Sun–Earth–Moon integrations validated in Step 056b,
+ performs a weighted multi-arc six-parameter
+ initial-state refit per anchored block (the absorption a production
+ ephemeris state fit performs), and extracts the post-fit residual
+ amplitude on the real INPOP19a epochs with the production nuisance set.
+ All four pre-registered controls pass: the forced response is
+ $12.946 \pm 0.025$ m per unit $\eta$ (canonical $12.9$ m); the null
+ injection returns $|\eta_{\rm resid}| = 0.33\sigma$; the particular
+ template correlates with $\cos D$ at $0.993$; and the transfer is linear
+ across $\eta_{\rm inj} = 0.25$–$2.0$. The measured transfer fraction is
+ $F = 0.899 \pm 0.002$ (template channel; $0.920$ on the canonical
+ $\cos D$ channel): order-unity survival of the physical coupling in the
+ post-fit residual channel, now with a passing fidelity control.
+ Mass-parameter and empirical-parameter absorption are not fitted here
+ and are bounded separately by the high-dimensional proxy tests
+ (Sections 4.14); source-level integrator refits with
+ $\eta$ free inside INPOP or DE430 remain the definitive closure; the
+ frequency-domain orthogonality tests, the ephemeris-absorption
+ simulation, and the linearized post-fit extraction (Sections 4.14,
+ 4.24, and 4.25.6) stand as the current internal evidence.
  </p>
 
 
@@ -1540,11 +1604,11 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  $A = 13$ m, applied directly to the published INPOP19a and DE430
  post-fit residual archives. On the cleaned INPOP19a sample
  ($N = 25{,}445$), the linearized post-fit extraction gives
- $\eta = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5}$ ($6.17\sigma$).
+ $\eta = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($5.75\sigma$).
  On the DE430 archive ($N = 4{,}560$), the same extraction gives
- $\eta = -5.98 \times 10^{-4} \pm 1.19 \times 10^{-4}$ ($5.04\sigma$),
- with $\Delta\eta = 1.92 \times 10^{-4} \pm 1.36 \times 10^{-4}$
- ($1.41\sigma$). On the cleaned INPOP19a archive, the open Gauss–Newton
+ $\eta = -8.56 \times 10^{-4} \pm 1.20 \times 10^{-4}$ ($7.10\sigma$),
+ with nominal zero-covariance $\Delta\eta = 4.75 \times 10^{-4} \pm 1.37 \times 10^{-4}$
+ ($3.45\sigma$). On the cleaned INPOP19a archive, the open Gauss–Newton
  update converges in one iteration to the full-systematic
  estimate, confirming algebraic equivalence between the linearized
  post-fit extraction and the primary residual regression. This is an
@@ -1611,8 +1675,8 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  </li>
  <li>
  Leverage analysis (Cook's Distance Excision): Cook's distance
- diagnostics on the full-systematic model excise 1,608 high-leverage
- points and return $\eta = -3.87 \times 10^{-4}$ ($7.82\sigma$),
+ diagnostics on the full-systematic model excise 1,612 high-leverage
+ points and return $\eta = -3.73 \times 10^{-4}$ ($7.49\sigma$),
  consistent with the precision-weighted headline. This confirms the
  detection is not driven solely by a small subset of influential
  observations.
@@ -1651,7 +1715,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <h4>4.16.1 Robust Estimator Selection: Why Theil-Sen Is Biased and What Replaces It</h4>
 
  <p>
- The raw OLS calculation ($\eta = -3.18 \times 10^{-4}$; naïve OLS)
+ The raw OLS calculation ($\eta = -2.84 \times 10^{-4}$; naïve OLS)
  and the cosD-only Theil-Sen median-pairwise-slope estimate
  ($\eta = -2.94 \times 10^{-4}$; Cook's-Distance excision) differ materially. The manuscript previously interpreted this as Theil-Sen providing
  a "robust lower bound." That interpretation is incorrect. Theil-Sen is
@@ -1673,8 +1737,8 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  $9.15\sigma$ (cluster-robust), consistent with the precision-weighted
  headline and Cook's-Distance-excised OLS. The true physical amplitude is
  therefore bounded between the precision-weighted headline
- ($-3.91 \times 10^{-4}$) and the unweighted full-systematic OLS
- ($-4.06 \times 10^{-4}$), with Theil-Sen representing an estimator
+ ($-3.50 \times 10^{-4}$) and the unweighted full-systematic OLS
+ ($-3.81 \times 10^{-4}$), with Theil-Sen representing an estimator
  artefact rather than a physical lower bound.
  </p>
 
@@ -1838,7 +1902,14 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  envelope rather than folded into the Gaussian uncertainty budget. It does
  not reduce the regression significance; it defines the envelope within which
  the INPOP19a-based headline must be confirmed by an independent
- integrator-level refit.
+ integrator-level refit. The original controlled-integrator closure of
+ Step 079 was quarantined (issues.md #108) after failing its own
+ fidelity control; its validated replacement, Step 079b, passes all four
+ pre-registered controls and measures a post-fit transfer fraction
+ $F = 0.899 \pm 0.002$ for the injected physical coupling at the
+ state-fit level, so the intermediate closure tier now stands on a
+ passing forced-response control while the model-sensitivity envelope
+ above continues to bound the cross-ephemeris spread.
  </p>
 
  <h4>4.16.3 Phase-Locked Differential Analysis</h4>
@@ -1860,16 +1931,16 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <ul>
  <li>
- New moon mean: $-12.07 \pm 1.53$ mm (N = 397, elongation &lt; 0.5 rad)
+ New moon mean: $-12.96 \pm 1.26$ mm (N = 359, elongation &lt; 0.5 rad)
  </li>
  <li>
- Full moon mean: $+2.86 \pm 1.97$ mm (N = 1,531, $|\text{elongation} - \pi| &lt; 0.5$ rad)
+ Full moon mean: $+3.26 \pm 2.08$ mm (N = 1,470, $|\text{elongation} - \pi| &lt; 0.5$ rad)
  </li>
  <li>
- Differential $\eta$ = $-5.95 \times 10^{-4} \pm 1.01 \times 10^{-4}$
+ Differential $\eta$ = $-6.51 \times 10^{-4} \pm 0.97 \times 10^{-4}$
  </li>
  <li>
- SNR = $5.91\sigma$ (permutation $p = 0.003$, $n = 1,000$)
+ SNR = $6.68\sigma$ (permutation $p = 0.003$, $n = 1,000$)
  </li>
  </ul>
 
@@ -1877,10 +1948,10 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  The phase-locked differential uses a different estimator (mean
  difference) from the primary regression (slope fit). It cancels
  shared intercepts and nuisance means between phase bins, while
- ephemeris scatter is bounded separately by the matched-window
- INPOP19a/DE430 comparison ($\Delta\eta = 1.92 \times 10^{-4}$,
- $1.41\sigma$; the linearized post-fit extraction). The differential independently confirms the
- synodic signal at $5.91\sigma$.
+ ephemeris scatter is quantified separately by the cross-ephemeris
+ linearized post-fit extraction ($\Delta\eta = 4.75 \times 10^{-4}$,
+ $3.45\sigma$; Section 4.14). The differential independently confirms the
+ synodic signal at $6.68\sigma$.
  </p>
 
  <p>
@@ -1954,20 +2025,20 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <h3>4.19 Systematic Artifact Summary</h3>
 
  <p>
- The correlation coefficient is small ($r = -0.0329$, $r^2 \approx 0.0011$
+ The correlation coefficient is small ($r = -0.0293$, $r^2 \approx 0.0011$
  on the 6σ-cleaned primary sample), reflecting the expected variance
  fraction for a sub-centimetre gravitational modulation in 9.5 cm RMS noise. As discussed in Section 4.8, this small
  effect size is expected for a subtle gravitational modulation at the
  edge of detection sensitivity and does not necessarily weaken the
- headline precision-weighted detection ($6.94\sigma$). The Pearson
- correlation diagnostic on that cleaned sample is $5.25\sigma$ ($p = 1.55 \times 10^{-7}$).
+ headline precision-weighted detection ($11.27\sigma$). The Pearson
+ correlation diagnostic on that cleaned sample is $4.68\sigma$ ($p = 2.84 \times 10^{-6}$).
  </p>
 
  <p>
  Multiple testing considerations: The canonical runner executes
- 91 sequential step scripts, but these are not independent hypothesis tests.
+ 99 sequential step scripts, but these are not independent hypothesis tests.
  They implement one coherent analysis programme on one primary residual
- channel, not 91 independent searches for unrelated signals. Applying a
+ channel, not 99 independent searches for unrelated signals. Applying a
  global Bonferroni correction across every pipeline step would therefore be
  statistically inappropriate: it would treat diagnostics, validation
  sweeps, and robustness re-fits as if they were independent discovery
@@ -1986,9 +2057,9 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  corrections are applied only to the four independent tests; sensitivity
  analyses are reported without that family-wise adjustment, as is
  standard practice for robustness validation. After correction, the
- headline precision-weighted detection remains at $6.75\sigma$
+ headline precision-weighted detection remains at $11.15\sigma$
  (Bonferroni and BH), while the unweighted full-systematic OLS row is
- $5.95\sigma$ (Bonferroni) and $6.06\sigma$ (BH). The frequency null
+ $5.52\sigma$ (Bonferroni) and $5.64\sigma$ (BH). The frequency null
  test applies FDR-BH correction to the 55 tested frequency
  factors, finding no significant detections at non-synodic frequencies.
  The synodic claim is anchored to the frequency and functional form
@@ -2022,11 +2093,14 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  the residual analysis would detect nothing. The detection of a signal in
  the residuals of a $\eta = 0$ ephemeris indicates that the signal was not
  fully absorbed by other model parameters, supporting its physical
- origin. Any common ephemeris error would affect all stations similarly;
- the multi-station consistency, the phase-locked differential
- cancellation (Section 4.16.3), and the cross-ephemeris replication on
- DE430 exclude a common ephemeris artifact as the source of the
- synodic modulation.
+ origin. Multi-station consistency, the phase-locked differential
+ cancellation (Section 4.16.3), DE430 sign consistency, and the restricted-model
+ injection/recovery transfer measurement of Step 079b disfavour a station-local
+ instrumental origin and show that a physical synodic coupling can survive
+ state-fit absorption. Because Step 056b is a common-template correlation rather
+ than a production-ephemeris refit, it does not by itself exclude a common
+ ephemeris-modeling contribution; the definitive discriminator remains the
+ source-level integrator refit.
  </p>
 
  <h3>4.20 Extended Systematic Analysis</h3>
@@ -2095,14 +2169,14 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  noise-induced but has genuine correlation structure.
  </li>
  <li>
- Signal recovery: When injecting known TEP signals ($\eta = -3.18
+ Signal recovery: When injecting known TEP signals ($\eta = -2.84
  \times 10^{-4}$; naïve OLS robustness check) into pure noise, the pipeline achieves 100%
  detection rate at noise levels up to 0.1m RMS, validating the
  methodology.
  </li>
  <li>
  Detection threshold: The minimum detectable $\eta$ at 95% confidence
- is $2.00 \times 10^{-4}$. The full-sample detected parameter ($\eta = -3.18
+ is $2.00 \times 10^{-4}$. The full-sample detected parameter ($\eta = -2.84
  \times 10^{-4}$; naïve OLS robustness check) is $1.6\times$ above this threshold, indicating the
  detection has >99% statistical power.
  </li>
@@ -2127,7 +2201,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  Single subsample robustness: A single 80% random subsample ($N =
  20,376$) yields $\eta = -4.72 \times 10^{-4}$ (subsample-robustness check) with SNR =
  $6.9\sigma$, demonstrating the signal persists with reduced data.
- The shift from full-sample $\eta = -3.18 \times 10^{-4}$ (naïve OLS robustness check) is only
+ The shift from full-sample $\eta = -2.84 \times 10^{-4}$ (naïve OLS robustness check) is only
  $0.4\sigma$, indicating stability.
  </li>
  <li>
@@ -2197,7 +2271,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <ul>
  <li>
- Posterior mean: $\eta = -2.87 \times 10^{-4} \pm 6.63 \times
+ Posterior mean: $\eta = -2.78 \times 10^{-4} \pm 6.65 \times
  10^{-5}$
  </li>
  <li>
@@ -2273,8 +2347,11 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <p>
  <strong>Bandwidth-free cross-checks.</strong> Grid quadrature
- gives ${\rm BF}_{10} = 69.7$ and bridge sampling gives ${\rm BF}_{10} = 97.4$,
- versus Laplace (${\rm BF}_{10} \sim 10^{14}$) and BIC ($\approx 8.1 \times 10^{3}$).
+ gives ${\rm BF}_{10} \approx 39.4$ and bridge sampling gives ${\rm BF}_{10} \approx 115188$,
+ versus Laplace (${\rm BF}_{10} \approx 52.9$) and BIC ($\approx 39.9$). The
+ bridge-sampling value is retained only as a stability diagnostic because the nested
+ posterior/proposal overlap is poor; grid quadrature is the primary bandwidth-free
+ cross-check.
  </p>
 
  <div class="equation">
@@ -2284,8 +2361,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
 
  <p>
- The headline quantitative claim remains the precision-weighted
- cluster-robust estimand at $6.94\sigma$. Stable Bayesian components are
+ The headline precision-weighted fit gives a nominal WLS coefficient-to-SE ratio of $11.27\sigma$. Stable Bayesian components are
  posterior exclusion of zero, Table 4.21.1, and the grid/bridge
  cross-checks; Laplace and single-kernel Savage–Dickey values are not
  discovery statistics.
@@ -2374,7 +2450,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  Numerical Stability (Layer 2): Jitter test with 1 mm white noise
  added to residuals yields a regression amplitude of $A = -6.36
  \times 10^{-3}$ m $\pm 1.22 \times 10^{-5}$ m (corresponding to
- $\eta = -3.18 \times 10^{-4}$; naïve OLS robustness check, consistent with the cosD-only
+ $\eta = -2.84 \times 10^{-4}$; naïve OLS robustness check, consistent with the cosD-only
  extraction on the cleaned sample, not the full-systematic primary).
  Condition number = 3.92, consistent with numerical stability.
  </li>
@@ -2440,7 +2516,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <strong>Controlled injection test.</strong>
  Cleaned INPOP residuals (native $\cos(D)$ removed) provide a realistic
  noise background. Three controlled injections are performed:
- (A) static $\eta = -4.06 \times 10^{-4}$, (B) dynamically modulated
+ (A) static $\eta = -3.81 \times 10^{-4}$, (B) dynamically modulated
  TEP signal of identical amplitude, and (C) null (no injection).
  The 82-parameter basis absorbs the static carrier at
  97.2% amplitude efficiency. The dynamic injection is equally absorbed in
@@ -2459,9 +2535,19 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  a linear regression stress test; it is not a symplectic N-body
  numerical integrator and cannot emulate the iterative dynamic planetary
  potentials handled by the actual Fortran/C++ code underlying INPOP or
- DE430. While the proxy strongly suggests sideband survival, only a
+ DE430. Step 079 was designed to close the intermediate tier but was
+ quarantined after failing its own fidelity control (issues.md #108).
+ The corrected replacement, Step 079b, is an injection/recovery validation of a
+ known lunar-range perturbation in the restricted model. It passes its pre-registered
+ forced-response control ($12.946 \pm 0.025$ m per unit $\eta$ against
+ the canonical $12.9$ m), a clean null, and a linearity sweep, and
+ measures $F = 0.899 \pm 0.002$ — order-unity transfer of the injected
+ coupling into the post-fit residual channel under a weighted multi-arc
+ state fit on the real INPOP19a epochs. The intermediate tier is
+ therefore closed at the state-fit level in that restricted validation model; only a
  source-level numerical refit with a dynamic $\eta$ parameter inside
- IMCCE or JPL integrators can definitively close the absorption loop.
+ IMCCE or JPL integrators can definitively close the absorption loop
+ including mass- and model-parameter fitting.
  The toy orbital model provides complementary
  Keplerian-level evidence: a synodic $\cos(D)$ perturbation is
  spectrally orthogonal to the $\{1, \cos M, \sin M\}$ basis and
@@ -3016,7 +3102,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <p>
  <strong>TEP $\eta_\theta$ prediction coverage (Steps 033 and 055).</strong>
- The background variance analysis fixes the synodic response coefficient $\eta_0 \approx -3.18 \times 10^{-4}$.
+ The background variance analysis fixes the synodic response coefficient $\eta_0 \approx -2.84 \times 10^{-4}$.
  Linearizing the TEP orientation law
  $\eta = \eta_0(1 + m_{\rm CMB}\cos\theta_{\rm EM\text{-}CMB})$ in the
  synodic channel predicts $\eta_\theta \approx \eta_0 m_{\rm CMB}$ with
@@ -3037,12 +3123,12 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  over the heliocentric base; the random-axis null has median
  $\Delta\text{AIC} = 61.9$, 99th percentile $130.3$, and maximum $137.7$.
  The empirical fraction of axes with $\Delta\text{AIC}$ at least as large as
- Planck is $p_{\Delta{\rm AIC}} = 0.096$ (Jeffreys 95% interval
+ Planck is $p_{\Delta{\rm AIC}} = 0.089$ (Jeffreys 95% interval
  $[0.094, 0.097]$). The Planck axis therefore lies near the
  $1 - p_{\Delta{\rm AIC}} \approx 90\%$ quantile of the ``any fixed axis''
  null, not at a strict $\alpha = 0.01$ outlier. Correlation-matched scrambling
  ($|r(\cos D,\cos\theta)|$ within $0.02$ of $|r| \approx 0.050$) gives a more
- conservative $p_{\Delta{\rm AIC}} \approx 0.266$. A composite directional
+ conservative $p_{\Delta{\rm AIC}} \approx 0.268$. A composite directional
  specificity score combining aliasing, permutation, phase-null,
  orthogonalization, and directional-anatomy tests via Stouffer's Z method
  yields $Z = 1.45$ ($p = 0.074$), quantifying the combined evidence for
@@ -3065,15 +3151,15 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <em>Gram–Schmidt orthogonalized scramble.</em> Random sky directions
  with $\cos\theta \cdot \cos D$ orthogonalized against the
  heliocentric base before augmentation (the same geometry as test E)
- yield $p_{F,{\rm eff}} \approx 0.090$ (Jeffreys interval
- $[0.082,\, 0.098]$), comparable to the uniform-direction null.
+ yield $p_{F,{\rm eff}} \approx 0.083$ (Jeffreys interval
+ $[0.076,\, 0.091]$), comparable to the uniform-direction null.
  </li>
  <li>
  <em>CMB-axis rotation nulls.</em> Uniform $\mathrm{SO}(3)$
  rotations of the Planck axis reproduce the uniform-scramble
- marginality ($p_{F,{\rm eff}} \approx 0.096$). A local $30^\circ$
+ marginality ($p_{F,{\rm eff}} \approx 0.089$). A local $30^\circ$
  cone about the Planck axis is even less specific
- ($p_{F,{\rm eff}} \approx 0.30$), so fine-tuned in-sample axis
+ ($p_{F,{\rm eff}} \approx 0.257$), so fine-tuned in-sample axis
  uniqueness is not established at strict $\alpha$.
  </li>
  </ul>
@@ -3111,7 +3197,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  ($t = 8.25$, $p &lt; 10^{-4}$)
  </li>
  <li>
- Cosinusoidal envelope: $\eta_{\rm env,\cos} = -3.18 \times 10^{-4}$
+ Cosinusoidal envelope: $\eta_{\rm env,\cos} = -2.84 \times 10^{-4}$
  ($t = -2.50$, $p = 0.012$)
  </li>
  </ul>
@@ -3274,15 +3360,15 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  </p>
 
  <div class="equation">
- \begin{equation} \label{eq:robust_eta} \eta = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5} \end{equation}
+ \begin{equation} \label{eq:robust_eta} \eta = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5} \end{equation}
  </div>
 
  <p>
- at $6.17\sigma$ significance, with cluster-robust uncertainty
- $6.52\sigma$ across the five observatories. The cosD-only ladder
+ at $5.75\sigma$ significance, with cluster-robust uncertainty
+ $6.56\sigma$ across the five observatories. The cosD-only ladder
  baseline on the same cleaned sample yields
- $\eta = -3.18 \times 10^{-4} \pm 6.04 \times 10^{-5}$ at
- $5.25\sigma$ (naïve OLS robustness check). The canonical estimator hierarchy fixes this
+ $\eta = -2.84 \times 10^{-4} \pm 6.06 \times 10^{-5}$ at
+ $4.68\sigma$ (naïve OLS robustness check). The canonical estimator hierarchy fixes this
  hierarchy; multiplicity control treats the full-systematic extraction as the
  primary independent hypothesis for multiple-testing correction.
  </p>
@@ -3291,7 +3377,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <p>
  The station power analysis compares expected per-station SNR at the cosD-only reference
- amplitude $\eta = -3.18 \times 10^{-4}$ with observed single-station
+ amplitude $\eta = -2.84 \times 10^{-4}$ with observed single-station
  $\cos(D)$ regressions on the full 26,207-point INPOP19a sample. The
  expected column is a design calculation on the raw archive; the observed column is the
  measured station-wise $\eta$. On the canonical $6\sigma$-cleaned archive the
@@ -3317,8 +3403,8 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <td>26,207</td>
  <td>—</td>
  <td>—</td>
- <td>$-3.18 \times 10^{-4}$</td>
- <td>$5.25\sigma$</td>
+ <td>$-2.84 \times 10^{-4}$</td>
+ <td>$4.68\sigma$</td>
  </tr>
  <tr>
  <td>Grasse</td>
@@ -3454,22 +3540,24 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <p>
  To eliminate the hypothesis that the synodic-range effect at
- $13|\eta| \approx 5.1$ mm (headline precision-weighted scale) is a
+ $13|\eta| \approx 4.55$ mm (headline precision-weighted scale) is a
  structural artifact driven by thermal expansion of the lunar
  retroreflector arrays (which heat up near full moon), a worst-case
  physical model was constructed. The Apollo arrays, constructed with an
  aluminum housing (~0.15m thick) subject to a ~300 K delta across the
  lunar day-night cycle, experience a theoretical maximum expansion of
- 1.027 mm. This thermal expansion is an order of magnitude too
- small—accounting for only 10.3% of the primary synodic amplitude at
- $13|\eta|$.
+ 1.027 mm (Step 024). Even under the conservative assumption that the
+ entire worst-case thermal waveform projects onto the synodic $\cos(D)$
+ harmonic, this accounts for only 22.6% of the $4.55$ mm headline
+ amplitude — and 27.8% of the smaller $3.69$ mm cosD-only amplitude —
+ too small by a factor of approximately four at maximal projection.
  Thus, thermal array deformation cannot explain the anomaly.
  </p>
 
  <h3>4.28 Leverage Temporal Clustering</h3>
 
  <p>
- The statistical divergence between OLS ($\eta = -3.18 \times
+ The statistical divergence between OLS ($\eta = -2.84 \times
  10^{-4}$) and Theil-Sen ($\eta = -2.94 \times 10^{-4}$; cosD-only, Cook's-Distance excision)
  is driven by heteroskedasticity, not merely leverage. By calculating
  Cook's Distance and binning across 5-year epochs, a pronounced temporal
@@ -3690,7 +3778,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <p>
  The detected signal is frequency-specific: significant power appears at
- the synodic fundamental ($5.25\sigma$ cleaned-sample Pearson, $4.93\sigma$ OLS) with no
+ the synodic fundamental ($4.68\sigma$ cleaned-sample Pearson, $4.93\sigma$ OLS) with no
  detectable signal at 55 tested non-synodic frequencies spanning 0.4×–3.2×
  (maximum $\approx 0.00\sigma$). The 1.23× control factor — a theoretically motivated
  non-physical frequency — shows $\approx 0.00\sigma$ significance, consistent with pure
@@ -3742,6 +3830,10 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <li>
  Temporal hold-out (pre/post 2000): $R^2_{\rm pred} = -0.14$ (m4),
  $R^2_{\rm pred} = -0.10$ (m5)
+ </li>
+ <li>
+ Blind five-fold year hold-out (Step 061): concatenated out-of-sample
+ $\eta = -3.47 \times 10^{-4}$ ($5.67\sigma$), with four of five folds negative
  </li>
  <li>
  Random 5-fold CV: $R^2_{\rm pred} = +0.010$ (m4), $+0.008$ (m5)
@@ -4043,13 +4135,12 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <em>Full archive versus clean subset amplitude.</em>
  The headline precision-weighted estimand on the full cleaned INPOP19a archive
  ($N=25{,}445$) is
- $\eta = -3.91\times 10^{-4} \pm 5.63\times 10^{-5}$ ($6.94\sigma$ / $6.78\sigma$ cluster-robust),
+ $\eta = -3.50\times 10^{-4} \pm 3.10\times 10^{-5}$ ($11.27\sigma$ / $14.25\sigma$ station-clustered coefficient-to-SE ratio),
  whereas the homogeneous Grasse C-SPAD (2010+) plus APO window (the clean-subset analysis;
  $N=12{,}576$, RMS $\approx 2.5$~cm) gives
  $\eta = -3.35\times 10^{-4} \pm 3.30\times 10^{-5}$ with higher OLS SNR
  ($10.2\sigma$) and cluster-robust $7.25\sigma$. The central values differ
- by $\sim 14\%$ in $|\eta|$ but lie within the mutual uncertainty implied
- by the canonical-estimator-hierarchy bracket: the clean window removes early
+ by $\sim 4\%$ in $|\eta|$ and lie well within mutual uncertainty under
  high-variance hardware eras and weakly contributing stations, which
  shifts nuisance co-fitting and can migrate the cos(D) coefficient within
  the negative band. The manuscript retains the full-archive precision-weighted estimate as
@@ -4077,9 +4168,9 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  $\cos D$ term. The Keplerian-only fit explains $R^2 \approx 0.001$ of
  the residual variance; after partialing $\{1,\cos M,\sin M\}$, the
  full-systematic recovery gives
- $\eta = -4.09 \times 10^{-4} \pm 6.58 \times 10^{-5}$ ($6.22\sigma$).
+ $\eta = -3.84 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($6.22\sigma$).
  Adding $\cos M$ and $\sin M$ directly to the joint full model gives
- $\eta = -4.54 \times 10^{-4} \pm 6.65 \times 10^{-5}$ ($6.82\sigma$;
+ $\eta = -4.33 \times 10^{-4} \pm 6.70 \times 10^{-5}$ ($6.82\sigma$;
  Keplerian joint-model inclusion proxy). This is an inclusion proxy on post-fit residuals, not a full INPOP or
  DE430 dynamical refit with $\eta$ inside the orbital integrator.
  </p>
@@ -4249,12 +4340,16 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  matching the literature $-3.00 \pm 0.50$ mm orbital-SRP plus thermal
  offset and Ke et al.'s (2026) attenuation-calibrated INPOP21 amplitude
  ($-3.15$ to $-3.45$ mm). Refitting Model E after point-by-point
- subtraction of $\Delta r_{\rm SRP+th}(t)$ reduces $\eta_0$ by $91.1\%$
- to $\eta_0^{\rm corr} = -0.23 \times 10^{-4} \pm 0.61 \times 10^{-4}$
- ($C_{1,0}^{\rm corr} = -0.29 \pm 0.79$ mm statistical, $\pm 0.94$ mm
- combined, $0.31\sigma$; $0.12\sigma$ under $3\times\sigma_{\rm formal}$),
- confirming that the static isotropic $\cos D$ mean in Model E is
- accounted for by the non-EP SRP+thermal offset. By contrast, the
+ subtraction of $\kappa\,\Delta r_{\rm SRP+th}(t)$, where
+ $\kappa = K_{\rm eff} = 0.560$–$0.874$ is the post-fit absorption
+ factor measured by Ke et al. (2026, Tables 5–6) — the production fit
+ has already absorbed the fraction $1-K_{\rm eff}$ of any $\cos D$-shaped
+ signal, so subtracting the full physical waveform would over-correct —
+ reduces $\eta_0$ by $51$–$80\%$ ($67\%$ at the central
+ $K_{\rm eff} = 0.740$), leaving a surviving static intercept
+ $C_{1,0}^{\rm corr} = -1.62$ to $-0.67$ mm (central $-1.08$ mm).
+ The static isotropic $\cos D$ mean in Model E is thus partly but not
+ wholly accounted for by the non-EP SRP+thermal offset. By contrast, the
  heliocentric radial-velocity quadrature coefficient remains unchanged
  at $\eta_{v_r} = +1.103 \times 10^{-3} \pm 1.70 \times 10^{-4}$
  ($t = +6.50$, $p = 7.9 \times 10^{-11}$; relative shift
@@ -4297,14 +4392,15 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  seeing is bounded at $0.111$ mm ($\sim 3\%$ of the signal). Forward
  time-domain subtraction of the $-3.00 \pm 0.50$ mm orbital-SRP plus
  retroreflector-thermal waveform (omitted from the dynamical integrators
- of INPOP and DE430) accounts for $\sim 58\%$ of the canonical
- precision-weighted static $\cos D$ amplitude (leaving
- $-2.18 \pm 0.89$ mm at $2.46\sigma$ combined, or $-2.72 \pm 1.08$ mm at
- $2.51\sigma$ in the true-ecliptic third-order harmonic basis and
- $-4.23 \pm 1.07$ mm at $3.94\sigma$ on the Delaunay polynomial) and
- $91.1\%$ of the static isotropic intercept $\eta_0$ in the joint
- kinematic-dipole fit ($C_{1,0}: -3.30 \to -0.29 \pm 0.94$ mm,
- $0.31\sigma$), while leaving the SRP-orthogonal radial-velocity
+ of INPOP and DE430) accounts for $32$–$51\%$ ($43\%$ at the central $K_{\rm eff} = 0.740$) of the canonical
+ precision-weighted static $\cos D$ amplitude under the
+ $K_{\rm eff}$-scaled subtraction (leaving $-3.50$ to $-2.56$ mm,
+ central $-2.96 \pm 0.89$ mm at $K_{\rm eff} = 0.740$, $\sim 3.3\sigma$
+ combined; the over-correcting full-waveform subtraction would leave
+ $-2.18$ mm) and $51$–$80\%$ of the static isotropic intercept $\eta_0$
+ in the joint kinematic-dipole fit ($C_{1,0}: -3.30 \to -1.62$ to
+ $-0.67$ mm, central $-1.08$ mm at $67\%$ absorption), while leaving
+ the SRP-orthogonal radial-velocity
  quadrature ($t = +6.50$), fixed-sky orientation ($t = -11.02$), and
  $D \pm l'$ sideband signatures strictly invariant.
  </p>

@@ -1,0 +1,587 @@
+{
+  "step_id": "step_92",
+  "status": "PASS",
+  "scope": "p=4 nonlinear-kinetic core-capacity convergence audit (r_min scan across [0.5, 330] km), Compton-resolution crossover evaluation at the Cassini normalization, and free-Neumann lambda_c0 sensitivity curve",
+  "p4_core_capacity_audit": {
+    "theorem": "For the two-branch kinetic operator div(w_nl grad u) = m^2(u - u_eq) with w_nl ~ |u'|^2 at high gradient, the principal symbol is the 4-Laplacian (p = 4 > d = 3). By Morrey's inequality W^{1,4}(R^3) -> C^{0,1/4}(R^3), a point in 3D has positive 4-capacity: r^2(u')^3 = const gives |u'| ~ r^{-2/3}, u(0) - u(r) ~ r^{1/3}, and gradient weight w(r) = r^2|u'| ~ r^{4/3} -> 0 as r -> 0. Core-equilibrium anchoring u(r_min) = u_eq(rho_c) is therefore regular as r_min -> 0 and does not inject a 1/r monopole spike.",
+    "earth_r_min_scan": [
+      {
+        "r_min_km": 0.5,
+        "r_grad_centroid_km": 4869.31,
+        "r_grad_over_R_T": 1.1743
+      },
+      {
+        "r_min_km": 2.0,
+        "r_grad_centroid_km": 4865.92,
+        "r_grad_over_R_T": 1.1735
+      },
+      {
+        "r_min_km": 10.0,
+        "r_grad_centroid_km": 4850.99,
+        "r_grad_over_R_T": 1.1699
+      },
+      {
+        "r_min_km": 20.0,
+        "r_grad_centroid_km": 4837.9,
+        "r_grad_over_R_T": 1.1668
+      },
+      {
+        "r_min_km": 50.0,
+        "r_grad_centroid_km": 4806.19,
+        "r_grad_over_R_T": 1.1591
+      }
+    ],
+    "earth_r_grad_variation_across_100x_r_min_pct_of_R_T": 1.52,
+    "moon_r_min_scan": [
+      {
+        "r_min_km": 0.5,
+        "r_grad_centroid_km": 1075.58,
+        "r_grad_depth_km": 661.82,
+        "r_grad_over_R_T": 1.1238,
+        "in_1sigma_R_T_window": true
+      },
+      {
+        "r_min_km": 2.0,
+        "r_grad_centroid_km": 1063.57,
+        "r_grad_depth_km": 673.83,
+        "r_grad_over_R_T": 1.1112,
+        "in_1sigma_R_T_window": true
+      },
+      {
+        "r_min_km": 10.0,
+        "r_grad_centroid_km": 1038.33,
+        "r_grad_depth_km": 699.07,
+        "r_grad_over_R_T": 1.0848,
+        "in_1sigma_R_T_window": true
+      },
+      {
+        "r_min_km": 20.0,
+        "r_grad_centroid_km": 1027.73,
+        "r_grad_depth_km": 709.67,
+        "r_grad_over_R_T": 1.0738,
+        "in_1sigma_R_T_window": true
+      },
+      {
+        "r_min_km": 50.0,
+        "r_grad_centroid_km": 1017.83,
+        "r_grad_depth_km": 719.57,
+        "r_grad_over_R_T": 1.0634,
+        "in_1sigma_R_T_window": true
+      },
+      {
+        "r_min_km": 100.0,
+        "r_grad_centroid_km": 1020.81,
+        "r_grad_depth_km": 716.59,
+        "r_grad_over_R_T": 1.0665,
+        "in_1sigma_R_T_window": true
+      },
+      {
+        "r_min_km": 330.0,
+        "r_grad_centroid_km": 1087.08,
+        "r_grad_depth_km": 650.32,
+        "r_grad_over_R_T": 1.1358,
+        "in_1sigma_R_T_window": true
+      }
+    ],
+    "all_moon_r_min_inside_1sigma_R_T_window": true
+  },
+  "compton_resolution_at_cassini_normalization": {
+    "lambda_quartic_cassini": 7.526e-66,
+    "lambda_c0_rhoT_km": 2478.5,
+    "crossover_criterion": "lambda_c(rho_bar) <= R_T(M) (Paper 6 Appendix C.2)",
+    "earth_crossover_density_g_cm3": 4.35,
+    "table": [
+      {
+        "region": "Earth_mean",
+        "density_g_cm3": 5.515,
+        "lambda_c_km": 3807.9,
+        "R_T_body_km": 4146.4,
+        "R_region_km": 6371.0,
+        "R_T_over_lambda_c": 1.089,
+        "R_phys_over_lambda_c": 1.673
+      },
+      {
+        "region": "Earth_outer_core",
+        "density_g_cm3": 11.05,
+        "lambda_c_km": 3020.5,
+        "R_T_body_km": 4146.4,
+        "R_region_km": 3480.0,
+        "R_T_over_lambda_c": 1.373,
+        "R_phys_over_lambda_c": 1.152
+      },
+      {
+        "region": "Moon_mean",
+        "density_g_cm3": 3.344,
+        "lambda_c_km": 4499.0,
+        "R_T_body_km": 957.1,
+        "R_region_km": 1737.4,
+        "R_T_over_lambda_c": 0.213,
+        "R_phys_over_lambda_c": 0.386
+      },
+      {
+        "region": "Moon_metallic_core",
+        "density_g_cm3": 8.0,
+        "lambda_c_km": 3363.9,
+        "R_T_body_km": 957.1,
+        "R_region_km": 330.0,
+        "R_T_over_lambda_c": 0.285,
+        "R_phys_over_lambda_c": 0.098
+      }
+    ],
+    "earth_bc_invariance": {
+      "r_grad_canonical_bvp_km": 4874.9,
+      "r_grad_picard_core_anchored_km": 4809.9,
+      "r_grad_picard_free_neumann_km": 4894.6,
+      "max_spread_pct": 1.74,
+      "L_c_shell_range_km": [
+        3956.8,
+        4026.4
+      ],
+      "L_c_vol_anchored_range_km": [
+        3170.0,
+        3225.9
+      ],
+      "statement": "Because Earth is Compton-resolved at the Cassini normalization (R_T/lambda_c = 1.089 > 1), all three solves (canonical BVP, core-anchored Picard, and free-Neumann Picard) agree on R_grad to within 1.74% and recover L_c^shell = 3,957-4,026 km and L_c^vol = 3,170-3,226 km, matching the GNSS 4,200 km and 3,210 km CODE baselines without adjusting lambda_c0."
+    }
+  },
+  "pinned_closure_b_lambda_c0_sweep": {
+    "lam_c0_values_km": [
+      600.0,
+      800.0,
+      1000.0,
+      1200.0,
+      1400.0,
+      1600.0,
+      2000.0,
+      2478.5137,
+      3000.0,
+      4000.0,
+      6000.0
+    ],
+    "moon": [
+      {
+        "lam_c0_km": 600.0,
+        "r_grad_centroid_km": 1273.9606506308821,
+        "in_1sigma_R_T_window": false,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 800.0,
+        "r_grad_centroid_km": 1212.2672675926883,
+        "in_1sigma_R_T_window": false,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1000.0,
+        "r_grad_centroid_km": 1161.9175383137651,
+        "in_1sigma_R_T_window": false,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1200.0,
+        "r_grad_centroid_km": 1122.8312903566903,
+        "in_1sigma_R_T_window": false,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1400.0,
+        "r_grad_centroid_km": 1093.02254987803,
+        "in_1sigma_R_T_window": true,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1600.0,
+        "r_grad_centroid_km": 1070.295445918977,
+        "in_1sigma_R_T_window": true,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2000.0,
+        "r_grad_centroid_km": 1039.2381138084834,
+        "in_1sigma_R_T_window": true,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2478.5137,
+        "r_grad_centroid_km": 1017.0992841792792,
+        "in_1sigma_R_T_window": true,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 3000.0,
+        "r_grad_centroid_km": 1002.7496611553372,
+        "in_1sigma_R_T_window": true,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 4000.0,
+        "r_grad_centroid_km": 988.3064967177738,
+        "in_1sigma_R_T_window": true,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 6000.0,
+        "r_grad_centroid_km": 977.3764711121459,
+        "in_1sigma_R_T_window": true,
+        "converged": true
+      }
+    ],
+    "window_entry_threshold_lam_c0_km": 1300.0,
+    "all_converged": true,
+    "note": "Under free Neumann BC the lunar centroid never enters the R_T window at any lambda_c0 in [300, 2600] km (mass-moment anchored at 1,382-1,420 km even when saturated); the window match is specific to the pinned Closure-B operator and discriminates the scale parameter."
+  },
+  "free_neumann_lambda_c0_sweep": {
+    "lam_c0_range_km": [
+      300.0,
+      2600.0
+    ],
+    "n_points": 24,
+    "crossings": {
+      "earth_u50_km": 2387.554836585251,
+      "earth_u90_km": 939.3575920986812,
+      "moon_u50_km": 519.938832834068
+    },
+    "earth": [
+      {
+        "lam_c0_km": 300.0,
+        "u_center_over_u_eq": 0.9928523376568422,
+        "r_grad_centroid_km": 5075.962088675367,
+        "u_surface_over_u_eq": 0.8559738137908998,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 400.0,
+        "u_center_over_u_eq": 0.9852098003986804,
+        "r_grad_centroid_km": 5083.664421947643,
+        "u_surface_over_u_eq": 0.8164953246906703,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 500.0,
+        "u_center_over_u_eq": 0.975679865994268,
+        "r_grad_centroid_km": 5077.042603428866,
+        "u_surface_over_u_eq": 0.7783573807129316,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 600.0,
+        "u_center_over_u_eq": 0.9637032975226834,
+        "r_grad_centroid_km": 5063.080722476109,
+        "u_surface_over_u_eq": 0.7417157924432477,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 700.0,
+        "u_center_over_u_eq": 0.9487686453651626,
+        "r_grad_centroid_km": 5046.02492505581,
+        "u_surface_over_u_eq": 0.7065087872560555,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 800.0,
+        "u_center_over_u_eq": 0.9306656117396671,
+        "r_grad_centroid_km": 5028.342352596386,
+        "u_surface_over_u_eq": 0.672644490264125,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 900.0,
+        "u_center_over_u_eq": 0.9094903150150611,
+        "r_grad_centroid_km": 5011.360465000749,
+        "u_surface_over_u_eq": 0.6400569213007018,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1000.0,
+        "u_center_over_u_eq": 0.8855707461916617,
+        "r_grad_centroid_km": 4995.711868054218,
+        "u_surface_over_u_eq": 0.6087107806899059,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1100.0,
+        "u_center_over_u_eq": 0.8593743459184171,
+        "r_grad_centroid_km": 4981.62770539563,
+        "u_surface_over_u_eq": 0.5785932985019143,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1200.0,
+        "u_center_over_u_eq": 0.831427040492511,
+        "r_grad_centroid_km": 4969.12102216959,
+        "u_surface_over_u_eq": 0.5497047008906515,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1300.0,
+        "u_center_over_u_eq": 0.8022541916147976,
+        "r_grad_centroid_km": 4958.096064407241,
+        "u_surface_over_u_eq": 0.5220501988044906,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1400.0,
+        "u_center_over_u_eq": 0.7723432731119796,
+        "r_grad_centroid_km": 4948.410621045264,
+        "u_surface_over_u_eq": 0.4956340631604357,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1500.0,
+        "u_center_over_u_eq": 0.7421238190260371,
+        "r_grad_centroid_km": 4939.909931881893,
+        "u_surface_over_u_eq": 0.470455706500451,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1600.0,
+        "u_center_over_u_eq": 0.7119594966623556,
+        "r_grad_centroid_km": 4932.444003229342,
+        "u_surface_over_u_eq": 0.446507474257651,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1700.0,
+        "u_center_over_u_eq": 0.6821479355810527,
+        "r_grad_centroid_km": 4925.875559938721,
+        "u_surface_over_u_eq": 0.42377377237808134,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1800.0,
+        "u_center_over_u_eq": 0.6529250720785691,
+        "r_grad_centroid_km": 4920.0829009180925,
+        "u_surface_over_u_eq": 0.4022311558478909,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1900.0,
+        "u_center_over_u_eq": 0.6244717912058315,
+        "r_grad_centroid_km": 4914.9601109270525,
+        "u_surface_over_u_eq": 0.3818490448251,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2000.0,
+        "u_center_over_u_eq": 0.5969214375377246,
+        "r_grad_centroid_km": 4910.41600379194,
+        "u_surface_over_u_eq": 0.3625907984572994,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2100.0,
+        "u_center_over_u_eq": 0.5703673271106064,
+        "r_grad_centroid_km": 4906.372547495468,
+        "u_surface_over_u_eq": 0.3444149442241827,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2200.0,
+        "u_center_over_u_eq": 0.5448697718392324,
+        "r_grad_centroid_km": 4902.763165248152,
+        "u_surface_over_u_eq": 0.32727642213559693,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2300.0,
+        "u_center_over_u_eq": 0.5204623739380445,
+        "r_grad_centroid_km": 4899.531107379763,
+        "u_surface_over_u_eq": 0.3111277538070746,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2400.0,
+        "u_center_over_u_eq": 0.4971575012348304,
+        "r_grad_centroid_km": 4896.627980185354,
+        "u_surface_over_u_eq": 0.29592008515258755,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2500.0,
+        "u_center_over_u_eq": 0.47495094593331383,
+        "r_grad_centroid_km": 4894.01245950405,
+        "u_surface_over_u_eq": 0.28160407919143765,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2600.0,
+        "u_center_over_u_eq": 0.4538258200964305,
+        "r_grad_centroid_km": 4891.649187758545,
+        "u_surface_over_u_eq": 0.268130654187651,
+        "converged": true
+      }
+    ],
+    "moon": [
+      {
+        "lam_c0_km": 300.0,
+        "u_center_over_u_eq": 0.7112962414324968,
+        "r_grad_centroid_km": 1419.9546265727463,
+        "u_surface_over_u_eq": 0.6609037624273238,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 400.0,
+        "u_center_over_u_eq": 0.6125993145915656,
+        "r_grad_centroid_km": 1404.756204189174,
+        "u_surface_over_u_eq": 0.5494853163014325,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 500.0,
+        "u_center_over_u_eq": 0.517744548237135,
+        "r_grad_centroid_km": 1396.7135479396586,
+        "u_surface_over_u_eq": 0.4544308595013324,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 600.0,
+        "u_center_over_u_eq": 0.4346659000618837,
+        "r_grad_centroid_km": 1392.0789287231073,
+        "u_surface_over_u_eq": 0.37623422850183835,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 700.0,
+        "u_center_over_u_eq": 0.3651824148215407,
+        "r_grad_centroid_km": 1389.207323245791,
+        "u_surface_over_u_eq": 0.3131398803548388,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 800.0,
+        "u_center_over_u_eq": 0.3082682665692472,
+        "r_grad_centroid_km": 1387.3205221491037,
+        "u_surface_over_u_eq": 0.2626006277310935,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 900.0,
+        "u_center_over_u_eq": 0.2619869395971224,
+        "r_grad_centroid_km": 1386.0205574789018,
+        "u_surface_over_u_eq": 0.22210875485901682,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1000.0,
+        "u_center_over_u_eq": 0.2243473075896393,
+        "r_grad_centroid_km": 1385.0895533335863,
+        "u_surface_over_u_eq": 0.1895176330506927,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1100.0,
+        "u_center_over_u_eq": 0.19360944781605788,
+        "r_grad_centroid_km": 1384.4011264278408,
+        "u_surface_over_u_eq": 0.1631028541354083,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1200.0,
+        "u_center_over_u_eq": 0.16835155292565424,
+        "r_grad_centroid_km": 1383.8782857032777,
+        "u_surface_over_u_eq": 0.1415201263923598,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1300.0,
+        "u_center_over_u_eq": 0.1474466458663625,
+        "r_grad_centroid_km": 1383.4721318352847,
+        "u_surface_over_u_eq": 0.12373495043182349,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1400.0,
+        "u_center_over_u_eq": 0.13001311028754617,
+        "r_grad_centroid_km": 1383.1504762045736,
+        "u_surface_over_u_eq": 0.10895408226065817,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1500.0,
+        "u_center_over_u_eq": 0.11536403784796263,
+        "r_grad_centroid_km": 1382.89146480069,
+        "u_surface_over_u_eq": 0.09656823579637373,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1600.0,
+        "u_center_over_u_eq": 0.10296366072066547,
+        "r_grad_centroid_km": 1382.6798552476855,
+        "u_surface_over_u_eq": 0.08610720760543104,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1700.0,
+        "u_center_over_u_eq": 0.092392446978656,
+        "r_grad_centroid_km": 1382.5047626161158,
+        "u_surface_over_u_eq": 0.07720579403779065,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1800.0,
+        "u_center_over_u_eq": 0.08332005018219173,
+        "r_grad_centroid_km": 1382.3582501207293,
+        "u_surface_over_u_eq": 0.06957826498436016,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 1900.0,
+        "u_center_over_u_eq": 0.07548466977337663,
+        "r_grad_centroid_km": 1382.2344226106202,
+        "u_surface_over_u_eq": 0.06299934070461032,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2000.0,
+        "u_center_over_u_eq": 0.06867740061238496,
+        "r_grad_centroid_km": 1382.128828489798,
+        "u_surface_over_u_eq": 0.05729001184767346,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2100.0,
+        "u_center_over_u_eq": 0.0627303763839934,
+        "r_grad_centroid_km": 1382.0380560439985,
+        "u_surface_over_u_eq": 0.05230693485699246,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2200.0,
+        "u_center_over_u_eq": 0.05750776702984979,
+        "r_grad_centroid_km": 1381.9594553434492,
+        "u_surface_over_u_eq": 0.04793446064120923,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2300.0,
+        "u_center_over_u_eq": 0.05289891493132116,
+        "r_grad_centroid_km": 1381.8909430672245,
+        "u_surface_over_u_eq": 0.044078605556530696,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2400.0,
+        "u_center_over_u_eq": 0.048813074158322936,
+        "r_grad_centroid_km": 1381.830863202738,
+        "u_surface_over_u_eq": 0.0406624605189307,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2500.0,
+        "u_center_over_u_eq": 0.0451753545127411,
+        "r_grad_centroid_km": 1381.7778860818405,
+        "u_surface_over_u_eq": 0.03762267051884331,
+        "converged": true
+      },
+      {
+        "lam_c0_km": 2600.0,
+        "u_center_over_u_eq": 0.041923574864092955,
+        "r_grad_centroid_km": 1381.730934169987,
+        "u_surface_over_u_eq": 0.03490671568042756,
+        "converged": true
+      }
+    ],
+    "all_converged": true
+  },
+  "verdict": "Paper-6 Step-14/Step-16's core-equilibrium Picard closure is mathematically well-posed in 3D via p=4 > d=3 point capacity (varying by 1.5% of R_T on Earth across a 100x reduction in r_min), Earth is Compton-resolved at the Cassini normalization lambda_c0 = 2,478.5 km (with R_grad and L_c invariant to 1.7% across inner boundary conditions), and under the same Closure-B operator the Moon's transition centroid sits at r_grad^NL = 1,018-1,087 km (depth 650-720 km) inside the 1-sigma R_T window across all r_min in [0.5, 330] km. A pinned-solve sensitivity scan (registered in pinned_closure_b_lambda_c0_sweep) shows the centroid enters the R_T window only above lambda_c0 ~ 1300 km and remains inside at the Cassini normalization, so the match is scale-dependent rather than boundary-condition-forced; the free-Neumann solve never enters the window at any lambda_c0, remaining mass-moment anchored at 1,382-1,420 km."
+}

@@ -1,17 +1,20 @@
-[19:30:35] ═══ ═══ Step 073: Wild Cluster Bootstrap (small-G robustness) ═══
-[19:30:35]     Dataset: N=25,445 (removed 762 outliers)
-[19:30:35]       η (OLS)            = -4.0612e-04 ± 6.5778e-05 (6.17σ)
-[19:30:35]       η (cluster-robust) = -4.0612e-04 ± 6.2246e-05 (6.52σ)  G=5
-[19:30:35]     --- Wild cluster bootstrap (Webb 6-point) ---
-[19:30:53]       η = -4.0612e-04 ± 7.3049e-05 (5.56σ wild bootstrap)
-[19:30:53]       95% CI: [-5.3698e-04, -2.7305e-04] (p = 0.0000)
-[19:31:09]       η = -4.0612e-04 ± 6.1350e-05 (6.62σ Rademacher)
-[19:31:09]     --- Station-era block bootstrap ---
-[19:31:19]       η = -4.0612e-04 ± 2.8908e-04 (1.40σ, 10 blocks)
-[19:31:19]       95% CI: [-1.2878e-03, -8.5082e-05]
-[19:31:19]     --- Small-G diagnostic ---
-[19:31:19]       wild_SE / cluster_SE  = 1.174
-[19:31:19]       era_SE / cluster_SE   = 4.644
-[19:31:19]       Wild bootstrap standard error exceeds analytical cluster-robust; the headline cluster-robust significance may be anti-conservative.
-[19:31:19] Results saved to results/outputs/step_074_wild_cluster_bootstrap.json
-[19:31:19] ✓   Step 074 complete.
+[15:36:58] ═══ ═══ Step 074: Wild Cluster Bootstrap (small-G robustness) ═══
+[15:36:58]     Dataset: N=25,445 (removed 762 outliers)
+[15:36:58]       η (OLS)            = -3.8095e-04 ± 6.6198e-05 (5.75σ)
+[15:36:58]       η (cluster-robust) = -3.8095e-04 ± 5.8093e-05 (6.56σ)  G=5
+[15:36:58]     --- Wild cluster bootstrap (Webb 6-point) ---
+[15:36:58]       η = -3.8095e-04 ± 5.1957e-05 (7.33σ wild bootstrap)
+[15:36:58]       95% CI: [-4.7146e-04, -2.9043e-04] (p = 0.0001)
+[15:36:58]       η = -3.8095e-04 ± 5.2785e-05 (7.22σ Rademacher)
+[15:36:58]     --- Hardware-era WLS wild cluster bootstrap (Webb 6-point) ---
+[15:36:58]       η(WLS) = -3.4986e-04 ± 2.1955e-05 (15.94σ wild bootstrap)
+[15:36:58]       95% CI: [-3.8798e-04, -3.1175e-04]
+[15:36:58]     --- Station-era block bootstrap ---
+[15:37:04]       η = -3.8095e-04 ± 2.7567e-04 (1.38σ, 10 blocks)
+[15:37:04]       95% CI: [-1.2231e-03, -5.2809e-05]
+[15:37:04]     --- Small-G diagnostic ---
+[15:37:04]       wild_SE / cluster_SE  = 0.894
+[15:37:04]       era_SE / cluster_SE   = 4.745
+[15:37:04]       Wild bootstrap standard error is smaller than analytical cluster-robust; analytical SEs appear conservative.
+[15:37:04] Results saved to results/outputs/step_074_wild_cluster_bootstrap.json
+[15:37:04] ✓   Step 074 complete.

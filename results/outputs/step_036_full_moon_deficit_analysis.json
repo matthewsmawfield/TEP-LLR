@@ -1,7 +1,7 @@
 {
     "step_id": "step_036",
     "description": "Tests Murphy/Sabhlok full-moon deficit against TEP scalar-field predictions",
-    "timestamp": "2026-05-17T19:25:15.709447",
+    "timestamp": "2026-12-06T12:56:48.859583",
     "references": {
         "murphy_2010": "Murphy et al. 2010, PASP, 122, 892",
         "murphy_2014": "Murphy et al. 2014, Icarus, 231, 183",
@@ -9,50 +9,50 @@
     },
     "phase_analysis": {
         "full_moon": {
-            "n_observations": 840,
-            "mean_residual_m": 0.002310497116316834,
-            "std_residual_m": 0.049098157876712595,
-            "sem_residual_m": 0.0016940473888936447,
-            "correlation_r": 0.04701128433865136,
-            "correlation_p": 0.17343779791966202,
-            "eta": -0.00017776804785190318
+            "n_observations": 786,
+            "mean_residual_m": 0.00036748204054180497,
+            "std_residual_m": 0.043362706874595314,
+            "sem_residual_m": 0.0015466965320332423,
+            "correlation_r": -0.07591319029247828,
+            "correlation_p": 0.03334015984719822,
+            "eta": -3.3951548472205343e-05
         },
         "quarter_moon": {
-            "n_observations": 11033,
-            "mean_residual_m": -0.0005243343192203513,
-            "std_residual_m": 0.09908197292051027,
-            "sem_residual_m": 0.0009432956606113818,
-            "correlation_r": -0.030255278707222964,
-            "correlation_p": 0.0014812906204822657,
-            "eta": -0.0011413696934781347
+            "n_observations": 11132,
+            "mean_residual_m": -0.00016333025340863966,
+            "std_residual_m": 0.09948578821064549,
+            "sem_residual_m": 0.0009429191288976809,
+            "correlation_r": -0.027838952833625755,
+            "correlation_p": 0.0033089167934366084,
+            "eta": -0.001078583527002624
         },
         "new_moon": {
-            "n_observations": 160,
-            "mean_residual_m": -0.020880286683742425,
-            "std_residual_m": 0.013223344984590274,
-            "sem_residual_m": 0.001045397210936735,
-            "correlation_r": -0.18280285074417404,
-            "correlation_p": 0.020684479254467807,
-            "eta": -0.0016656739813306124
+            "n_observations": 177,
+            "mean_residual_m": -0.01977503321927509,
+            "std_residual_m": 0.01331704490474704,
+            "sem_residual_m": 0.0010009703907388422,
+            "correlation_r": -0.07652994917352038,
+            "correlation_p": 0.3113293965658946,
+            "eta": -0.0015770884253215726
         }
     },
     "model_comparison": {
         "tep_correlation": {
-            "r": -0.030440487729118233,
-            "p": 8.274104253274299e-07
+            "r": -0.028951325096493747,
+            "p": 2.7647318007778767e-06
         },
         "thermal_correlation": {
-            "r": 0.028827715630556625,
-            "p": 3.0482136242127727e-06
+            "r": 0.027328590145099314,
+            "p": 9.65652315864128e-06
         },
         "preferred_model": "TEP",
-        "r_tep_squared": 0.0009266232931865977,
-        "r_thermal_squared": 0.0008310371884762387
+        "r_tep_squared": 0.0008381792248428687,
+        "r_thermal_squared": 0.0007468518393188194
     },
     "illumination_geometry": {
-        "full_moon_subset_n": 1678,
-        "perihelion_correlation_r": 0.025363693037710498,
-        "perihelion_correlation_p": 0.29909510303716014,
+        "full_moon_subset_n": 1654,
+        "perihelion_correlation_r": 0.02986515928054047,
+        "perihelion_correlation_p": 0.22476658785959902,
         "interpretation": "Inconclusive"
     },
     "assessment": {

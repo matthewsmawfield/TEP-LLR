@@ -318,8 +318,8 @@ def cluster_robust_variance(X: np.ndarray, residuals: np.ndarray,
     cluster_ids : np.ndarray, shape (n,)
         Cluster identifier for each observation.
     small_sample_correction : bool, default True
-        If True, multiply the meat matrix by G/(G-1) (Cameron-Miller
-        finite-cluster correction).
+        If True, apply the CR1 finite-cluster correction
+        (G/(G-1)) * ((n-1)/(n-k)) (Cameron & Miller 2015).
 
     Returns
     -------
@@ -340,15 +340,18 @@ def cluster_robust_variance(X: np.ndarray, residuals: np.ndarray,
         mask = cluster_ids == g
         Xg = X[mask]
         ug = residuals[mask]
-        # Numerically stable: (Xg * ug[:, None]).T @ (Xg * ug[:, None])
-        # avoids overflow from np.outer(ug, ug) with large residuals.
-        Xg_ug = Xg * ug[:, np.newaxis]
-        meat += Xg_ug.T @ Xg_ug
+        # Liang-Zeger meat: outer product of the CLUSTER SCORE SUM.
+        # The within-cluster cross-products are the defining feature of
+        # cluster-robust inference; omitting them (e.g. summing
+        # observation-level outer products) silently reduces to a
+        # heteroskedasticity-robust estimator (Issue #131).
+        score_g = Xg.T @ ug
+        meat += np.outer(score_g, score_g)
 
     cov_cluster = XtX_inv @ meat @ XtX_inv
 
     if small_sample_correction and G > 1:
-        cov_cluster *= G / (G - 1)
+        cov_cluster *= (G / (G - 1)) * ((n - 1) / (n - k))
 
     se_cluster = np.sqrt(np.diag(cov_cluster))
 
@@ -926,9 +929,15 @@ def wild_cluster_bootstrap(
         weight_values = np.array([-1.0, 1.0])
         weight_probs = np.array([0.5, 0.5])
     elif weight_scheme == "webb":
-        sqrt3 = np.sqrt(3.0)
-        weight_values = np.array([-sqrt3, -1.0, -1.0 / sqrt3,
-                                   1.0 / sqrt3, 1.0, sqrt3])
+        # Canonical Webb 6-point distribution (Webb 2014; Cameron & Miller
+        # 2015): values +/-sqrt(3/2), +/-1, +/-sqrt(1/2) with probability
+        # 1/6 each, giving E[w]=0 and E[w^2]=1 exactly. The previously used
+        # {±sqrt(3), ±1, ±1/sqrt(3)} had E[w^2]=13/9, inflating bootstrap
+        # standard errors by ~20% (Issue #131).
+        sqrt32 = np.sqrt(1.5)
+        sqrt12 = np.sqrt(0.5)
+        weight_values = np.array([-sqrt32, -1.0, -sqrt12,
+                                   sqrt12, 1.0, sqrt32])
         weight_probs = np.full(6, 1.0 / 6.0)
     else:
         raise ValueError(f"weight_scheme must be 'rademacher' or 'webb', got {weight_scheme}")
@@ -936,26 +945,50 @@ def wild_cluster_bootstrap(
     # Pre-compute cluster masks for speed
     cluster_masks = {g: (cluster_ids == g) for g in unique_clusters}
 
-    beta_boot = np.empty(n_bootstrap, dtype=float)
+    # Exact enumeration for small G (Issue #131). For a linear fixed-design
+    # fit, the wild-bootstrap refit is LINEAR in the cluster weights:
+    #   beta*(w) = beta_hat + sum_g w_g * (X'X)^-1 X_g' u_g
+    # so the full bootstrap distribution can be enumerated exactly when
+    # len(weight_values)**G is manageable (6^5 = 7,776 for Webb/G=5).
+    n_weight_values = len(weight_values)
+    n_combinations = n_weight_values ** G
+    use_exact = n_combinations <= max(4 * n_bootstrap, 65536)
+    enumeration_size = None
 
-    for b in range(n_bootstrap):
-        # Draw cluster weights
-        w = rng.choice(weight_values, size=G, p=weight_probs)
-        w_map = {g: w_i for g, w_i in zip(unique_clusters, w)}
-
-        # Form wild residuals
-        u_star = np.empty(n, dtype=float)
-        for g in unique_clusters:
+    if use_exact:
+        import itertools
+        enumeration_size = int(n_combinations)
+        XtX_inv = np.linalg.pinv(X.T @ X, rcond=1e-10, hermitian=True)
+        A = np.empty((G, k), dtype=float)
+        for gi, g in enumerate(unique_clusters):
             mask = cluster_masks[g]
-            u_star[mask] = w_map[g] * u_hat[mask]
+            A[gi] = XtX_inv @ (X[mask].T @ u_hat[mask])
+        Atarget = A[:, target_idx]
+        beta_hat_target0 = float(beta_hat[target_idx])
+        # Vectorised enumeration in blocks of full weight-space layers
+        grid = np.array(list(itertools.product(weight_values, repeat=G)))
+        beta_boot = beta_hat_target0 + grid @ Atarget
+    else:
+        beta_boot = np.empty(n_bootstrap, dtype=float)
 
-        # Compute y*
-        with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
-            y_star = X @ beta_hat + u_star
+        for b in range(n_bootstrap):
+            # Draw cluster weights
+            w = rng.choice(weight_values, size=G, p=weight_probs)
+            w_map = {g: w_i for g, w_i in zip(unique_clusters, w)}
 
-        # Refit OLS
-        reg_b = robust_regression(y_star, X, weights=None, scale_errors_by_birge=False)
-        beta_boot[b] = reg_b["coefficients"][target_idx]
+            # Form wild residuals
+            u_star = np.empty(n, dtype=float)
+            for g in unique_clusters:
+                mask = cluster_masks[g]
+                u_star[mask] = w_map[g] * u_hat[mask]
+
+            # Compute y*
+            with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+                y_star = X @ beta_hat + u_star
+
+            # Refit OLS
+            reg_b = robust_regression(y_star, X, weights=None, scale_errors_by_birge=False)
+            beta_boot[b] = reg_b["coefficients"][target_idx]
 
     beta_hat_target = beta_hat[target_idx]
     se_boot = float(np.std(beta_boot, ddof=1))
@@ -968,9 +1001,22 @@ def wild_cluster_bootstrap(
     ci99_hi = float(np.percentile(beta_boot, 99.5))
 
     # Symmetric two-tailed p-value under H0: center bootstrap at zero
-    # (unrestricted wild bootstrap distribution is centered at beta_hat)
+    # (unrestricted wild bootstrap distribution is centered at beta_hat).
+    # Never report a literal p = 0.0: with exact enumeration the resolution
+    # bound is 1/n_combinations; with Monte Carlo use the plus-one correction.
     centered = beta_boot - beta_hat_target
-    p_two = float(np.mean(np.abs(centered) >= abs(beta_hat_target)))
+    n_exceed = int(np.sum(np.abs(centered) >= abs(beta_hat_target)))
+    if use_exact:
+        p_two = n_exceed / enumeration_size
+        p_upper_bound = 1.0 / enumeration_size if n_exceed == 0 else None
+        # Report the enumeration-resolution upper bound when exceedances are
+        # zero, so the field is never a spurious literal 0.0 and stays
+        # numeric for downstream consumers.
+        p_two_reported = p_two if n_exceed > 0 else p_upper_bound
+    else:
+        p_two = (n_exceed + 1.0) / (n_bootstrap + 1.0)
+        p_two_reported = p_two
+        p_upper_bound = None
 
     # Scale to user unit (e.g. η)
     beta_scaled = float(beta_hat_target / scale_factor)
@@ -983,10 +1029,23 @@ def wild_cluster_bootstrap(
         "ci_95_upper": ci95_hi,
         "ci_99_lower": ci99_lo,
         "ci_99_upper": ci99_hi,
-        "p_value_two_tailed": p_two,
+        "p_value_two_tailed": p_two_reported,
+        "p_value_two_tailed_raw": p_two,
+        "p_value_note": (
+            f"exact enumeration: zero exceedances among {enumeration_size:,} "
+            f"combinations; reported value is the resolution upper bound "
+            f"p < {p_upper_bound:.3e}"
+            if p_upper_bound is not None else
+            ("exact enumeration over all weight combinations" if use_exact
+             else "Monte Carlo with plus-one correction")
+        ),
+        "n_exceedances": n_exceed,
+        "p_upper_bound_zero_exceedance": p_upper_bound,
+        "exact_enumeration": bool(use_exact),
+        "enumeration_size": enumeration_size,
         "snr_bootstrap": float(abs(beta_hat_target) / max(se_boot, 1e-20)),
         "n_clusters": G,
-        "n_bootstrap": n_bootstrap,
+        "n_bootstrap": n_bootstrap if not use_exact else enumeration_size,
         "weight_scheme": weight_scheme,
         "beta_bootstrap": beta_boot.tolist(),
         "scaled": {
@@ -997,6 +1056,138 @@ def wild_cluster_bootstrap(
             "ci_95_upper": float(ci95_hi / scale_factor),
             "ci_99_lower": float(ci99_lo / scale_factor),
             "ci_99_upper": float(ci99_hi / scale_factor),
+        },
+    }
+
+
+def wild_cluster_bootstrap_fixed_design(
+    y: np.ndarray,
+    X: np.ndarray,
+    cluster_ids: np.ndarray,
+    observation_weights: np.ndarray = None,
+    n_bootstrap: int = 10000,
+    weight_scheme: str = "webb",
+    seed: int = 42,
+    target_idx: int = 0,
+    scale_factor: float = 1.0,
+) -> dict:
+    """Vectorised wild cluster bootstrap for a fixed weighted linear design.
+
+    For fixed X and fixed observation weights, the target coefficient is linear
+    in y.  Each wild bootstrap refit can therefore be evaluated exactly as
+    beta* = beta_hat + sum_g w_g^(b) C_g, where C_g is the cluster score
+    contribution.  This avoids 10,000 QR factorisations while implementing the
+    same estimand as the brute-force wild cluster bootstrap.
+    """
+    y = np.asarray(y, dtype=float)
+    X = np.asarray(X, dtype=float)
+    cluster_ids = np.asarray(cluster_ids)
+    n, k = X.shape
+    if observation_weights is None:
+        weights = np.ones(n, dtype=float)
+    else:
+        weights = np.asarray(observation_weights, dtype=float).copy()
+        if weights.shape != (n,) or not np.all(np.isfinite(weights)) or np.any(weights <= 0):
+            raise ValueError("observation_weights must contain one positive finite value per observation")
+        weights /= np.mean(weights)
+
+    reg = robust_regression(y, X, weights=weights, scale_errors_by_birge=False)
+    beta_hat = reg["coefficients"]
+    if not np.all(np.isfinite(beta_hat)):
+        raise ValueError("Reference weighted fit did not converge")
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        resid = y - X @ beta_hat
+
+    sqrt_w = np.sqrt(weights)
+    Xw = X * sqrt_w[:, None]
+    xtx = Xw.T @ Xw
+    e = np.zeros(k, dtype=float)
+    e[target_idx] = 1.0
+    z = np.linalg.solve(xtx, e)
+    leverage_score = weights * np.einsum("ij,j->i", X, z, optimize=False)
+
+    clusters = np.unique(cluster_ids)
+    G = len(clusters)
+    score = np.array([
+        float(np.sum(leverage_score[cluster_ids == g] * resid[cluster_ids == g]))
+        for g in clusters
+    ])
+
+    rng = np.random.default_rng(seed)
+    if weight_scheme == "rademacher":
+        values = np.array([-1.0, 1.0])
+    elif weight_scheme == "webb":
+        # Canonical Webb 6-point distribution: E[w]=0, E[w^2]=1 exactly
+        # (Issue #131). The old {±sqrt(3), ±1, ±1/sqrt(3)} had E[w^2]=13/9.
+        r32, r12 = np.sqrt(1.5), np.sqrt(0.5)
+        values = np.array([-r32, -1.0, -r12, r12, 1.0, r32])
+    else:
+        raise ValueError("weight_scheme must be 'rademacher' or 'webb'")
+
+    # Exact enumeration for small G (Issue #131): the linear form makes the
+    # full bootstrap distribution enumerable when len(values)**G is small.
+    n_combinations = len(values) ** G
+    use_exact = n_combinations <= max(4 * n_bootstrap, 65536)
+    enumeration_size = None
+    if use_exact:
+        import itertools
+        enumeration_size = int(n_combinations)
+        grid = np.array(list(itertools.product(values, repeat=G)))
+        beta_boot = beta_hat[target_idx] + grid @ score
+    else:
+        draws = rng.choice(values, size=(int(n_bootstrap), G), replace=True)
+        beta_boot = beta_hat[target_idx] + np.einsum("ij,j->i", draws, score, optimize=False)
+
+    beta0 = float(beta_hat[target_idx])
+    se = float(np.std(beta_boot, ddof=1))
+    ci95 = np.percentile(beta_boot, [2.5, 97.5])
+    ci99 = np.percentile(beta_boot, [0.5, 99.5])
+    centered = beta_boot - beta0
+    n_exceed = int(np.sum(np.abs(centered) >= abs(beta0)))
+    if use_exact:
+        p_two = n_exceed / enumeration_size
+        p_upper_bound = 1.0 / enumeration_size if n_exceed == 0 else None
+        p_two_reported = p_two if n_exceed > 0 else p_upper_bound
+    else:
+        p_two = (n_exceed + 1.0) / (int(n_bootstrap) + 1.0)
+        p_two_reported = p_two
+        p_upper_bound = None
+
+    return {
+        "beta_hat": beta0,
+        "se_bootstrap": se,
+        "ci_95_lower": float(ci95[0]),
+        "ci_95_upper": float(ci95[1]),
+        "ci_99_lower": float(ci99[0]),
+        "ci_99_upper": float(ci99[1]),
+        "p_value_two_tailed": p_two_reported,
+        "p_value_two_tailed_raw": p_two,
+        "p_value_note": (
+            f"exact enumeration: zero exceedances among {enumeration_size:,} "
+            f"combinations; reported value is the resolution upper bound "
+            f"p < {p_upper_bound:.3e}"
+            if p_upper_bound is not None else
+            ("exact enumeration over all weight combinations" if use_exact
+             else "Monte Carlo with plus-one correction")
+        ),
+        "n_exceedances": n_exceed,
+        "p_upper_bound_zero_exceedance": p_upper_bound,
+        "exact_enumeration": bool(use_exact),
+        "enumeration_size": enumeration_size,
+        "snr_bootstrap": float(abs(beta0) / max(se, 1e-20)),
+        "n_clusters": int(G),
+        "n_bootstrap": int(n_bootstrap) if not use_exact else enumeration_size,
+        "weight_scheme": weight_scheme,
+        "cluster_score_contributions": {str(g): float(v) for g, v in zip(clusters, score)},
+        "beta_bootstrap": beta_boot.tolist(),
+        "scaled": {
+            "beta": float(beta0 / scale_factor),
+            "se": float(se / scale_factor),
+            "snr": float(abs(beta0) / max(se, 1e-20)),
+            "ci_95_lower": float(ci95[0] / scale_factor),
+            "ci_95_upper": float(ci95[1] / scale_factor),
+            "ci_99_lower": float(ci99[0] / scale_factor),
+            "ci_99_upper": float(ci99[1] / scale_factor),
         },
     }
 

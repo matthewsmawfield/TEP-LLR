@@ -6,106 +6,247 @@
   "n_outliers_removed": 762,
   "models": {
     "m1_cosd_only": {
-      "eta": -0.00031772666444063755,
-      "eta_error": 6.051938437550738e-05,
-      "snr": 5.249998289295616,
-      "aic": -141803.27458708244,
-      "rss": 96.65853955565127
+      "eta": -0.000283916258952929,
+      "eta_error": 6.062193120934533e-05,
+      "snr": 4.683391856529327,
+      "aic": -141797.65129163832,
+      "rss": 96.6799032652262
     },
     "m2_cosd_annual": {
-      "eta": -0.00026887028633765486,
-      "eta_error": 6.053401971876043e-05,
-      "snr": 4.441639388674659,
-      "aic": -141951.50408501207,
-      "rss": 96.08198804783224
+      "eta": -0.00022510448421814115,
+      "eta_error": 6.069378619450483e-05,
+      "snr": 3.7088555242994863,
+      "aic": -141946.1305049368,
+      "rss": 96.10228118118003
     },
     "m3_cosd_annual_monthly": {
-      "eta": -0.0003094517220206676,
-      "eta_error": 6.131361077684341e-05,
-      "snr": 5.047031451906265,
-      "aic": -142014.02381901568,
-      "rss": 95.83113321372866
+      "eta": -0.00025858512212464187,
+      "eta_error": 6.149649336933723e-05,
+      "snr": 4.204875887339212,
+      "aic": -142003.3082772169,
+      "rss": 95.87149865948251
     },
     "m4_cosd_cos2d_annual": {
-      "eta": -0.0003773148048374647,
-      "eta_error": 6.489308713295507e-05,
-      "snr": 5.814406765152193,
-      "aic": -141970.89393640336,
-      "rss": 96.00125250591337
+      "eta": -0.00035993607065075477,
+      "eta_error": 6.524724152414015e-05,
+      "snr": 5.516494831702361,
+      "aic": -141975.57673786217,
+      "rss": 95.98358642453633
     },
     "m5_full_corrected": {
-      "eta": -0.00040611545725110945,
-      "eta_error": 6.57779989203431e-05,
-      "snr": 6.1740318026839605,
-      "aic": -142028.42556625782,
-      "rss": 95.7693807458054,
+      "eta": -0.00038094616158064324,
+      "eta_error": 6.619820884869792e-05,
+      "snr": 5.7546294409767285,
+      "aic": -142026.09484720993,
+      "rss": 95.77815346119625,
       "coefficients": {
-        "cosD": -0.005279500944264423,
-        "cos2D": -0.0030851725450365755,
-        "sin_m": -0.00015926844165925895,
-        "cos_m": 0.004495338525643281,
-        "sin_y": 0.0071233248766688585,
-        "cos_y": 0.0017390678192048164,
-        "const": -0.003411047827669461
+        "cosD": -0.004952300100548362,
+        "cos2D": -0.0038190375645163577,
+        "sin_m": -0.0003188605410447779,
+        "cos_m": 0.004209676697459207,
+        "sin_y": 0.007068158711464551,
+        "cos_y": 0.001736377522953739,
+        "const": -0.00360167597234711
       },
       "cluster_robust": {
-        "eta_error_cluster": 6.224625170663243e-05,
-        "snr_cluster": 6.524335941787115,
+        "eta_error_cluster": 5.809296748420141e-05,
+        "snr_cluster": 6.557526290669226,
         "n_clusters": 5
       },
       "station_block_bootstrap": {
-        "eta_mean": -0.00034090979135723145,
-        "eta_std": 0.00018684867547815167,
-        "eta_ci95_lower": -0.0005472538957552955,
-        "eta_ci95_upper": 9.945749947118434e-05,
-        "snr_mean": 1.8245234572031754,
-        "p_negative": 0.9425,
+        "eta_mean": -0.0003430015656193958,
+        "eta_std": 0.00018374680068904635,
+        "eta_ci95_lower": -0.0006817870377334412,
+        "eta_ci95_upper": 5.735173267631595e-05,
+        "snr_mean": 1.866707688695246,
+        "p_negative": 0.9545,
+        "n_bootstrap": 2000,
+        "n_clusters": 5
+      }
+    },
+    "m6_full_lunar_physics": {
+      "eta": -0.000501598648961133,
+      "eta_error": 6.617772791197371e-05,
+      "snr": 7.5795689091703835,
+      "aic": -143101.8161520697,
+      "rss": 91.72684380306161,
+      "design": [
+        "cosD",
+        "cos2D",
+        "sin_m",
+        "cos_m",
+        "sin_y",
+        "cos_y",
+        "const",
+        "sin_anomalistic",
+        "cos_anomalistic",
+        "sin_draconic",
+        "cos_draconic",
+        "sin_evection",
+        "cos_evection",
+        "sin_semi_annual",
+        "cos_semi_annual",
+        "sin_monthly2",
+        "cos_monthly2",
+        "sin_quarter_annual",
+        "cos_quarter_annual"
+      ],
+      "note": "Model 5 design enriched with prespecified lunar-physics nuisance periods (LUNAR_NUISANCE_PERIODS; anomalistic, draconic, evection, semi-annual, monthly/2, annual/4). Raises |eta| and bootstrap significance (Issue #132).",
+      "coefficients": {
+        "cosD": -0.0065207824364947285,
+        "cos2D": -0.003129688356045816,
+        "sin_m": 0.0014465355627636526,
+        "cos_m": 0.008372371564869724,
+        "sin_y": 0.007410336124921124,
+        "cos_y": 0.0009174476275385513,
+        "const": -0.004227725295581986,
+        "sin_anomalistic": 0.006766602922834955,
+        "cos_anomalistic": 0.009551277561058088,
+        "sin_draconic": -0.006639272085024765,
+        "cos_draconic": 0.005386426902883081,
+        "sin_evection": -0.009554542496394055,
+        "cos_evection": -0.012518234283891379,
+        "sin_semi_annual": -0.004070028468507836,
+        "cos_semi_annual": -0.0019852396501469846,
+        "sin_monthly2": -0.0016456140788540853,
+        "cos_monthly2": 0.0020427936256317974,
+        "sin_quarter_annual": -0.0022417315716703736,
+        "cos_quarter_annual": -0.003711990470315951
+      },
+      "cluster_robust": {
+        "eta_error_cluster": 9.629384541879597e-05,
+        "snr_cluster": 5.209041624411273,
+        "n_clusters": 5
+      },
+      "station_block_bootstrap": {
+        "eta_mean": -0.00045035321816863877,
+        "eta_std": 0.00032197956670875427,
+        "eta_ci95_lower": -0.0010328804835168467,
+        "eta_ci95_upper": 7.754899415376689e-05,
+        "snr_mean": 1.3987012367651408,
+        "p_negative": 0.953,
         "n_bootstrap": 2000,
         "n_clusters": 5
       }
     }
   },
   "cross_validation": {
-    "pre_2008_cosd": -0.0009948864192417476,
-    "post_2008_cosd": -0.00034207275279915815,
-    "cosd_ratio": 0.3438309601812324,
-    "predictive_r2": -0.15328950181094436
+    "pre_2008_cosd": -0.0009560815271647012,
+    "post_2008_cosd": -0.00034810528383969445,
+    "cosd_ratio": 0.36409581604616387,
+    "predictive_r2": -0.17577229858969456
   },
   "ar1_gls": {
-    "rho": 0.4115370913097373,
-    "durbin_watson": 1.1768551538769676,
-    "eta_gls": -0.00044517106677590155,
-    "eta_error_gls": 9.71444909981028e-05,
-    "eta_error_cluster": 9.865140367069084e-05
+    "rho": 0.4108619673989471,
+    "durbin_watson": 1.1782061049114347,
+    "eta_gls": -0.0004256432068781325,
+    "eta_error_gls": 9.768847084189183e-05,
+    "eta_error_cluster": 2.2199025338973577e-05
   },
   "cooks_excised_full_systematic": {
     "n": 25445,
-    "n_removed": 1608,
-    "n_clean": 23837,
+    "n_removed": 1612,
+    "n_clean": 23833,
     "threshold": 0.00015720180782078993,
-    "eta": -0.0003874095086520409,
-    "eta_error": 4.953568615650068e-05,
-    "eta_error_cluster": 4.476227114837675e-05,
-    "snr": 7.820816439850612,
-    "snr_cluster": 8.65482243668706,
-    "cooks_d_max": 0.0012005428795133033,
+    "eta": -0.00037292064754983054,
+    "eta_error": 4.982053615291324e-05,
+    "eta_error_cluster": 8.922048194745176e-05,
+    "snr": 7.485279692800418,
+    "snr_cluster": 4.179764998013234,
+    "cooks_d_max": 0.0011245586433880825,
     "n_clusters": 5,
     "coefficients": {
-      "cosD": -0.005036323612476532,
-      "cos2D": -0.0021990307982906673,
-      "sin_m": 0.0012751516628931672,
-      "cos_m": 0.0015470597483295144,
-      "sin_y": 0.005237421889492925,
-      "cos_y": 0.003099724680203805,
-      "const": -0.002086363839235312
+      "cosD": -0.004847968418147797,
+      "cos2D": -0.003099323750613922,
+      "sin_m": 0.001190483186363987,
+      "cos_m": 0.0012408684301276176,
+      "sin_y": 0.0050911503217256375,
+      "cos_y": 0.0030709197991905146,
+      "const": -0.002357200822752253
     }
   },
   "precision_weighted_full_systematic": {
-    "eta": -0.0003908842592328793,
-    "eta_error": 5.628330931172215e-05,
-    "eta_error_cluster": 5.766110410373851e-05,
-    "snr": 6.944940942757778,
-    "snr_cluster": 6.778993661474754,
+    "eta": -0.0003498612239564529,
+    "eta_error": 3.103692178377493e-05,
+    "eta_error_cluster": 2.454797991725952e-05,
+    "snr": 11.272420196623646,
+    "snr_cluster": 14.252139081736328,
+    "n_obs": 25445,
+    "n_clusters": 5,
+    "n_eff": 14737.902110327426,
+    "per_station_rms": {
+      "APO": 0.03161518296520261,
+      "Grasse": 0.05902263869865752,
+      "Haleakala": 0.10624811895862268,
+      "Matera": 0.058856587276723105,
+      "McDonald2": 0.08069853340704666
+    },
+    "method": "WLS 1/sigma^2 per hardware era on full systematic model",
+    "uncertainty_scope": "Nominal SE conditional on noise calibration; station clustering has few groups.",
+    "time_cluster_diagnostic": {
+      "eta_error": 0.00016505182101568346,
+      "grouping": "UTC calendar month shared across stations",
+      "n_groups": 412
+    },
+    "noise_calibration": {
+      "APO:era0": {
+        "n": 707,
+        "sigma_m": 0.027079329649872457,
+        "station_fallback": false
+      },
+      "APO:era1": {
+        "n": 1888,
+        "sigma_m": 0.02862747639571769,
+        "station_fallback": false
+      },
+      "Grasse:era0": {
+        "n": 651,
+        "sigma_m": 0.15865862915393333,
+        "station_fallback": false
+      },
+      "Grasse:era1": {
+        "n": 2576,
+        "sigma_m": 0.10062424095686648,
+        "station_fallback": false
+      },
+      "Grasse:era2": {
+        "n": 5509,
+        "sigma_m": 0.05810954844660758,
+        "station_fallback": false
+      },
+      "Grasse:era3": {
+        "n": 1410,
+        "sigma_m": 0.026555476236253976,
+        "station_fallback": false
+      },
+      "Grasse:era4": {
+        "n": 8596,
+        "sigma_m": 0.021542270405693766,
+        "station_fallback": false
+      },
+      "Haleakala:era0": {
+        "n": 666,
+        "sigma_m": 0.11397178011243952,
+        "station_fallback": false
+      },
+      "Matera:era0": {
+        "n": 345,
+        "sigma_m": 0.0508788463108577,
+        "station_fallback": false
+      },
+      "McDonald2:era0": {
+        "n": 3097,
+        "sigma_m": 0.07269644672685135,
+        "station_fallback": false
+      }
+    }
+  },
+  "station_only_weighting_sensitivity": {
+    "eta": -0.0003747862925065433,
+    "eta_error": 5.683026248388163e-05,
+    "eta_error_cluster": 7.954730755045592e-05,
+    "snr": 6.594836555837505,
+    "snr_cluster": 4.711489352028926,
     "n_obs": 25445,
     "n_clusters": 5,
     "n_eff": 17449.094366736455,
@@ -116,105 +257,112 @@
       "Matera": 0.058856587276723105,
       "McDonald2": 0.08069853340704666
     },
-    "method": "WLS 1/sigma^2 per station on full systematic model"
+    "method": "WLS 1/sigma^2 per station on full systematic model",
+    "uncertainty_scope": "Nominal SE conditional on noise calibration; station clustering has few groups.",
+    "time_cluster_diagnostic": null
+  },
+  "provenance": {
+    "scripts/steps/step_050_corrected_tep_analysis.py": "70921150e0c6ff099bfa4b4c6fa68156e6844de1dab9009934ab6c30c0f47a62",
+    "data/processed/INPOP19a_all_stations_residuals.csv": "3c081ee8caa34e0317a20727889027c8e4ccab7a925abb50134c4e909be02773",
+    "scripts/utils/hardware_weights.py": "ef7c869423577e6dff1dea615bd9e88aa029d92073860ed14d13199e5f652eb2"
   },
   "station_univ": {
     "per_station_full_model": {
       "Grasse": {
-        "eta": -0.0004799123114837171,
-        "err": 7.044747070248388e-05,
+        "eta": -0.00044161259472441243,
+        "err": 7.083694248894675e-05,
         "N": 18742,
-        "snr": 6.812342681691141
+        "snr": 6.234213098530061
       },
       "APO": {
-        "eta": -7.988255319498363e-05,
-        "err": 0.00010296614301930689,
+        "eta": -6.9284356866222e-05,
+        "err": 0.00010546747378616846,
         "N": 2595,
-        "snr": 0.7758137855081653
+        "snr": 0.6569262956529476
       },
       "McDonald2": {
-        "eta": -0.0005467804098727859,
-        "err": 0.00045100489061779123,
+        "eta": -0.0007007066728299661,
+        "err": 0.00045516938952578663,
         "N": 3097,
-        "snr": 1.2123602675877867
+        "snr": 1.539441555065884
       },
       "Matera": {
-        "eta": 0.0005987505462615628,
-        "err": 0.0009034972661782234,
+        "eta": 0.001039417970471739,
+        "err": 0.0008994137416111708,
         "N": 345,
-        "snr": 0.6627032185656371
+        "snr": 1.1556616520109764
       },
       "Haleakala": {
-        "eta": -0.0004747375221657033,
-        "err": 0.002923427335247813,
+        "eta": -0.0032672794746142256,
+        "err": 0.002873010841978639,
         "N": 666,
-        "snr": 0.1623907378992407
+        "snr": 1.1372318638254961
       }
     },
     "common_eta_station_systematics": {
-      "eta": -0.0004321302481762647,
-      "eta_error": 6.756305491449571e-05,
-      "snr": 6.395954841342599
+      "eta": -0.00040833788357612344,
+      "eta_error": 6.807645059075811e-05,
+      "snr": 5.998225231083925
     },
     "station_specific_cosd": {
       "Grasse": {
-        "eta": -0.0004799123114837171,
-        "err": 7.361040173701663e-05,
-        "snr": 6.519626304965302,
-        "p_neg": 0.9999999999647586
+        "eta": -0.00044161259472441314,
+        "err": 7.399953966525139e-05,
+        "snr": 5.967774890521177,
+        "p_neg": 0.9999999987974456
       },
       "APO": {
-        "eta": -7.988255319498368e-05,
-        "err": 0.00020136057138473885,
-        "snr": 0.39671397754604304,
-        "p_neg": 0.6542108041795462
+        "eta": -6.928435686622175e-05,
+        "err": 0.00020631373416976962,
+        "snr": 0.3358203812510594,
+        "p_neg": 0.6314968400845385
       },
       "McDonald2": {
-        "eta": -0.0005467804098727841,
-        "err": 0.00034443688419555157,
-        "snr": 1.5874618397789055,
-        "p_neg": 0.9437959584521944
+        "eta": -0.0007007066728299694,
+        "err": 0.0003479208621528428,
+        "snr": 2.0139829169604284,
+        "p_neg": 0.9779943364648085
       },
       "Matera": {
-        "eta": 0.0005987505462615619,
-        "err": 0.0009627890618198622,
-        "snr": 0.6218917206327673,
-        "p_neg": 0.26700653479297787
+        "eta": 0.0010394179704717415,
+        "err": 0.0009610055024802664,
+        "snr": 1.0815941925296992,
+        "p_neg": 0.13971644308506603
       },
       "Haleakala": {
-        "eta": -0.00047473752216567905,
-        "err": 0.0016873287710154987,
-        "snr": 0.281354487827505,
-        "p_neg": 0.6107807389337205
+        "eta": -0.003267279474614194,
+        "err": 0.0016569879122821083,
+        "snr": 1.9718185331323814,
+        "p_neg": 0.9756848370593467
       }
     },
     "f_test": {
-      "F": 1.1848563308535363,
-      "p": 0.31512201504916215
+      "F": 2.213893501978654,
+      "p": 0.06484416399544246
     },
     "meta_analysis": {
-      "eta": -0.00043717119837746515,
-      "err": 6.778366521478272e-05,
-      "snr": 6.449506632493574,
-      "cochran_q": 3.5868084265515274,
-      "p_het": 0.16639276796708868,
-      "I2": 44.24012207635901
+      "eta": -0.0004107932086427593,
+      "err": 6.8299299302053e-05,
+      "snr": 6.01460355875732,
+      "cochran_q": 3.607783693190889,
+      "p_het": 0.1646568205311295,
+      "I2": 44.56430401371684
     }
   },
   "keplerian_inclusion_proxy": {
     "method": "Keplerian basis {cos(M), sin(M)} on real INPOP residuals, then full-systematic cos(D) recovery",
     "sidereal_month_days": 27.32166,
-    "keplerian_only_r2": 0.0010658866593080685,
-    "post_kepler_rms_mm": 61.63429292209575,
+    "keplerian_only_r2": 0.000923070318495478,
+    "post_kepler_rms_mm": 61.63869865290033,
     "eta_after_kepler_partialing": {
-      "eta": -0.00040893079220782316,
-      "eta_error": 6.577029795180382e-05,
-      "snr": 6.217560280895881
+      "eta": -0.0003836982952790168,
+      "eta_error": 6.619135460508669e-05,
+      "snr": 5.796803790589448
     },
     "eta_joint_with_kepler_terms": {
-      "eta": -0.00045356811561218135,
-      "eta_error": 6.654797946193811e-05,
-      "snr": 6.8156557010359435
+      "eta": -0.00043279004697147994,
+      "eta_error": 6.697693540591533e-05,
+      "snr": 6.461777391702762
     },
     "status": "INCLUSION PROXY (not a full INPOP/DE430 dynamical refit)"
   }

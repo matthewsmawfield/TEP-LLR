@@ -1,33 +1,33 @@
-[19:24:34] ═══ ═══ Starting Thermal Array Modeling...
-[19:24:34]     ═══ STEP PURPOSE: Calculate theoretical thermal expansion of Apollo retroreflector housings across lunar synodic phase
-[19:24:34]     ═══ METHOD: Compare aluminum/silica coefficient of thermal expansion over lunar day-night cycle against TEP signal
-[19:24:34]     ═══ PARAMETERS: Night temp=100K, Day temp=390K, CTE aluminum=23.6e-6, CTE silica=0.55e-6, array thickness=0.15m
-[19:24:34] >>> Starting Thermal Array Modeling...
-[19:24:34]     ═══ DATA SUMMARY
-[19:24:34]         Measured η from step_003: -3.1773e-04
-[19:24:34]         Computed TEP amplitude: 4.13 mm
-[19:24:34] Loaded measured η from step_003: -3.1773e-04
-[19:24:34] Computed TEP amplitude: 4.13 mm
-[19:24:34]     ═══ ANALYSIS TRACE
-[19:24:34] >>> >>> Computing maximum aluminum housing thermal expansion
-[19:24:34] >>> >>> Computing maximum fused silica thermal expansion
-[19:24:34] >>> >>> Comparing thermal expansion to TEP signal amplitude
-[19:24:34]     ═══ RESULTS SUMMARY
-[19:24:34]         Max Aluminum Expansion: 1.027 mm
-[19:24:34]         Max Fused Silica Expansion: 0.024 mm
-[19:24:34]         Observed TEP Amplitude: 4.1 mm
-[19:24:34]         Aluminum/TEP ratio: 24.9%
-[19:24:34]     ═══ INTERPRETATION
-[19:24:34]         Is Thermal Artifact Plausible? False
-[19:24:34]         Structural thermal deformation cannot explain the TEP anomaly
-[19:24:34]         Maximum aluminum expansion is only 24.9% of TEP signal
-[19:24:34]     ═══ REPRODUCIBILITY
-[19:24:34]         Output file: results/outputs/step_024_thermal_array_modeling.json
-[19:24:34]         Temperature range: 100.0K - 390.0K
-[19:24:34]         Array thickness: 0.15m
-[19:24:34]         η source: step_003_statistical_analysis.json
-[19:24:34]     Max Aluminum Expansion: 1.027 mm
-[19:24:34]     Observed TEP Amplitude: 4.1 mm
-[19:24:34]     Is Thermal Artifact Plausible? False
-[19:24:34] ✓   Thermal Array Modeling Complete.
-[19:24:34]     Saved results to results/outputs/step_024_thermal_array_modeling.json
+[12:56:19] ═══ ═══ Starting Thermal Array Modeling...
+[12:56:19]     ═══ STEP PURPOSE: Calculate theoretical thermal expansion of Apollo retroreflector housings across lunar synodic phase
+[12:56:19]     ═══ METHOD: Compare aluminum/silica coefficient of thermal expansion over lunar day-night cycle against TEP signal
+[12:56:19]     ═══ PARAMETERS: Night temp=100K, Day temp=390K, CTE aluminum=23.6e-6, CTE silica=0.55e-6, array thickness=0.15m
+[12:56:19] >>> Starting Thermal Array Modeling...
+[12:56:19]     ═══ DATA SUMMARY
+[12:56:19]         Measured η from step_003: -2.8392e-04
+[12:56:19]         Computed TEP amplitude: 3.69 mm
+[12:56:19] Loaded measured η from step_003: -2.8392e-04
+[12:56:19] Computed TEP amplitude: 3.69 mm
+[12:56:19]     ═══ ANALYSIS TRACE
+[12:56:19] >>> >>> Computing maximum aluminum housing thermal expansion
+[12:56:19] >>> >>> Computing maximum fused silica thermal expansion
+[12:56:19] >>> >>> Comparing thermal expansion to TEP signal amplitude
+[12:56:19]     ═══ RESULTS SUMMARY
+[12:56:19]         Max Aluminum Expansion: 1.027 mm
+[12:56:19]         Max Fused Silica Expansion: 0.024 mm
+[12:56:19]         Observed TEP Amplitude: 3.7 mm
+[12:56:19]         Aluminum/TEP ratio: 27.8%
+[12:56:19]     ═══ INTERPRETATION
+[12:56:19]         Is Thermal Artifact Plausible? False
+[12:56:19]         Structural thermal deformation cannot explain the TEP anomaly
+[12:56:19]         Maximum aluminum expansion is only 27.8% of TEP signal
+[12:56:19]     ═══ REPRODUCIBILITY
+[12:56:19]         Output file: results/outputs/step_024_thermal_array_modeling.json
+[12:56:19]         Temperature range: 100.0K - 390.0K
+[12:56:19]         Array thickness: 0.15m
+[12:56:19]         η source: step_003_statistical_analysis.json
+[12:56:19]     Max Aluminum Expansion: 1.027 mm
+[12:56:19]     Observed TEP Amplitude: 3.7 mm
+[12:56:19]     Is Thermal Artifact Plausible? False
+[12:56:19] ✓   Thermal Array Modeling Complete.
+[12:56:19]     Saved results to results/outputs/step_024_thermal_array_modeling.json

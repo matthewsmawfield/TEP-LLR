@@ -1,0 +1,161 @@
+{
+  "step_id": "step_87",
+  "status": "PASS",
+  "scope": "geometric saturation-radius bookkeeping and prediction-window propagation only; no field-theory solve (see step_088) and no statistical match to observations (see step_089/090)",
+  "inputs": {
+    "GM_moon_m3_s2": 4902800582000.0,
+    "GM_earth_m3_s2": 398600441800000.0,
+    "G_m3_kg_s2": 6.6743e-11,
+    "moon_radius_m": 1737400.0,
+    "earth_radius_m": 6371000.0,
+    "rho_T_g_cm3": 20.0,
+    "rho_T_err_g_cm3": 7.0,
+    "rho_T_systematic_range_g_cm3": [
+      8.0,
+      70.0
+    ]
+  },
+  "derived_masses": {
+    "m_moon_kg": 7.345789943514676e+22,
+    "m_earth_kg": 5.972168494074286e+24,
+    "m_earth_over_m_moon": 81.30056181836359
+  },
+  "central_prediction": {
+    "R_T_moon_km": 957.1352260096113,
+    "R_T_moon_depth_km": 780.2647739903888,
+    "R_T_moon_over_R_phys": 0.5509009013523721
+  },
+  "uncertainty_propagation_1sigma": {
+    "R_T_moon_km_at_rhoT_13": 1104.9319063388818,
+    "R_T_moon_km_at_rhoT_27": 866.0215729813453,
+    "R_T_moon_asymmetric_km": [
+      91.1,
+      147.8
+    ],
+    "depth_window_km": [
+      632.5,
+      871.4
+    ],
+    "R_T_moon_grid_km": {
+      "8_g_cm3": 1299.0323594720182,
+      "13_g_cm3": 1104.9319063388818,
+      "20_g_cm3": 957.1352260096113,
+      "27_g_cm3": 866.0215729813453,
+      "70_g_cm3": 630.4015689146107
+    }
+  },
+  "systematic_range_8_70": {
+    "R_T_moon_km": [
+      630.4,
+      1299.0
+    ],
+    "depth_window_km": [
+      438.4,
+      1107.0
+    ],
+    "fraction_of_lunar_radius": 0.385
+  },
+  "earth_moon_scaling": {
+    "cbrt_mass_ratio_prediction": 4.332093773723158,
+    "R_T_ratio_achieved": 4.332093773723157,
+    "consistency_residual_ppm": -2.220446049250313e-10,
+    "moon_over_earth_cbrt_mass": 0.23083526170777321,
+    "R_T_earth_km": 4146.399553207344
+  },
+  "screening_ratios": {
+    "S_moon": 0.5509009013523721,
+    "S_earth": 0.6508239763313992,
+    "delta_S": 0.09992307497902708,
+    "interpretation": "any solar-field force coupling proportional to S is bounded by LLR EP limits through delta_S = 0.100 (step_091)"
+  },
+  "transition_atlas": [
+    {
+      "name": "olivine_thermal_model_melt_onset",
+      "depth_km": 700.0,
+      "type": "laboratory thermal model",
+      "citation": "Icarus olivine thermal-asymmetry study (2026)",
+      "radius_km": 1037.4,
+      "inside_1sigma_depth_window": true,
+      "implied_rho_T_g_cm3_circular_diagnostic": 15.707648168064692,
+      "offset_from_central_R_T_km": 80.26477399038879
+    },
+    {
+      "name": "weber_2011_upper_lower_mantle_velocity",
+      "depth_km": 738.0,
+      "type": "seismic velocity discontinuity (+11.8% Vp)",
+      "citation": "Weber et al. 2011, Science 331, 309",
+      "radius_km": 999.4000000000001,
+      "inside_1sigma_depth_window": true,
+      "implied_rho_T_g_cm3_circular_diagnostic": 17.568385830809955,
+      "offset_from_central_R_T_km": 42.26477399038879
+    },
+    {
+      "name": "chang_2026_conductive_zone_top",
+      "depth_km": 800.0,
+      "type": "electrical conductivity zone onset",
+      "citation": "Chang et al. 2026, Earth Planets Space 78:1",
+      "radius_km": 937.4000000000001,
+      "inside_1sigma_depth_window": true,
+      "implied_rho_T_g_cm3_circular_diagnostic": 21.289969950917776,
+      "offset_from_central_R_T_km": -19.73522600961121
+    },
+    {
+      "name": "chang_2026_conductive_zone_base",
+      "depth_km": 1100.0,
+      "type": "electrical conductivity zone base",
+      "citation": "Chang et al. 2026, Earth Planets Space 78:1",
+      "radius_km": 637.4000000000001,
+      "inside_1sigma_depth_window": false,
+      "implied_rho_T_g_cm3_circular_diagnostic": 67.71949621504416,
+      "offset_from_central_R_T_km": -319.7352260096112
+    },
+    {
+      "name": "nature_2025_grail_melt_onset",
+      "depth_km": 800.0,
+      "type": "tidal-analysis inferred partial melting",
+      "citation": "Nature 2025 GRAIL tidal analysis",
+      "radius_km": 937.4000000000001,
+      "inside_1sigma_depth_window": true,
+      "implied_rho_T_g_cm3_circular_diagnostic": 21.289969950917776,
+      "offset_from_central_R_T_km": -19.73522600961121
+    },
+    {
+      "name": "alternative_mantle_boundary",
+      "depth_km": 900.0,
+      "type": "alternative seismic inversion branch",
+      "citation": "Weber-family lower-resolution model",
+      "radius_km": 837.4000000000001,
+      "inside_1sigma_depth_window": false,
+      "implied_rho_T_g_cm3_circular_diagnostic": 29.864209693354397,
+      "offset_from_central_R_T_km": -119.73522600961121
+    },
+    {
+      "name": "weber_2011_pmb_top",
+      "depth_km": 1257.1,
+      "type": "partial-melt boundary layer top",
+      "citation": "Weber et al. 2011, Science 331, 309",
+      "radius_km": 480.3000000000002,
+      "inside_1sigma_depth_window": false,
+      "implied_rho_T_g_cm3_circular_diagnostic": 158.27493218076148,
+      "offset_from_central_R_T_km": -476.8352260096111
+    },
+    {
+      "name": "weber_2011_cmb",
+      "depth_km": 1407.1,
+      "type": "core-mantle boundary",
+      "citation": "Weber et al. 2011, Science 331, 309",
+      "radius_km": 330.3000000000002,
+      "inside_1sigma_depth_window": false,
+      "implied_rho_T_g_cm3_circular_diagnostic": 486.6583450921224,
+      "offset_from_central_R_T_km": -626.8352260096111
+    }
+  ],
+  "a_priori_coverage": {
+    "depth_window_span_km": 238.9,
+    "mantle_depth_span_km": 1367.1,
+    "fraction_of_mantle_depths": 0.175,
+    "fraction_of_lunar_radius": 0.138,
+    "note": "a randomly located mid-mantle transition has ~17% a-priori probability of falling inside the 1-sigma depth window; point coincidences are therefore non-discriminating until rho_T is tightened"
+  },
+  "limitations": "R_T(M) is a global enclosed-mass definition; whether the solved scalar field exhibits structure at this radius is the separate question answered by step_088. The implied-rho_T column in transition_atlas is circular by construction and is registered only to reproduce the literature-style comparison."
+}

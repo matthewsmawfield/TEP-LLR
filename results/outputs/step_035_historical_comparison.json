@@ -1,7 +1,7 @@
 {
     "step_id": "step_035",
     "description": "Quantitative comparison of TEP detection to M\u00fcller & Nordtvedt (1998)",
-    "timestamp": "2026-05-17T19:25:15.079626",
+    "timestamp": "2026-12-06T12:56:48.282129",
     "muller_nordtvedt_1998": {
         "reported_amplitude_cm": 1.0,
         "functional_form": "predominately proportional to cos(D)",
@@ -12,33 +12,33 @@
     },
     "tep_analyses": {
         "1998_era": {
-            "amplitude_m": -0.005723381982024737,
-            "amplitude_error_m": 0.003859208163756493,
-            "eta": -0.00044026015246344133,
-            "eta_error": 0.00029686216644280713,
-            "snr": 1.4830456765135174,
+            "amplitude_m": -0.005842602664959365,
+            "amplitude_error_m": 0.0038472284603387375,
+            "eta": -0.00044943097422764345,
+            "eta_error": 0.0002959406507952875,
+            "snr": 1.518652381887646,
             "n_observations": 7723,
             "year_range": "1984-1997",
             "n_years": 14,
             "n_obs": 7723
         },
         "full_sample": {
-            "amplitude_m": -0.005711374225884479,
-            "amplitude_error_m": 0.0011311997122217445,
-            "eta": -0.00043933647891419066,
-            "eta_error": 8.701536247859573e-05,
-            "snr": 5.048953040013593,
+            "amplitude_m": -0.00546804999497944,
+            "amplitude_error_m": 0.0011340856266794398,
+            "eta": -0.00042061923038303384,
+            "eta_error": 8.723735589841845e-05,
+            "snr": 4.821549507676669,
             "n_observations": 26207,
             "year_range": "1984-2019",
             "n_years": 35,
             "n_obs": 26207
         },
         "modern_cspad": {
-            "amplitude_m": -0.0037765277286552733,
-            "amplitude_error_m": 0.00046034126828768326,
-            "eta": -0.0002905021329734826,
-            "eta_error": 3.5410866791360254e-05,
-            "snr": 8.203756623217169,
+            "amplitude_m": -0.0039736548121180205,
+            "amplitude_error_m": 0.0004621511479441119,
+            "eta": -0.0003056657547783093,
+            "eta_error": 3.555008830339322e-05,
+            "snr": 8.598171463589129,
             "n_observations": 12531,
             "year_range": "2009-2019",
             "n_years": 10,
@@ -47,20 +47,20 @@
     },
     "comparison": {
         "1998_era": {
-            "amplitude_cm": 0.5723381982024737,
-            "error_cm": 0.3859208163756493
+            "amplitude_cm": 0.5842602664959365,
+            "error_cm": 0.38472284603387374
         },
         "modern_cspad": {
-            "amplitude_cm": 0.37765277286552734,
-            "error_cm": 0.046034126828768326,
-            "significance_sigma": 8.203756623217169
+            "amplitude_cm": 0.39736548121180204,
+            "error_cm": 0.04621511479441119,
+            "significance_sigma": 8.598171463589129
         }
     },
     "amplitude_evolution": {
         "muller_nordtvedt_1998_cm": 1.0,
-        "tep_1998_era_cm": 0.5723381982024737,
-        "tep_full_sample_cm": 0.5711374225884479,
-        "tep_modern_cspad_cm": 0.37765277286552734,
+        "tep_1998_era_cm": 0.5842602664959365,
+        "tep_full_sample_cm": 0.546804999497944,
+        "tep_modern_cspad_cm": 0.39736548121180204,
         "interpretation": "Amplitude stable within ~1 cm bound; modern precision enables cleaner extraction"
     },
     "historical_assessment": {

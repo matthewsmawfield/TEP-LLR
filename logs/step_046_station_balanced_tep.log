@@ -1,41 +1,41 @@
-[19:25:52] ═══ Starting Step 046: Station-Balanced TEP Analysis...
-[19:25:52]     Purpose: Test TEP signal persistence when Grasse dominance is removed
-[19:25:52]     Loaded 26,207 observations
-[19:25:52]       Station APO: 2,595 obs
-[19:25:52]       Station Grasse: 19,390 obs
-[19:25:52]       Station Haleakala: 737 obs
-[19:25:52]       Station Matera: 346 obs
-[19:25:52]       Station McDonald2: 3,139 obs
-[19:25:52] 
-[19:25:52] >>> >>> TEST 1: Full-sample baseline
-[19:25:52]         cosD-only η = -3.177e-04 ± 6.052e-05 (5.25σ)
-[19:25:52]         full-systematic η = -4.061e-04 ± 6.578e-05 (6.17σ)
-[19:25:52] 
-[19:25:52] >>> >>> TEST 2: Equal-N subsample (all stations = min N)
-[19:25:52]         cosD-only η = 1.141e-04 ± 3.350e-04 (0.34σ)
-[19:25:52]         full-systematic η = -3.284e-05 ± 3.965e-04 (0.08σ)
-[19:25:52]           APO: 346 obs
-[19:25:52]           Grasse: 346 obs
-[19:25:52]           Haleakala: 346 obs
-[19:25:52]           Matera: 346 obs
-[19:25:52]           McDonald2: 346 obs
-[19:25:52] 
-[19:25:52] >>> >>> TEST 3: Grasse-capped subsample (Grasse = APO N)
-[19:25:52]         cosD-only η = -2.092e-04 ± 1.179e-04 (1.77σ)
-[19:25:52]         full-systematic η = -2.780e-04 ± 1.360e-04 (2.04σ)
-[19:25:52]           APO: 2595 obs
-[19:25:52]           Grasse: 2595 obs
-[19:25:52]           Haleakala: 737 obs
-[19:25:52]           Matera: 346 obs
-[19:25:52]           McDonald2: 3139 obs
-[19:25:52] 
-[19:25:52] >>> >>> TEST 4: Stratified bootstrap (200 iterations of equal-N)
-[19:25:54]         Full-systematic mean η = -1.117e-04 ± 2.472e-04
-[19:25:54]         95% CI = [-6.632e-04, 3.230e-04]
-[19:25:54]         Mean SNR = 0.51σ
-[19:25:54]         All balanced iterations significant? False
-[19:25:54] 
-[19:25:54] ═══ ═══ SUMMARY
-[19:25:54] ⚠   Primary full-systematic detection remains significant; balanced subsamples lose power
-[19:25:54] Results saved to results/outputs/step_046_station_balanced_tep.json
-[19:25:54] ✓   Station-Balanced Analysis Complete.
+[12:57:27] ═══ Starting Step 046: Station-Balanced TEP Analysis...
+[12:57:27]     Purpose: Test TEP signal persistence when Grasse dominance is removed
+[12:57:27]     Loaded 26,207 observations
+[12:57:27]       Station APO: 2,595 obs
+[12:57:27]       Station Grasse: 19,390 obs
+[12:57:27]       Station Haleakala: 737 obs
+[12:57:27]       Station Matera: 346 obs
+[12:57:27]       Station McDonald2: 3,139 obs
+[12:57:27] 
+[12:57:27] >>> >>> TEST 1: Full-sample baseline
+[12:57:27]         cosD-only η = -2.839e-04 ± 6.062e-05 (4.68σ)
+[12:57:27]         full-systematic η = -3.809e-04 ± 6.620e-05 (5.75σ)
+[12:57:27] 
+[12:57:27] >>> >>> TEST 2: Equal-N subsample (all stations = min N)
+[12:57:27]         cosD-only η = 4.348e-05 ± 3.345e-04 (0.13σ)
+[12:57:27]         full-systematic η = -8.401e-05 ± 3.997e-04 (0.21σ)
+[12:57:27]           APO: 346 obs
+[12:57:27]           Grasse: 346 obs
+[12:57:27]           Haleakala: 346 obs
+[12:57:27]           Matera: 346 obs
+[12:57:27]           McDonald2: 346 obs
+[12:57:27] 
+[12:57:27] >>> >>> TEST 3: Grasse-capped subsample (Grasse = APO N)
+[12:57:27]         cosD-only η = -1.895e-04 ± 1.180e-04 (1.61σ)
+[12:57:27]         full-systematic η = -2.783e-04 ± 1.376e-04 (2.02σ)
+[12:57:27]           APO: 2595 obs
+[12:57:27]           Grasse: 2595 obs
+[12:57:27]           Haleakala: 737 obs
+[12:57:27]           Matera: 346 obs
+[12:57:27]           McDonald2: 3139 obs
+[12:57:27] 
+[12:57:27] >>> >>> TEST 4: Stratified bootstrap (200 iterations of equal-N)
+[12:57:28]         Full-systematic mean η = -1.406e-04 ± 2.539e-04
+[12:57:28]         95% CI = [-7.065e-04, 3.164e-04]
+[12:57:28]         Mean SNR = 0.55σ
+[12:57:28]         All balanced iterations significant? False
+[12:57:28] 
+[12:57:28] ═══ ═══ SUMMARY
+[12:57:28] ⚠   Primary full-systematic detection remains significant; balanced subsamples lose power
+[12:57:28] Results saved to results/outputs/step_046_station_balanced_tep.json
+[12:57:28] ✓   Station-Balanced Analysis Complete.

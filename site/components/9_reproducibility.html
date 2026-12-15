@@ -1,5 +1,5 @@
 <section id="reproducibility">
-    <h2>Data Availability & Reproducibility</h2>
+    <h2>Data Availability &amp; Reproducibility</h2>
 
     <div class="reproducibility-box" style="background: #f5f5f5; padding: 1.5em; margin: 1em 0; border-left: 4px solid #2c5aa0;">
         <p>
@@ -11,7 +11,7 @@
         </p>
     </div>
 
-    <h3>Repository & Code</h3>
+    <h3>Repository &amp; Code</h3>
     <p>
         The repository contains a deterministic, version-controlled analysis pipeline with analysis steps
         for LLR data processing and statistical analysis. All canonical steps are orchestrated by
@@ -24,6 +24,7 @@
 TEP-LLR/
 ├── data/
 │   ├── raw/                     # Raw LLR residuals (INPOP19a, DE430)
+│   ├── lunar/                   # Lunar interior density &amp; moonquake catalogues (Weber 2011, Nakamura 2005)
 │   ├── interim/                 # Intermediate processing results
 │   └── processed/               # Final processed datasets
 ├── scripts/
@@ -72,12 +73,19 @@ TEP-LLR/
                 <td>~0.3 MB</td>
                 <td><code>data/raw/apollo11/</code>, <code>apollo14/</code>, <code>apollo15/</code></td>
             </tr>
+            <tr>
+                <td>Lunar Interior &amp; Blue Ghost Mission 1 Catalogues</td>
+                <td>Weber et al. (2011); NASA PDS (Nakamura 2005); Zenodo (LuGRE, NGLR-1)</td>
+                <td>Published tables / PDS &amp; Zenodo archives</td>
+                <td>~20 KB</td>
+                <td><code>data/lunar/</code></td>
+            </tr>
         </tbody>
     </table>
 
     <h3>Pipeline Architecture</h3>
     <p>
-        The analysis pipeline comprises 91 scripts organised into logical groups.
+        The analysis pipeline comprises 99 scripts organised into logical groups.
         Each step is a standalone Python script in <code>scripts/steps/</code> that produces JSON outputs and
         detailed logs in <code>logs/step_*.log</code>. Manuscript step labels in Results and Discussion
         follow the <code>step_XXX</code> script prefix wherever possible (e.g. the primary extraction
@@ -86,8 +94,8 @@ TEP-LLR/
         and the Results subsection given in the mapping table below.
     </p>
 
-    <h4>Complete Step Inventory & Runtime</h4>
-    <p>The canonical pipeline comprises 91 scripts organised into logical groups. The core statistical analysis (steps 000–003) provides the primary signal extraction, while subsequent steps perform extended systematic checks, robustness validation, and theoretical consistency tests. Recent enhancements include:</p>
+    <h4>Complete Step Inventory &amp; Runtime</h4>
+    <p>The canonical pipeline comprises 99 scripts organised into logical groups. The core statistical analysis (steps 000–003) provides the primary signal extraction, while subsequent steps perform extended systematic checks, robustness validation, and theoretical consistency tests. Recent enhancements include:</p>
 
     <ul>
         <li>Temporal autocorrelation analysis with Durbin-Watson statistic and significance testing</li>
@@ -168,6 +176,12 @@ TEP-LLR/
                 <td>§4.14</td>
             </tr>
             <tr>
+                <td>056b (integrated-template $\eta$ correlation)</td>
+                <td><code>step_056b_integrated_dynamical_eta_refit.py</code></td>
+                <td><code>step_056b_integrated_dynamical_eta.json</code></td>
+                <td>§4.14 / §5.19</td>
+            </tr>
+            <tr>
                 <td>Step 064-PI (prediction-interval calibration)</td>
                 <td><code>step_064_prediction_coverage.py</code></td>
                 <td><code>step_064_prediction_coverage.json</code></td>
@@ -214,6 +228,54 @@ TEP-LLR/
                 <td><code>step_086_earth_moon_coupled_pde.py</code></td>
                 <td><code>step_086_earth_moon_coupled_pde.json</code></td>
                 <td>§2.1</td>
+            </tr>
+            <tr>
+                <td>087 (lunar saturation geometry &amp; prediction window)</td>
+                <td><code>step_087_lunar_saturation_geometry.py</code></td>
+                <td><code>step_087_lunar_saturation_geometry.json</code></td>
+                <td>§2.1</td>
+            </tr>
+            <tr>
+                <td>088 (lunar interior two-closure BVP — Closure A/B audit)</td>
+                <td><code>step_088_lunar_interior_bvp.py</code></td>
+                <td><code>step_088_lunar_interior_bvp.json</code></td>
+                <td>§2.1</td>
+            </tr>
+            <tr>
+                <td>094 (matched two-branch lunar response, requires Paper 0 and Paper 6 Step 17)</td>
+                <td><code>step_094_lunar_two_branch.py</code></td>
+                <td><code>step_094_lunar_two_branch.json</code></td>
+                <td>§2.1</td>
+            </tr>
+            <tr>
+                <td>089 (lunar transition atlas vs solved scalar scales)</td>
+                <td><code>step_089_lunar_transition_atlas.py</code></td>
+                <td><code>step_089_lunar_transition_atlas.json</code></td>
+                <td>§2.1</td>
+            </tr>
+            <tr>
+                <td>090 (Nakamura moonquake catalogue vs TEP depth scales)</td>
+                <td><code>step_090_moonquake_catalogue.py</code></td>
+                <td><code>step_090_moonquake_catalogue.json</code></td>
+                <td>§2.1</td>
+            </tr>
+            <tr>
+                <td>091 (external LLR EP constraint registry — Ke et al. 2026)</td>
+                <td><code>step_091_external_ep_constraint.py</code></td>
+                <td><code>step_091_external_ep_constraint.json</code></td>
+                <td>§2.1</td>
+            </tr>
+            <tr>
+                <td>092 (Compton-resolution crossover &amp; p=4 core-capacity audit)</td>
+                <td><code>step_092_lambda_c0_consistency_sweep.py</code></td>
+                <td><code>step_092_lambda_c0_consistency_sweep.json</code></td>
+                <td>§2.1</td>
+            </tr>
+            <tr>
+                <td>093 (Blue Ghost Mission 1: LuGRE, LMS &amp; NGLR-1 audit)</td>
+                <td><code>step_093_blue_ghost_mission1_audit.py</code></td>
+                <td><code>step_093_blue_ghost_mission1_audit.json</code></td>
+                <td>§2.1 / §5.20</td>
             </tr>
         </tbody>
     </table>
@@ -300,6 +362,12 @@ TEP-LLR/
                 <td>Coupled nonlinear three-source solve at syzygy (axisymmetric); supersedes the 084 matched-profile ansatz for the collinear case — no screened bridge forms</td>
                 <td>Minutes (u0 continuation)</td>
             </tr>
+            <tr>
+                <td>087–094</td>
+                <td><code>step_087_*.py</code> through <code>step_094_*.py</code></td>
+                <td>Lunar interior saturation geometry and prediction window (087), two-closure interior BVP on Weber 2011 density profile (088), transition atlas comparison (089), Nakamura 2005 deep moonquake catalogue test (090), external Ke et al. 2026 EP constraint registry (091), Compton-resolution crossover / $p=4$ core-capacity convergence audit (092), Blue Ghost Mission 1 LuGRE / LMS / NGLR-1 multi-payload cislunar and lunar-surface audit (093), and matched two-branch lunar interior response solve (094)</td>
+                <td>~25s total</td>
+            </tr>
         </tbody>
     </table>
 
@@ -317,15 +385,49 @@ TEP-LLR/
         </tr>
         <tr>
             <td>Extended Systematic Analysis</td>
-            <td>68 (004–071, including 006b and 046b)</td>
-            <td>~6m 27s</td>
+            <td>95 (004–093, including 006b, 046b and 056b)</td>
+            <td>~7m</td>
         </tr>
         <tr style="font-weight: bold;">
             <td>Total</td>
-            <td>73</td>
-            <td>~6m 53s</td>
+            <td>99</td>
+            <td>~7m 20s</td>
         </tr>
     </table>
+
+    <p>
+        One auxiliary step, <code>step_079_dynamical_transfer_closure.py</code>
+        (a controlled Earth–Moon–Sun orbital integration with ephemeris-class
+        parameter fitting over all archive epochs), requires ~58 minutes and is
+        run on demand rather than as part of the canonical 99-script suite. Its
+        output <code>results/outputs/step_079_dynamical_transfer_closure.json</code>
+        is registered in the evidence ledger. <strong>Audit notice
+        (2026-12-06):</strong> this step is quarantined (issues.md #108) —
+        its transfer-closure integrator fails its own fidelity control by
+        four orders of magnitude; the output is retained as an audit
+        artifact and is not citable as evidence.
+    </p>
+
+    <p>
+        <strong>Validated replacement (2026-12-08):</strong>
+        <code>step_079b_dynamical_transfer_closure.py</code> reuses the
+        Step 056b anchored-block integrations (de421-anchored 4-year
+        blocks, DOP853, rtol $10^{-11}$), injects the coupling into the
+        dynamics, performs a weighted multi-arc six-parameter
+        initial-state refit per block, and extracts the post-fit residual
+        amplitude on the real INPOP19a epochs with the production
+        nuisance set. All four pre-registered controls pass (forced
+        response $12.946 \pm 0.025$ m per unit $\eta$; null
+        $0.33\sigma$; template–$\cos D$ correlation $0.993$; linear
+        transfer over $\eta_{\rm inj}=0.25$–$2.0$), giving
+        $F = 0.899 \pm 0.002$. Its output
+        <code>results/outputs/step_079b_dynamical_transfer_closure.json</code>
+        is registered in the evidence ledger; the scope limitation
+        (restricted dynamics; real INPOP19a epochs only; state-only fit with
+        mass- and empirical-parameter absorption bounded separately by Steps 065/066)
+        is recorded in the output JSON. Step 079b is an injection/recovery validation,
+        not a production INPOP/DE430 ephemeris refit.
+    </p>
 
     <h3>Reproduction Instructions</h3>
 
@@ -437,32 +539,32 @@ node site/build.js
     </table>
     <p>All dependencies are specified in <code>requirements.txt</code>.</p>
 
-    <h3>Validation & Testing</h3>
+    <h3>Validation &amp; Testing</h3>
     <p>The pipeline includes comprehensive validation:</p>
     <ul>
         <li>Data Integrity: Checks for missing or malformed residuals</li>
         <li>Phase Consistency: Verifies synodic phase calculations against ephemeris data</li>
         <li>Station Independence: Validates that results are consistent across independent observatories</li>
-        <li>Cross-Ephemeris Validation: DE430 dataset from JPL shows complex behavior; full dataset shows no significant correlation ($r = -0.000148$, $p = 0.992$), but after removing 37 phase-specific outliers (0.8% of data) that cluster at $135^\circ$–$225^\circ$ elongation, yields $\eta_{\rm resid} = -7.04\times10^{-4}$ at $5.96\sigma$ with bootstrap validation (95% CI on $\eta_{\rm resid}$: $[-9.63, -4.64]\times10^{-4}$) and permutation test ($p &lt; 0.001$). Chi-square test confirms outliers are not uniformly distributed across phases ($\chi^2 = 66.1$, $p = 8.9 \times 10^{-12}$), indicating genuine measurement errors at specific phases. The primary detection relies on INPOP19a ephemeris.</li>
+        <li>Cross-Ephemeris Validation: DE430 dataset from JPL shows complex behavior; full dataset shows no significant correlation ($r = -0.00675$, $p = 0.647$), but after removing 37 phase-clustered outliers (0.8% of data) at $135^\circ$–$225^\circ$ elongation, yields $\eta_{\rm resid} = -8.65\times10^{-4}$ at $7.34\sigma$ with bootstrap validation (95% CI on $\eta_{\rm resid}$: $[-11.15, -6.20]\times10^{-4}$) and permutation test ($p = 1.0 \times 10^{-4}$). Chi-square testing confirms strong phase clustering of the excised outliers ($\chi^2 = 110.2$, $p = 8.2 \times 10^{-21}$). The primary detection relies on INPOP19a ephemeris.</li>
     </ul>
 
     <h3>Reproducibility Checklist</h3>
     <div class="checklist-box" style="background: #f9f9f9; padding: 1em; border: 1px solid #ddd; margin: 1em 0;">
         <p>To verify successful reproduction:</p>
         <ol>
-            <li>All 91 canonical scripts complete with "PASS" status in pipeline output</li>
-            <li>Key result (cross-ephemeris decomposition &amp; Ke et al. 2026 reconciliation, Steps 064-SRP &amp; 081): the DE430 uncleaned null is a gross-error leverage artefact — winsorization at the 6σ boundary recovers $\eta_{\rm resid} = -7.39 \times 10^{-4}$ ($5.70\sigma$) without deleting any point; on the shared 2014–2018 window the within-ephemeris composition spread (APO $-3.85 \times 10^{-4}$ vs Grasse $-2.30 \times 10^{-4}$; pooled $-2.57 \times 10^{-4}$ unweighted vs $-3.62 \times 10^{-4}$ under $1/\sigma^2$ weights) is of the same order as the $\sim 2\times$ cross-ephemeris ratio, so the residual-channel sign is the invariant channel and it agrees in both ephemerides; in the Ke et al. (2026) third-order true-ecliptic harmonic basis $D_{\rm ecl}(t)$, precision-weighted INPOP19a yields $C_1 = -5.71 \pm 0.96$ mm ($5.95\sigma$, shifting to $-2.72 \pm 1.08$ mm, $2.51\sigma$ combined after forward orbital-SRP+thermal subtraction; $-7.17 \to -4.23 \pm 1.07$ mm, $3.94\sigma$ on $D_{\rm Del}$), while forward SRP+thermal subtraction absorbs $91.1\%$ of the Model E static isotropic intercept ($C_{1,0}: -3.30 \to -0.29 \pm 0.94$ mm, $0.31\sigma$) and leaves $\eta_{v_r}$ ($t = +6.50$) and $\eta_\theta$ ($t = -11.02$) $100.0\%$ invariant</li>
-            <li>JSON files in <code>results/outputs/</code> (step_000 through step_086, including 006b, 046b, and 064-SRP)</li>
-            <li>Key result (headline): Precision-weighted full-systematic consensus $\eta_{\rm resid} = -3.91 \times 10^{-4} \pm 5.63 \times 10^{-5}$ ($6.94\sigma$; $6.78\sigma$ cluster-robust; $N = 25{,}445$)</li>
+            <li>All 99 canonical scripts complete with "PASS" status in pipeline output</li>
+            <li>Key result (cross-ephemeris decomposition &amp; Ke et al. 2026 reconciliation, Steps 064-SRP &amp; 081): the DE430 uncleaned null is a gross-error leverage artefact — winsorization at the 6σ boundary recovers $\eta_{\rm resid} = -7.39 \times 10^{-4}$ ($5.70\sigma$) without deleting any point; on the shared 2014–2018 window the within-ephemeris composition spread (APO $-3.85 \times 10^{-4}$ vs Grasse $-2.30 \times 10^{-4}$; pooled $-2.57 \times 10^{-4}$ unweighted vs $-3.62 \times 10^{-4}$ under $1/\sigma^2$ weights) is of the same order as the $\sim 2\times$ cross-ephemeris ratio, so the residual-channel sign is the invariant channel and it agrees in both ephemerides; in the Ke et al. (2026) third-order true-ecliptic harmonic basis $D_{\rm ecl}(t)$, precision-weighted INPOP19a yields $C_1 = -5.71 \pm 0.96$ mm ($5.95\sigma$, shifting to $-2.72 \pm 1.08$ mm, $2.51\sigma$ combined after forward orbital-SRP+thermal subtraction; $-7.17 \to -4.23 \pm 1.07$ mm, $3.94\sigma$ on $D_{\rm Del}$), while $K_{\rm eff}$-scaled forward SRP+thermal subtraction absorbs $51$–$80\%$ of the Model E static isotropic intercept ($67\%$ at the central $K_{\rm eff} = 0.740$; $C_{1,0}: -3.30 \to -1.62$ to $-0.67$ mm, central $-1.08$ mm) and leaves $\eta_{v_r}$ ($t = +6.50$) and $\eta_\theta$ ($t = -11.02$) $100.0\%$ invariant</li>
+            <li>JSON files in <code>results/outputs/</code> (step_000 through step_094, including 006b, 046b, 056b, 079b, and 064-SRP)</li>
+            <li>Key result (headline): Precision-weighted full-systematic consensus $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$ ($11.27\sigma$; $14.25\sigma$ station-clustered coefficient-to-SE ratio; $N = 25{,}445$)</li>
             <li>Key result (uncertainty calibration): prediction-interval coverage 86% at 68% nominal, 98% at 95% ($\chi^2_{\rm red}=0.48$ on published $\sigma$); LOSO conformal 95% band on $\eta_{\rm resid}$ excludes zero</li>
-            <li>Key result (LOSO robustness): four of five exclusions exceed the observed-SNR threshold and share the negative sign; $\eta_{\rm meta} = -4.21 \times 10^{-4}$; $I^2 = 0.0\%$ heterogeneity; combined significance not reported independently (retained exclusions contain 87.8–98.6% of the full sample); excluding Grasse underpowered ($0.92\sigma$)</li>
-            <li>Key result (sensitivity upper bound): Full-systematic OLS without excision $\eta_{\rm resid} = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5}$ ($6.17\sigma$); cluster-robust $6.52\sigma$; $N = 25{,}445$</li>
-            <li>Key result (secondary leverage diagnostic): Cook's-Distance-excised full-systematic OLS $\eta_{\rm resid} = -3.87 \times 10^{-4} \pm 4.95 \times 10^{-5}$ ($7.82\sigma$); cluster-robust $8.65\sigma$; $N = 23{,}837$</li>
-            <li>Key result: Pearson correlation on the 6σ-cleaned primary sample ($N=25{,}445$): $r = -0.0329$ ($p = 1.55 \times 10^{-7}$), $5.25\sigma$</li>
-            <li>Key result: Cook's Distance leverage-excised cosD-only OLS $\eta_{\rm resid} = -3.31 \times 10^{-4} \pm 5.85 \times 10^{-5}$ (SNR = $5.65\sigma$; $N = 25{,}176$)</li>
-            <li>Key result: Naïve OLS robustness check $\eta_{\rm resid} = -3.18 \times 10^{-4}$ ($5.25\sigma$)</li>
-            <li>Key result: MCMC robustness check $\eta_{\rm resid} = -2.87 \times 10^{-4} \pm 6.63 \times 10^{-5}$ (SNR = $4.32\sigma$; canonical estimator hierarchy)</li>
-            <li>Key result: Full-model AR(1) GLS robustness check $\eta_{\rm resid} = -4.45 \times 10^{-4} \pm 9.87 \times 10^{-5}$ (SNR = $4.51\sigma$)</li>
+            <li>Key result (LOSO robustness): four of five exclusions exceed the observed-SNR threshold and share the negative sign; descriptive mean $-3.92\times10^{-4}$ and range $[-4.10,-3.78]\times10^{-4}$; excluding Grasse gives OLS SNR $1.05\sigma$ and station-clustered SNR $1.24\sigma$</li>
+            <li>Key result (sensitivity upper bound): Full-systematic OLS without excision $\eta_{\rm resid} = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($5.75\sigma$); cluster-robust $6.56\sigma$; $N = 25{,}445$</li>
+            <li>Key result (secondary leverage diagnostic): Cook's-Distance-excised full-systematic OLS $\eta_{\rm resid} = -3.73 \times 10^{-4} \pm 4.98 \times 10^{-5}$ ($7.49\sigma$); cluster-robust $8.27\sigma$; $N = 23{,}833$</li>
+            <li>Key result: Pearson correlation on the 6σ-cleaned primary sample ($N=25{,}445$): $r = -0.0293$ ($p = 2.84 \times 10^{-6}$), $4.68\sigma$</li>
+            <li>Key result: Cook's Distance leverage-excised cosD-only OLS $\eta_{\rm resid} = -3.07 \times 10^{-4} \pm 5.85 \times 10^{-5}$ (SNR = $5.25\sigma$; $N = 25{,}166$)</li>
+            <li>Key result: Naïve OLS robustness check $\eta_{\rm resid} = -2.84 \times 10^{-4}$ ($4.68\sigma$)</li>
+            <li>Key result: MCMC robustness check $\eta_{\rm resid} = -2.78 \times 10^{-4} \pm 6.65 \times 10^{-5}$ (SNR = $4.17\sigma$; canonical estimator hierarchy)</li>
+            <li>Key result: Full-model AR(1) GLS robustness check $\eta_{\rm resid} = -4.26 \times 10^{-4} \pm 9.77 \times 10^{-5}$ (SNR = $4.36\sigma$)</li>
             <li>Key result: cosD-only AR(1) GLS robustness check $\eta_{\rm resid} = -3.28 \times 10^{-4} \pm 9.36 \times 10^{-5}$ (SNR = $3.51\sigma$ cluster-robust)</li>
             <li>Key result: AR(1) parameter $\rho = 0.412$ (full model), $\rho = 0.416$ (cosD-only); significant temporal autocorrelation</li>
             <li>Key result: Bootstrap 95% CI = [-0.0411, -0.0197] (excludes zero)</li>

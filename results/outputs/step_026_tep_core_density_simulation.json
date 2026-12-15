@@ -13,14 +13,14 @@
         "shielding_differential": 0.032197908036881044
     },
     "comparison_with_measurement": {
-        "measured_eta": -0.00031772666444063755,
-        "measured_eta_error": 6.0519384375507376e-05,
-        "effective_coupling_diagnostic": 0.009867928813160719
+        "measured_eta": -0.0002839162589529285,
+        "measured_eta_error": 6.062193120934533e-05,
+        "effective_coupling_diagnostic": 0.00881784799893574
     },
     "volumetric_prediction": {
         "alpha_eff_earth_moon": -0.003,
         "eta_volumetric": -9.659372411064314e-05,
-        "measured_to_volumetric_ratio": 3.289309604386906,
+        "measured_to_volumetric_ratio": 2.939282666311913,
         "caveat": "Effective observable-response band only: the mediated-force decomposition is product-limited by the screened solar source charge and returns \u227210\u207b\u2079\u201310\u207b\u2078, so the quoted band cannot be a charge\u00d7charge differential-fall estimate. It is additionally superseded by the canonical pairwise operator (Paper 0 v0.15, Appendix E R11), which suppresses the Earth-Moon force channel to ~10\u207b\u00b9\u2074."
     },
     "source_charge_product_limit": {

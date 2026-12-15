@@ -1,25 +1,25 @@
-[13:59:18] ═══ Starting Step 061: Systematic Amplitude Sensitivity Analysis
-[13:59:18]     Loaded data: 26,207 observations
-[13:59:18]     Canonical 6σ-cleaned sample: 25,445 observations (762 outliers removed)
-[13:59:18]     Observed |eta| = 4.061e-04
-[13:59:18] 
-[13:59:18] >>> >>> Computing known-systematic sensitivity...
-[13:59:18]       ephemeris: known_amp=0.355 cm, required=0.528 cm, ratio=1.5x
-[13:59:23]       atmospheric: known_amp=-0.080 cm, required=0.528 cm, ratio=6.6x
-[13:59:28]       instrumental: known_amp=0.010 cm, required=0.528 cm, ratio=54.0x
-[13:59:32]       tidal: known_amp=-0.009 cm, required=0.528 cm, ratio=57.9x
-[13:59:37]       thermal: known_amp=-0.056 cm, required=0.528 cm, ratio=9.5x
-[13:59:41] 
-[13:59:41] >>> >>> Adversarial PCA nuisance search...
-[13:59:41]       cosD survives all PCs: True, joint eta=-2.927e-04
-[13:59:41] >>> >>> Adversarial 2D GP (elongation x time bins)...
-[13:59:44]       cosD survives GP subtraction: False, eta after GP=5.347e-05
-[13:59:44]       CV-GP: cosD survives=False, eta after CV-GP=2.453e-05 (overfit_ratio=1.42)
-[13:59:44]       AIC: cosD-only=-141803.3, GP-only=-143253.3, preferred=gp_only
-[13:59:44]       Time-only GP: cosD survives=True, eta after time-GP=-3.261e-04
-[13:59:44] >>> >>> Era x station x lunation interaction grid...
-[13:59:44]       Fitted 26/60 cells; 13 negative, 9 significant
-[13:59:44] >>> >>> Blind 5-fold year cross-validation...
-[13:59:44]       Concatenated out-of-sample test eta=-3.679e-04 (6.03σ), disjoint combined eta=-4.100e-04 (8.02σ), negative folds=4/5
-[13:59:44] Results saved to results/outputs/step_061_systematic_sensitivity_analysis.json
-[13:59:44] ✓   Systematic Sensitivity Analysis Complete.
+[13:06:24] ═══ Starting Step 061: Systematic Amplitude Sensitivity Analysis
+[13:06:24]     Loaded data: 26,207 observations
+[13:06:24]     Canonical 6σ-cleaned sample: 25,445 observations (762 outliers removed)
+[13:06:24]     Observed |eta| = 3.809e-04
+[13:06:24] 
+[13:06:24] >>> >>> Computing known-systematic sensitivity...
+[13:06:24]       ephemeris: known_amp=0.534 cm, required=0.495 cm, ratio=0.9x
+[13:06:28]       atmospheric: known_amp=-0.108 cm, required=0.495 cm, ratio=4.6x
+[13:06:33]       instrumental: known_amp=0.010 cm, required=0.495 cm, ratio=51.6x
+[13:06:37]       tidal: known_amp=0.018 cm, required=0.495 cm, ratio=27.5x
+[13:06:42]       thermal: known_amp=0.009 cm, required=0.495 cm, ratio=57.0x
+[13:06:47] 
+[13:06:47] >>> >>> Adversarial PCA nuisance search...
+[13:06:47]       cosD survives all PCs: True, joint eta=-2.730e-04
+[13:06:47] >>> >>> Adversarial 2D GP (elongation x time bins)...
+[13:06:52]       cosD survives GP subtraction: False, eta after GP=1.696e-08
+[13:06:52]       CV-GP: cosD survives=False, eta after CV-GP=2.205e-05 (overfit_ratio=1.30)
+[13:06:52]       AIC: cosD-only=-141797.7, GP-only=-143203.5, preferred=gp_only
+[13:06:52]       Time-only GP: cosD survives=True, eta after time-GP=-3.007e-04
+[13:06:52] >>> >>> Era x station x lunation interaction grid...
+[13:06:52]       Fitted 26/60 cells; 15 negative, 10 significant
+[13:06:52] >>> >>> Blind 5-fold year cross-validation...
+[13:06:52]       Concatenated out-of-sample test eta=-3.465e-04 (5.67σ), disjoint combined eta=-4.201e-04 (8.18σ), negative folds=4/5
+[13:06:52] Results saved to results/outputs/step_061_systematic_sensitivity_analysis.json
+[13:06:52] ✓   Systematic Sensitivity Analysis Complete.

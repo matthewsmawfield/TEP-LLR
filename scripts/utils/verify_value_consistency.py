@@ -54,7 +54,10 @@ def compact_whitespace(text: str) -> str:
 
 
 def require_substring(text: str, needle: str, label: str, errors: list[str]) -> None:
-    if needle not in text:
+    # Manuscript HTML is line-wrapped for readability.  Numerical values must
+    # therefore be matched after whitespace compaction; a line break inside a
+    # LaTeX expression is not a numerical mismatch.
+    if compact_whitespace(needle) not in compact_whitespace(text):
         errors.append(f"{label}: expected manuscript source to contain {needle!r}")
 
 
@@ -284,7 +287,7 @@ def main() -> int:
     )
     require_substring(
         manuscript,
-        "23{,}837",
+        f"{n_cooks_excised:,}".replace(",", "{,}"),
         "Cook-excised observation count",
         errors,
     )
@@ -659,7 +662,11 @@ def main() -> int:
     )
 
     meta = step_072["meta_analysis"]
-    meta_eta_str = format_sci_latex(float(meta["eta"]), 2)
+    meta_eta_value = meta.get("eta", meta.get("descriptive_mean_eta"))
+    if meta_eta_value is None:
+        errors.append("step_072 meta_analysis: missing eta/descriptive_mean_eta")
+        meta_eta_value = float("nan")
+    meta_eta_str = format_sci_latex(float(meta_eta_value), 2)
     require_substring(manuscript, meta_eta_str, "Step 072 meta eta", errors)
     forbid_substring(manuscript, "12.8\\sigma", "overlapping LOSO pseudo-significance", errors)
     require_phrase(

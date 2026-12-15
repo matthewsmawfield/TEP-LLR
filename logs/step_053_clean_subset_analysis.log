@@ -1,26 +1,26 @@
-[19:25:42] ═══ ═══ Step 053: Clean Subset High-SNR Analysis ═══
-[19:25:42]     Clean subset: Grasse 2010+ (N=9981) + APO (N=2595) = 12576
-[19:25:42]     Removed 0 outliers, N=12576
-[19:25:42]     --- Model 1: cosD only ---
-[19:25:42]       η = -3.0557e-04 ± 3.1178e-05 (9.80σ)
-[19:25:42]     --- Model 4: cosD + cos(2D) + annual + monthly (full) ---
-[19:25:42]       η = -3.3597e-04 ± 3.3021e-05 (10.17σ)
-[19:25:42]     --- Model 4: cluster-robust SEs ---
-[19:25:42]       η = -3.3597e-04 ± 4.6312e-05 (7.25σ, cluster-robust, 2 clusters)
-[19:25:42]     --- Model 4: station block bootstrap ---
-[19:25:45]       Station block bootstrap: η = -2.7417e-04 ± 1.2096e-04 (2.27σ), 95% CI [-3.9433e-04, 1.1990e-05], P(η<0) = 0.9650
-[19:25:45]     --- Temporal CV (pre-2013 / post-2013) ---
-[19:25:45]       Train: 2112, Test: 10464
-[19:25:45]       R²_pred = -0.0164, RMSE = 0.0235
-[19:25:45]       cos(D)-only temporal hold-out: R²_pred = -0.0009, η_train = -7.5581e-05
-[19:25:45]       Nuisance transportability (|Δ|/SE) on clean subset, pre- vs post-2013 separate fits:
-[19:25:45]         cos2D: z=3.43, p=0.0006107
-[19:25:45]         sin_y: z=0.21, p=0.8323
-[19:25:45]         cos_y: z=1.96, p=0.04971
-[19:25:45]         sin_m: z=1.57, p=0.1166
-[19:25:45]         cos_m: z=0.80, p=0.4262
-[19:25:45]       Grasse era split: η_pre=-6.0193e-04±3.36e-04, η_post=-3.4790e-04±3.40e-05, p(η_pre=η_post)=0.452
-[19:25:45]     --- Per-station cosD-only within clean subset ---
-[19:25:45]       Grasse: η = -3.0522e-04 ± 3.2605e-05 (9.36σ), N=9981
-[19:25:45]       APO: η = -2.3984e-04 ± 8.6641e-05 (2.77σ), N=2595
-[19:25:45]     Saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/results/outputs/step_053_clean_subset_analysis.json
+[15:20:17] ═══ ═══ Step 053: Clean Subset High-SNR Analysis ═══
+[15:20:17]     Clean subset: Grasse 2010+ (N=9981) + APO (N=2595) = 12576
+[15:20:17]     Removed 0 outliers, N=12576
+[15:20:17]     --- Model 1: cosD only ---
+[15:20:17]       η = -3.2320e-04 ± 3.1275e-05 (10.33σ)
+[15:20:17]     --- Model 4: cosD + cos(2D) + annual + monthly (full) ---
+[15:20:17]       η = -3.4577e-04 ± 3.3273e-05 (10.39σ)
+[15:20:17]     --- Model 4: cluster-robust SEs ---
+[15:20:17]       η = -3.4577e-04 ± 3.0583e-05 (11.31σ, cluster-robust, 2 clusters)
+[15:20:17]     --- Model 4: station block bootstrap ---
+[15:20:20]       Station block bootstrap: η = -2.7839e-04 ± 1.2933e-04 (2.15σ), 95% CI [-4.0312e-04, 2.4460e-05], P(η<0) = 0.9605
+[15:20:20]     --- Temporal CV (pre-2013 / post-2013) ---
+[15:20:20]       Train: 2112, Test: 10464
+[15:20:20]       R²_pred = -0.0137, RMSE = 0.0235
+[15:20:20]       cos(D)-only temporal hold-out: R²_pred = 0.0015, η_train = -1.0910e-04
+[15:20:20]       Nuisance transportability (|Δ|/SE) on clean subset, pre- vs post-2013 separate fits:
+[15:20:20]         cos2D: z=3.25, p=0.001143
+[15:20:20]         sin_y: z=0.25, p=0.8008
+[15:20:20]         cos_y: z=1.93, p=0.05354
+[15:20:20]         sin_m: z=1.54, p=0.1229
+[15:20:20]         cos_m: z=0.81, p=0.4172
+[15:20:20]       Grasse era split: η_pre=-5.9052e-04±3.41e-04, η_post=-3.5651e-04±3.42e-05, p(η_pre=η_post)=0.495
+[15:20:20]     --- Per-station cosD-only within clean subset ---
+[15:20:20]       Grasse: η = -3.2248e-04 ± 3.2763e-05 (9.84σ), N=9981
+[15:20:20]       APO: η = -2.5859e-04 ± 8.6737e-05 (2.98σ), N=2595
+[15:20:20]     Saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/results/outputs/step_053_clean_subset_analysis.json

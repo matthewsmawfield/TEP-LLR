@@ -1,27 +1,27 @@
-[19:24:57] ═══ Starting Step 030: Hardware Epoch Consistency Analysis...
-[19:24:57] ═══ ═══ Starting Step 030: Hardware Epoch Consistency Analysis...
-[19:24:57]     ═══ STEP PURPOSE: Test whether temporal χ²/dof variation reflects instrumental artifacts or genuine gravitational signal
-[19:24:57]     ═══ METHOD: Per-hardware-epoch η fits, expected χ² under heteroscedastic noise, amplitude-RMS correlation, sign-consistency audit
-[19:24:57]     ═══ DATA SUMMARY
-[19:24:57]         Dataset: N = 26,207 observations
-[19:24:57]         Stations: ['APO', 'Grasse', 'Haleakala', 'Matera', 'McDonald2']
-[19:24:57]         Global η from step_003: -3.17726664e-04
-[19:24:57]     ═══ ANALYSIS TRACE
-[19:24:57]     ═══ RESULTS SUMMARY
-[19:24:57]         Epochs analyzed: 7
-[19:24:57]         Epochs with negative η: 6/7
-[19:24:57]         All powered epochs negative: True
-[19:24:57]         χ²/dof observed: 3.95
-[19:24:57]         χ²/dof expected median: 0.89
-[19:24:57]         χ² percentile in expected distribution: 100%
-[19:24:57]         Temporal χ² status: EXCESS_VARIANCE_BUT_SIGN_CONSISTENT
-[19:24:57]     ═══ INTERPRETATION
-[19:24:57]         Sign consistency across independent hardware epochs rules out instrumental systematics
-[19:24:57]         χ² percentile 100% indicates epoch-varying noise, not sign-reversing artifacts
-[19:24:57]         Limitations: Epoch boundaries are approximate; actual hardware transitions may differ
-[19:24:57]     ═══ REPRODUCIBILITY
-[19:24:57]         Output file: results/outputs/step_030_hardware_epoch_analysis.json
-[19:24:57]         Epoch definitions: Grasse (3 epochs), APO (2 epochs)
-[19:24:57]         Random seed: 42 (for χ² simulation)
-[19:24:57] ✓   Results saved to results/outputs/step_030_hardware_epoch_analysis.json
-[19:24:57] ✓   Temporal chi2 status: EXCESS_VARIANCE_BUT_SIGN_CONSISTENT
+[12:56:42] ═══ Starting Step 030: Hardware Epoch Consistency Analysis...
+[12:56:42] ═══ ═══ Starting Step 030: Hardware Epoch Consistency Analysis...
+[12:56:42]     ═══ STEP PURPOSE: Test whether temporal χ²/dof variation reflects instrumental artifacts or genuine gravitational signal
+[12:56:42]     ═══ METHOD: Per-hardware-epoch η fits, expected χ² under heteroscedastic noise, amplitude-RMS correlation, sign-consistency audit
+[12:56:42]     ═══ DATA SUMMARY
+[12:56:42]         Dataset: N = 26,207 observations
+[12:56:42]         Stations: ['APO', 'Grasse', 'Haleakala', 'Matera', 'McDonald2']
+[12:56:42]         Global η from step_003: -2.83916259e-04
+[12:56:42]     ═══ ANALYSIS TRACE
+[12:56:43]     ═══ RESULTS SUMMARY
+[12:56:43]         Epochs analyzed: 7
+[12:56:43]         Epochs with negative η: 6/7
+[12:56:43]         All powered epochs negative: True
+[12:56:43]         χ²/dof observed: 2.17
+[12:56:43]         χ²/dof expected median: 0.89
+[12:56:43]         χ² percentile in expected distribution: 96%
+[12:56:43]         Temporal χ² status: EXCESS_VARIANCE_BUT_SIGN_CONSISTENT
+[12:56:43]     ═══ INTERPRETATION
+[12:56:43]         Sign consistency across independent hardware epochs rules out instrumental systematics
+[12:56:43]         χ² percentile 96% indicates epoch-varying noise, not sign-reversing artifacts
+[12:56:43]         Limitations: Epoch boundaries are approximate; actual hardware transitions may differ
+[12:56:43]     ═══ REPRODUCIBILITY
+[12:56:43]         Output file: results/outputs/step_030_hardware_epoch_analysis.json
+[12:56:43]         Epoch definitions: Grasse (3 epochs), APO (2 epochs)
+[12:56:43]         Random seed: 42 (for χ² simulation)
+[12:56:43] ✓   Results saved to results/outputs/step_030_hardware_epoch_analysis.json
+[12:56:43] ✓   Temporal chi2 status: EXCESS_VARIANCE_BUT_SIGN_CONSISTENT

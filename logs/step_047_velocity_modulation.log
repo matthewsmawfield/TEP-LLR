@@ -1,48 +1,48 @@
-[19:26:03] ═══ ═══ Step 047: Orbital Velocity Modulation of Temporal Shear ═══
-[19:26:03] >>> Computing Earth orbital velocities via DE440/Skyfield...
-[19:26:03]     Orbital speed range: 29.279 – 30.294 km/s
-[19:26:03]     Radial velocity range: -0.509 – 0.510 km/s
-[19:26:03]     Heliocentric distance range: 0.98322 – 1.01676 AU
-[19:26:03]     Correlation r(distance, v_r) = -0.0868 (quadrature prediction: ~0)
-[19:26:03]     Cleaned dataset: 25,445 observations (762 outliers removed)
-[19:26:03] ═══ ═══ MODEL A: Distance-only modulation ═══
-[19:26:03]     Deep perihelion: η = -2.8082e-04 ± 1.9181e-04 (1.46σ)
-[19:26:03]     Deep aphelion:    η = 7.1236e-05 ± 1.5734e-04 (0.45σ)
-[19:26:03]     Δη (peri - aph) = -3.5206e-04 ± 2.4809e-04 (1.42σ)
-[19:26:03] ═══ ═══ MODEL B: Velocity-only modulation ═══
-[19:26:03]     Fast recession (v_r > 0.461 km/s): η = 2.8540e-04 ± 1.2807e-04 (2.23σ)
-[19:26:03]     Fast approach (v_r < -0.432 km/s):   η = -6.3382e-06 ± 1.6167e-04 (0.04σ)
-[19:26:03]     Δη (away - in) = 2.9174e-04 ± 2.0626e-04 (1.41σ)
-[19:26:03] ═══ ═══ MODEL C: Total speed modulation ═══
-[19:26:03]     High speed (|v| > 30.222 km/s): η = -2.1005e-04 ± 1.9798e-04 (1.06σ)
-[19:26:03]     Low speed (|v| < 29.366 km/s):  η = 9.9056e-05 ± 1.6254e-04 (0.61σ)
-[19:26:03]     Δη (fast - slow) = -3.0911e-04 ± 2.5615e-04 (1.21σ)
-[19:26:03] ═══ ═══ MODEL D: Joint distance + radial velocity ═══
-[19:26:03]     Joint model: η(r, v_r) = -3.2434e-04 + 1.2406e-02·Δr + 3.8350e-04·Δv_r
-[19:26:03]       η_r (distance coeff):   1.2406e-02 ± 5.1853e-03 (t=2.39, p=0.0167)
-[19:26:03]       η_vr (velocity coeff):  3.8350e-04 ± 1.5689e-04 (t=2.44, p=0.0145)
-[19:26:03]       AIC simple=-141803.3, vel-only=-141806.1, joint=-141809.8
-[19:26:03]       BIC simple=-141787.0, vel-only=-141781.7, joint=-141777.3
-[19:26:03]       ΔAIC(vel-only vs simple) = -2.8
-[19:26:03]       ΔAIC(joint vs simple) = -6.6
-[19:26:03] ✓   Joint model preferred over distance-only (ΔAIC < -2)
-[19:26:03] ═══ ═══ MODEL E: CMB-controlled joint fit ═══
-[19:26:03]     CMB-controlled: η(r, v_r, θ) = -2.5358e-04 + 7.1352e-03·Δr + 1.1030e-03·Δv_r + -9.7721e-04·cos(θ)
-[19:26:03]       η_r (distance):   7.1352e-03 ± 5.1951e-03 (t=1.37, p=0.1696)
-[19:26:03]       η_vr (velocity):  1.1030e-03 ± 1.6958e-04 (t=6.50, p=7.9470e-11)
-[19:26:03]       η_θ (CMB orient): -9.7721e-04 ± 8.8659e-05 (t=-11.02, p=0.0000e+00)
-[19:26:03]       AIC joint=-141809.8, CMB-ctrl=-141929.1
-[19:26:03] ═══ ═══ Binned radial-velocity analysis ═══
-[19:26:03]     Binned trend: dη/dv_r = 1.2564e-03 ± 5.8839e-04 (t=2.14, p=0.0653)
-[19:26:03] ═══ ═══ Spectral sideband test (velocity-modulated) ═══
-[19:26:03]       QI_peri_away: η = 2.3758e-04 ± 1.2756e-04 (1.86σ, N=6987)
-[19:26:03]       QII_post_peri: η = 1.0951e-04 ± 1.1707e-04 (0.94σ, N=5614)
-[19:26:03]       QIII_aph_in: η = -3.9864e-04 ± 9.4112e-05 (4.24σ, N=7139)
-[19:26:03]       QIV_pre_peri: η = -1.0707e-03 ± 1.5380e-04 (6.96σ, N=5705)
-[19:26:03] ═══ ═══ TEP dynamical prediction test ═══
-[19:26:03]     High dynamical shear (|v_r|/r > 0.482): η = 2.0539e-04 ± 1.5035e-04
-[19:26:03]     Low dynamical shear (|v_r|/r < 0.149):  η = -3.3639e-04 ± 1.8762e-04
-[19:26:03]     Δη = 5.4178e-04 ± 2.4043e-04 (2.25σ)
-[19:26:03] ✓   RESULT: Significant velocity-dependent modulation detected with CMB orientation controlled. TEP temporal topology is dynamical and cosmologically oriented.
-[19:26:03] Results saved to results/outputs/step_047_velocity_modulation.json
-[19:26:03] ✓   Orbital Velocity Modulation analysis complete.
+[12:57:48] ═══ ═══ Step 047: Orbital Velocity Modulation of Temporal Shear ═══
+[12:57:48] >>> Computing Earth orbital velocities via DE440/Skyfield...
+[12:57:48]     Orbital speed range: 29.279 – 30.294 km/s
+[12:57:48]     Radial velocity range: -0.509 – 0.510 km/s
+[12:57:48]     Heliocentric distance range: 0.98322 – 1.01676 AU
+[12:57:48]     Correlation r(distance, v_r) = -0.0864 (quadrature prediction: ~0)
+[12:57:48]     Cleaned dataset: 25,445 observations (762 outliers removed)
+[12:57:48] ═══ ═══ MODEL A: Distance-only modulation ═══
+[12:57:48]     Deep perihelion: η = -1.9194e-04 ± 1.9372e-04 (0.99σ)
+[12:57:48]     Deep aphelion:    η = 3.6696e-05 ± 1.5769e-04 (0.23σ)
+[12:57:48]     Δη (peri - aph) = -2.2863e-04 ± 2.4979e-04 (0.92σ)
+[12:57:48] ═══ ═══ MODEL B: Velocity-only modulation ═══
+[12:57:48]     Fast recession (v_r > 0.462 km/s): η = 3.1704e-04 ± 1.2850e-04 (2.47σ)
+[12:57:48]     Fast approach (v_r < -0.433 km/s):   η = 5.0092e-05 ± 1.6147e-04 (0.31σ)
+[12:57:48]     Δη (away - in) = 2.6695e-04 ± 2.0636e-04 (1.29σ)
+[12:57:48] ═══ ═══ MODEL C: Total speed modulation ═══
+[12:57:48]     High speed (|v| > 30.222 km/s): η = -9.9567e-05 ± 1.9881e-04 (0.50σ)
+[12:57:48]     Low speed (|v| < 29.366 km/s):  η = 1.1547e-04 ± 1.6094e-04 (0.72σ)
+[12:57:48]     Δη (fast - slow) = -2.1504e-04 ± 2.5578e-04 (0.84σ)
+[12:57:48] ═══ ═══ MODEL D: Joint distance + radial velocity ═══
+[12:57:48]     Joint model: η(r, v_r) = -2.8586e-04 + 7.1912e-03·Δr + 3.8367e-04·Δv_r
+[12:57:48]       η_r (distance coeff):   7.1912e-03 ± 5.2122e-03 (t=1.38, p=0.1677)
+[12:57:48]       η_vr (velocity coeff):  3.8367e-04 ± 1.5713e-04 (t=2.44, p=0.0146)
+[12:57:48]       AIC simple=-141797.7, vel-only=-141801.0, joint=-141800.9
+[12:57:48]       BIC simple=-141781.4, vel-only=-141776.6, joint=-141768.3
+[12:57:48]       ΔAIC(vel-only vs simple) = -3.3
+[12:57:48]       ΔAIC(joint vs simple) = -3.2
+[12:57:48] ✓   Joint model preferred over distance-only (ΔAIC < -2)
+[12:57:48] ═══ ═══ MODEL E: CMB-controlled joint fit ═══
+[12:57:48]     CMB-controlled: η(r, v_r, θ) = -2.0894e-04 + 2.6420e-03·Δr + 1.1124e-03·Δv_r + -9.6939e-04·cos(θ)
+[12:57:48]       η_r (distance):   2.6420e-03 ± 5.2169e-03 (t=0.51, p=0.6126)
+[12:57:48]       η_vr (velocity):  1.1124e-03 ± 1.7043e-04 (t=6.53, p=6.8337e-11)
+[12:57:48]       η_θ (CMB orient): -9.6939e-04 ± 8.8941e-05 (t=-10.90, p=0.0000e+00)
+[12:57:48]       AIC joint=-141800.9, CMB-ctrl=-141917.4
+[12:57:48] ═══ ═══ Binned radial-velocity analysis ═══
+[12:57:48]     Binned trend: dη/dv_r = 1.2908e-03 ± 6.0844e-04 (t=2.12, p=0.0667)
+[12:57:48] ═══ ═══ Spectral sideband test (velocity-modulated) ═══
+[12:57:48]       QI_peri_away: η = 3.6152e-04 ± 1.2910e-04 (2.80σ, N=6974)
+[12:57:48]       QII_post_peri: η = 1.0076e-04 ± 1.1785e-04 (0.85σ, N=5606)
+[12:57:48]       QIII_aph_in: η = -4.0961e-04 ± 9.3823e-05 (4.37σ, N=7158)
+[12:57:48]       QIV_pre_peri: η = -9.3202e-04 ± 1.5336e-04 (6.08σ, N=5707)
+[12:57:48] ═══ ═══ TEP dynamical prediction test ═══
+[12:57:48]     High dynamical shear (|v_r|/r > 0.482): η = 2.3295e-04 ± 1.4908e-04
+[12:57:48]     Low dynamical shear (|v_r|/r < 0.149):  η = -2.8998e-04 ± 1.8879e-04
+[12:57:48]     Δη = 5.2293e-04 ± 2.4055e-04 (2.17σ)
+[12:57:48] ✓   RESULT: Significant velocity-dependent modulation detected with CMB orientation controlled. TEP temporal topology is dynamical and cosmologically oriented.
+[12:57:48] Results saved to results/outputs/step_047_velocity_modulation.json
+[12:57:48] ✓   Orbital Velocity Modulation analysis complete.

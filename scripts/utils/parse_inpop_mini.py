@@ -4,6 +4,7 @@ Parse INPOP MINI format LLR residuals and convert to TEP analysis format.
 """
 
 from scripts.utils.astronomical_utils import compute_elongation
+from scripts.utils.mini_epoch import decode_mini_utc
 from scripts.utils.llr_constants import SIGMA_UNCERTAINTY_FLOOR_MM
 from scripts.utils.logger import TEPLogger, set_step_logger, print_status, get_verbose_mode
 import sys
@@ -38,10 +39,8 @@ def parse_mini_file(filepath: Path, station_name: str) -> pd.DataFrame:
                 # Handle newer format (2018+) where reflector is concatenated
                 # with the following ID field, e.g. '5<timestamp...>'
                 reflector = int(parts[2][0])
-                timestamp = parts[3]
-
-                # Convert decimal year to Julian date using astropy
-                time = Time(date_julian_year, format='decimalyear')
+                timestamp = parts[2] if len(parts[2]) > 2 else parts[3]
+                time = decode_mini_utc(timestamp, expected_year=int(date_julian_year))
 
                 # Do not extract uncertainty from parts[6].
                 # Empirical investigation across all five INPOP19a station files
@@ -59,7 +58,8 @@ def parse_mini_file(filepath: Path, station_name: str) -> pd.DataFrame:
 
                 data.append({
                     'date_julian': time.jd,
-                    'date_julian_year': date_julian_year,
+                    'date_julian_year': time.decimalyear,
+                    'archive_decimal_year': date_julian_year,
                     'residual_m': residual_m,
                     'sigma_m': sigma_m,
                     'reflector': reflector,
@@ -73,6 +73,9 @@ def parse_mini_file(filepath: Path, station_name: str) -> pd.DataFrame:
                 continue
 
     df = pd.DataFrame(data)
+
+    if df.empty:
+        return df
 
     # Handle missing uncertainties with data-driven estimation
     # Group by station and use station-specific RMS for observations without sigma_m

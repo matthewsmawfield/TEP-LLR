@@ -1,18 +1,18 @@
-[19:25:14] ═══ Initializing Static vs Dynamic Absorption Test...
-[19:25:14]     Loaded measured η from step_003: -3.1773e-04
-[19:25:14] >>> Scenario 1: Testing Static η absorption...
-[19:25:14]       Injected Static η: -3.1773e-04
-[19:25:14]       Recovered Static η:  -3.1986e-04 (100.7% recovery)
-[19:25:14]       Residual RMS:        3.98 cm
-[19:25:14] 
-[19:25:14] >>> Scenario 2: Testing Dynamic η (TEP) absorption...
-[19:25:14]       Injected Dynamic η (mean): -3.1773e-04
-[19:25:14]       Recovered η (Static Fit):  -3.1809e-04 (100.1% recovery)
-[19:25:14]       Residual RMS:              4.01 cm
-[19:25:14] 
-[19:25:14] ✓   --- ABSORPTION COMPARISON SUMMARY ---
-[19:25:14]     Static Fit Efficiency:   100.7%
-[19:25:14]     Dynamic Fit Efficiency:  100.1%
-[19:25:14] ⚠   CONCLUSION: Static solver absorbed the bulk of the signal.
-[19:25:14] Results saved to results/outputs/step_034_static_dynamic_absorption.json
-[19:25:14] ✓   Static vs Dynamic Absorption Test Complete.
+[12:56:47] ═══ Initializing Static vs Dynamic Absorption Test...
+[12:56:47]     Loaded measured η from step_003: -2.8392e-04
+[12:56:47] >>> Scenario 1: Testing Static η absorption...
+[12:56:47]       Injected Static η: -2.8392e-04
+[12:56:47]       Recovered Static η:  -2.8605e-04 (100.8% recovery)
+[12:56:47]       Residual RMS:        3.98 cm
+[12:56:47] 
+[12:56:47] >>> Scenario 2: Testing Dynamic η (TEP) absorption...
+[12:56:47]       Injected Dynamic η (mean): -2.8392e-04
+[12:56:47]       Recovered η (Static Fit):  -2.8434e-04 (100.2% recovery)
+[12:56:47]       Residual RMS:              4.01 cm
+[12:56:47] 
+[12:56:47] ✓   --- ABSORPTION COMPARISON SUMMARY ---
+[12:56:47]     Static Fit Efficiency:   100.8%
+[12:56:47]     Dynamic Fit Efficiency:  100.2%
+[12:56:47] ⚠   CONCLUSION: Static solver absorbed the bulk of the signal.
+[12:56:47] Results saved to results/outputs/step_034_static_dynamic_absorption.json
+[12:56:47] ✓   Static vs Dynamic Absorption Test Complete.

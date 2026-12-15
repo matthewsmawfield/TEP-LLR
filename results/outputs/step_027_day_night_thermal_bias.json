@@ -5,59 +5,59 @@
         {
             "Station": "Grasse",
             "N": 19390,
-            "Day_Ranged_Percent": 44.321815368746776,
-            "Day_Minus_Night_Bias_mm": -3.1383896252682555,
-            "Spurious_Eta": -0.00024141458655909658,
-            "Original_Eta": -0.000540178771215066,
-            "Cleaned_Eta_After_Solar_Modeling": -0.0005058197042589964,
-            "Cleaned_P_Val": 5.575997197526661e-06
+            "Day_Ranged_Percent": 27.199587416193914,
+            "Day_Minus_Night_Bias_mm": -9.384846762206788,
+            "Spurious_Eta": -0.0007219112894005221,
+            "Original_Eta": -0.0005125811415489846,
+            "Cleaned_Eta_After_Solar_Modeling": -0.00020915025882502154,
+            "Cleaned_P_Val": 0.12172011634029523
         },
         {
             "Station": "Haleakala",
             "N": 737,
-            "Day_Ranged_Percent": 33.37856173677069,
-            "Day_Minus_Night_Bias_mm": 41.63784381970102,
-            "Spurious_Eta": 0.003202911063053924,
-            "Original_Eta": 0.0035535108747732245,
-            "Cleaned_Eta_After_Solar_Modeling": 0.0031026183393982,
-            "Cleaned_P_Val": 0.03170242982740845
+            "Day_Ranged_Percent": 4.341926729986431,
+            "Day_Minus_Night_Bias_mm": 39.584442950994394,
+            "Spurious_Eta": 0.0030449571500764916,
+            "Original_Eta": 0.0019740334539901667,
+            "Cleaned_Eta_After_Solar_Modeling": 0.0018640191569091586,
+            "Cleaned_P_Val": 0.25136022978220374
         },
         {
             "Station": "McDonald2",
             "N": 3139,
-            "Day_Ranged_Percent": 42.17903791016247,
-            "Day_Minus_Night_Bias_mm": -16.557208451378937,
-            "Spurious_Eta": -0.0012736314193368414,
-            "Original_Eta": -0.0005009355998671646,
-            "Cleaned_Eta_After_Solar_Modeling": -0.00031921022139838644,
-            "Cleaned_P_Val": 0.3766193201376853
+            "Day_Ranged_Percent": 4.810449187639375,
+            "Day_Minus_Night_Bias_mm": 4.095383916906265,
+            "Spurious_Eta": 0.00031502953206971265,
+            "Original_Eta": -0.0002867296884119789,
+            "Cleaned_Eta_After_Solar_Modeling": -0.0007215682364793864,
+            "Cleaned_P_Val": 0.0732535506608103
         },
         {
             "Station": "Matera",
             "N": 346,
-            "Day_Ranged_Percent": 21.67630057803468,
-            "Day_Minus_Night_Bias_mm": -28.043037771659098,
-            "Spurious_Eta": -0.0021571567516660843,
-            "Original_Eta": -1.813114721859285e-05,
-            "Cleaned_Eta_After_Solar_Modeling": 0.0007273604868638443,
-            "Cleaned_P_Val": 0.4102323818471729
+            "Day_Ranged_Percent": 0.0,
+            "Day_Minus_Night_Bias_mm": NaN,
+            "Spurious_Eta": NaN,
+            "Original_Eta": 0.00025520408357368614,
+            "Cleaned_Eta_After_Solar_Modeling": 0.00018975162798296727,
+            "Cleaned_P_Val": 0.8379405379207012
         },
         {
             "Station": "APO",
             "N": 2595,
-            "Day_Ranged_Percent": 45.74181117533719,
-            "Day_Minus_Night_Bias_mm": 6.545285340719073,
-            "Spurious_Eta": 0.000503483487747621,
-            "Original_Eta": -0.00023983556784707943,
-            "Cleaned_Eta_After_Solar_Modeling": -0.00031047488229617344,
-            "Cleaned_P_Val": 0.0003919525445235106
+            "Day_Ranged_Percent": 0.0,
+            "Day_Minus_Night_Bias_mm": NaN,
+            "Spurious_Eta": NaN,
+            "Original_Eta": -0.00025858762480111477,
+            "Cleaned_Eta_After_Solar_Modeling": -0.0004197570297091816,
+            "Cleaned_P_Val": 0.00026484704847939966
         }
     ],
     "global_analysis": {
-        "original_eta": -0.00045329831715336453,
-        "solar_altitude_param": -3.442668494997082e-05,
-        "solar_altitude_pval": 0.2811759882287508,
-        "cleaned_eta": -0.00041910174885345273,
-        "cleaned_pval": 7.746880592129912e-06
+        "original_eta": -0.0004318043334518438,
+        "solar_altitude_param": 6.985368213623857e-06,
+        "solar_altitude_pval": 0.8474480708768535,
+        "cleaned_eta": -0.00027894214906331124,
+        "cleaned_pval": 0.014806521788361504
     }
 }

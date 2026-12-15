@@ -2,26 +2,26 @@
     "step_id": "step_033",
     "status": "PASS",
     "measured_parameters": {
-        "eta_measured": -0.00031772666444063755,
-        "eta_error": 6.0519384375507376e-05
+        "eta_measured": -0.0002839162589529285,
+        "eta_error": 6.062193120934533e-05
     },
     "theoretical_comparison": {
         "microscopic_coupling_only": {
             "eta_microscopic_only": 3.2464199078528804e-29,
             "compactness_squared_differential": 4.825237675167776e-19,
-            "enhancement_factor": 9.786986078790278e+24,
+            "enhancement_factor": 8.745518663995171e+24,
             "caveat": "This baseline uses the screened solar charge with surface compactness only. It yields 3.2e-29 (~10\u207b\u00b2\u2079), confirming that the measured \u03b7 is not produced by the microscopic coupling alone. \u03b7 is an emergent observable response coefficient."
         },
         "standard_scalar_tensor": {
             "eta_standard_st": 2.3119732735889572e-05,
             "formula": "\u03b7 \u2248 4\u03b1_0\u00b2",
-            "enhancement_factor": 13.742661650557029,
-            "caveat": "Standard scalar-tensor Nordtvedt formula. The ~13.7\u00d7 enhancement (using the Cassini upper-bound \u03b1_0 \u2272 3\u00d710\u207b\u00b3) indicates that \u03b7 absorbs additional contributions from the TEP screening mechanism beyond bare scalar-tensor physics."
+            "enhancement_factor": 12.28025696474403,
+            "caveat": "Standard scalar-tensor Nordtvedt formula. The ~12.3\u00d7 enhancement (using the Cassini upper-bound \u03b1_0 \u2272 3\u00d710\u207b\u00b3) indicates that \u03b7 absorbs additional contributions from the TEP screening mechanism beyond bare scalar-tensor physics."
         },
         "volumetric_tep": {
             "eta_volumetric": -9.659372411064314e-05,
             "shielding_differential": 0.032197908036881044,
-            "enhancement_factor": 3.289309604386906,
+            "enhancement_factor": 2.939282666311913,
             "caveat": "Effective observable-response band from integrated density profiles (step_026), not a decomposable force estimate \u2014 see the product-limit check below. Superseded by the canonical pairwise operator (Paper 0 v0.15, Appendix E R11)."
         },
         "source_charge_product_limit": {
@@ -41,18 +41,18 @@
         "kappa_msp_typical": 1000000.0,
         "kappa_cep_measured": 1050000.0,
         "kappa_cep_error": 430000.0,
-        "eta_LL_measured": -0.00031772666444063755,
-        "screening_ratio": -3.0259682327679764e-10
+        "eta_LL_measured": -0.0002839162589529285,
+        "screening_ratio": -2.7039643709802715e-10
     },
     "amplitude_prediction": {
-        "amplitude_measured_mm": 4.130446637728288,
+        "amplitude_measured_mm": 3.6909113663880704,
         "amplitude_microscopic_only_mm": 4.220345880208745e-25,
         "amplitude_volumetric_mm": 1.2557184134383608
     },
     "cmb_orientation_prediction": {
-        "eta_0_synodic": -0.00031772666444063755,
-        "eta_0_synodic_error": 6.0519384375507376e-05,
-        "eta_theta_predicted_center": -0.00031772666444063755,
+        "eta_0_synodic": -0.0002839162589529285,
+        "eta_0_synodic_error": 6.062193120934533e-05,
+        "eta_theta_predicted_center": -0.0002839162589529285,
         "formula": "\u03b7_\u03b8 \u2248 \u03b7\u2080 m_CMB from eq:cmb_anisotropy; |m_CMB| ~ O(1) \u21d2 |\u03b7_\u03b8| ~ |\u03b7\u2080|",
         "order_of_magnitude_band": {
             "lo": -0.001,
@@ -66,5 +66,5 @@
         "rho_T_error_g_cm3": 7.0,
         "rho_T_source": "GNSS atomic clock correlations (Paper 6, UCD)"
     },
-    "conclusion": "\u03b7 = -3.1773e-04 is the LLR observable response coefficient. The baselines adjudicate which sectors can carry it: (1) screened-charge compactness-squared \u03b7 = (\u03b1_0 S_\u03a3)\u00b2 \u0394(\u03a6\u00b2) = 3.2464e-29 yields an enhancement of 9.79e+24\u00d7, confirming that \u03b7 is emergent and not produced by the screened solar source charge alone; (2) standard scalar-tensor \u03b7 = 2\u03b1_0\u00b2/(1+\u03b1_0\u00b2) = 2.3120e-05 yields an enhancement of 13.7\u00d7, indicating that \u03b7 absorbs TEP-specific screening contributions beyond standard scalar-tensor physics; (3) the volumetric model \u03b7 \u2248 \u03b1_eff^(\u2295-Moon) \u0394\u27e8(\u03c1/\u03c1_T)\u00b3\u27e9 = -9.6594e-05 is an effective response band, not a decomposable force estimate \u2014 the source-charge product limit returns -7.92e-10 with the shielding differential (-2.46e-08 treating \u03b1_eff as the full body differential), five orders below the measured band, and the canonical pairwise operator independently suppresses the Earth\u2013Moon force channel to ~10\u207b\u00b9\u2074. The admissible sector is the clock-sector/ephemeris-reduction projection, whose amplitude map is the open estimand question of the source-level integrator refit. The measured \u03b7 is much smaller than cross-domain \u03ba values (\u03b7/\u03ba_Cep ~ -3.03e-10), consistent with LLR being in a more screened Solar System regime."
+    "conclusion": "\u03b7 = -2.8392e-04 is the LLR observable response coefficient. The baselines adjudicate which sectors can carry it: (1) screened-charge compactness-squared \u03b7 = (\u03b1_0 S_\u03a3)\u00b2 \u0394(\u03a6\u00b2) = 3.2464e-29 yields an enhancement of 8.75e+24\u00d7, confirming that \u03b7 is emergent and not produced by the screened solar source charge alone; (2) standard scalar-tensor \u03b7 = 2\u03b1_0\u00b2/(1+\u03b1_0\u00b2) = 2.3120e-05 yields an enhancement of 12.3\u00d7, indicating that \u03b7 absorbs TEP-specific screening contributions beyond standard scalar-tensor physics; (3) the volumetric model \u03b7 \u2248 \u03b1_eff^(\u2295-Moon) \u0394\u27e8(\u03c1/\u03c1_T)\u00b3\u27e9 = -9.6594e-05 is an effective response band, not a decomposable force estimate \u2014 the source-charge product limit returns -7.92e-10 with the shielding differential (-2.46e-08 treating \u03b1_eff as the full body differential), five orders below the measured band, and the canonical pairwise operator independently suppresses the Earth\u2013Moon force channel to ~10\u207b\u00b9\u2074. The admissible sector is the clock-sector/ephemeris-reduction projection, whose amplitude map is the open estimand question of the source-level integrator refit. The measured \u03b7 is much smaller than cross-domain \u03ba values (\u03b7/\u03ba_Cep ~ -2.70e-10), consistent with LLR being in a more screened Solar System regime."
 }

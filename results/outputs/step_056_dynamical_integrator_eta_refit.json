@@ -8,67 +8,67 @@
     "ephemeris": "INPOP19a",
     "n_obs": 25445,
     "linearized_integrator_eta": {
-      "eta": -0.00040611545725110945,
-      "eta_error": 6.57779989203431e-05,
-      "snr": 6.1740318026839605,
+      "eta": -0.00038094616158064313,
+      "eta_error": 6.619820884869792e-05,
+      "snr": 5.754629440976728,
       "n_obs": 25445,
-      "rss_m2": 95.7693807458054,
-      "condition_number": 3.240037243387088
+      "rss_m2": 95.77815346119627,
+      "condition_number": 3.2756082873130437
     },
     "gauss_newton_full_systematic": {
-      "eta": -0.00040611545725110945,
-      "eta_error": 6.57779989203431e-05,
-      "snr": 6.1740318026839605,
+      "eta": -0.00038094616158064313,
+      "eta_error": 6.619820884869792e-05,
+      "snr": 5.754629440976728,
       "iterations": 2,
       "history": [
-        -0.00040611545725110945,
-        -0.00040611545725110945
+        -0.00038094616158064313,
+        -0.00038094616158064313
       ],
       "note": "For a fixed linearized design, the WLS solution is a single solve; repeat-solve convergence demonstrates fixed-point closure, not a multi-iteration integrator update."
     },
     "extended_orbital_modulation": {
-      "eta0": -0.0004083769282745761,
-      "eta0_error": 6.590641694084082e-05,
-      "snr": 6.196315127268184,
-      "eta_helio_coupling_m": -0.0007387327321559241,
-      "eta_helio_coupling_error_m": 0.0013386042471135416
+      "eta0": -0.0003790313645085539,
+      "eta0_error": 6.636614401839009e-05,
+      "snr": 5.7112157126911605,
+      "eta_helio_coupling_m": 0.0005451062724697478,
+      "eta_helio_coupling_error_m": 0.0013388633281705082
     }
   },
   "de430": {
     "ephemeris": "DE430",
     "n_obs": 4560,
     "linearized_integrator_eta": {
-      "eta": -0.0005976986169522779,
-      "eta_error": 0.00011851408878560842,
-      "snr": 5.043270577167519,
+      "eta": -0.0008555886724695111,
+      "eta_error": 0.00012045390983852445,
+      "snr": 7.10303778114366,
       "n_obs": 4560,
-      "rss_m2": 13.49181655812058,
-      "condition_number": 2.5108329724740734
+      "rss_m2": 13.343386645501564,
+      "condition_number": 2.6631152642394538
     },
     "gauss_newton_full_systematic": {
-      "eta": -0.0005976986169522779,
-      "eta_error": 0.00011851408878560842,
-      "snr": 5.043270577167519,
+      "eta": -0.0008555886724695111,
+      "eta_error": 0.00012045390983852445,
+      "snr": 7.10303778114366,
       "iterations": 2,
       "history": [
-        -0.0005976986169522779,
-        -0.0005976986169522779
+        -0.0008555886724695111,
+        -0.0008555886724695111
       ],
       "note": "For a fixed linearized design, the WLS solution is a single solve; repeat-solve convergence demonstrates fixed-point closure, not a multi-iteration integrator update."
     },
     "extended_orbital_modulation": {
-      "eta0": -0.0006024118530764266,
-      "eta0_error": 0.00011846714165735787,
-      "snr": 5.085054342062041,
-      "eta_helio_coupling_m": 0.006438271905048817,
-      "eta_helio_coupling_error_m": 0.002663298330505155
+      "eta0": -0.0008486655211427233,
+      "eta0_error": 0.00012030468847368224,
+      "snr": 7.0543013070382266,
+      "eta_helio_coupling_m": 0.009629987027893704,
+      "eta_helio_coupling_error_m": 0.002627997159633074
     }
   },
   "cross_ephemeris": {
-    "delta_eta": 0.00019158315970116847,
-    "delta_eta_error": 0.00013554458448292108,
-    "delta_sigma": 1.4134327862084994,
-    "consistent_within_3sigma": true
+    "delta_eta": 0.00047464251088886794,
+    "delta_eta_error": 0.00013744579749909856,
+    "delta_sigma": 3.453306827311187,
+    "consistent_within_3sigma": false
   },
   "crd_range_forward_refit": {
     "status": "NOT_RUN",
@@ -76,20 +76,20 @@
   },
   "second_order_perturbation": {
     "inpop19a": {
-      "eta_assumed": -0.00040611545725110945,
+      "eta_assumed": -0.00038094616158064313,
       "A_scale_factor_m": 13.0,
-      "second_order_residual_m": 2.14408694003761e-06,
-      "signal_amplitude_m": 0.005279500944264423,
-      "ratio_second_to_first_order": 0.0004061154572511094,
-      "report": "Second-order residual neglected at 2.1e-06 m, four orders of magnitude below the 5.3e-03 m signal."
+      "second_order_residual_m": 1.8865597142993311e-06,
+      "signal_amplitude_m": 0.004952300100548361,
+      "ratio_second_to_first_order": 0.00038094616158064313,
+      "report": "Second-order residual neglected at 1.9e-06 m, four orders of magnitude below the 5.0e-03 m signal."
     },
     "de430": {
-      "eta_assumed": -0.0005976986169522779,
+      "eta_assumed": -0.0008555886724695111,
       "A_scale_factor_m": 13.0,
-      "second_order_residual_m": 4.644167277186656e-06,
-      "signal_amplitude_m": 0.007770082020379613,
-      "ratio_second_to_first_order": 0.0005976986169522779,
-      "report": "Second-order residual neglected at 4.6e-06 m, four orders of magnitude below the 7.8e-03 m signal."
+      "second_order_residual_m": 9.516415693955823e-06,
+      "signal_amplitude_m": 0.011122652742103644,
+      "ratio_second_to_first_order": 0.000855588672469511,
+      "report": "Second-order residual neglected at 9.5e-06 m, four orders of magnitude below the 1.1e-02 m signal."
     },
     "conclusion": "Second-order residual amplitude is ~2\u00d710\u207b\u2076 m, four orders of magnitude below the primary ~5\u00d710\u207b\u00b3 m signal. The linearized extraction \u03b4r \u2248 \u03b7\u00b7A\u00b7cos(D) is a controlled approximation."
   }

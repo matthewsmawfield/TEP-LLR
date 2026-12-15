@@ -72,7 +72,7 @@ def huber_bisquare_weights(r, c=4.685):
 
 
 def weighted_robust_m_estimator(y, X, station_ids, station_rms_map,
-                                max_iter=100, tol=1e-6, c=4.685):
+                                max_iter=100, tol=1e-6, c=4.685, observation_sigma=None):
     """
     Iteratively reweighted least squares with Tukey biweight and
     station-precision weights.
@@ -84,7 +84,8 @@ def weighted_robust_m_estimator(y, X, station_ids, station_rms_map,
     n, k = X.shape
 
     # Initial station weights
-    rms_vals = np.array([station_rms_map.get(s, np.nan) for s in station_ids], dtype=float)
+    rms_vals = (np.asarray(observation_sigma) if observation_sigma is not None else
+                np.array([station_rms_map.get(s, np.nan) for s in station_ids], dtype=float))
     if not np.all(np.isfinite(rms_vals)) or np.any(rms_vals <= 0):
         raise ValueError("Invalid station RMS values")
     w_station = 1.0 / (rms_vals ** 2)
@@ -192,7 +193,11 @@ def main():
     # Weighted robust M-estimator (full systematic)
     # -----------------------------------------------------------------
     print_status("--- Full systematic: weighted robust M-estimator ---", "INFO")
-    result = weighted_robust_m_estimator(res_c, X_full, st_c, station_rms_map)
+    from scripts.utils.hardware_weights import hardware_noise_scales
+    sigma_era, _, calibration = hardware_noise_scales(
+        res_c, X_full, st_c, df['date_julian'].values[~outlier_mask])
+    result = weighted_robust_m_estimator(res_c, X_full, st_c, station_rms_map,
+                                       observation_sigma=sigma_era)
 
     eta = result['coefficients'][0] / ETA_SCALE_FACTOR
     se_ols = result['errors_ols'][0] / ETA_SCALE_FACTOR
@@ -264,6 +269,7 @@ def main():
             "snr": float(snr_ts),
         },
         "station_rms_map": {k: float(v) for k, v in station_rms_map.items()},
+        "hardware_noise_calibration": calibration,
         "interpretation": (
             "The weighted robust M-estimator recovers an η consistent with OLS "
             "because it correctly weights by station precision and downweights "

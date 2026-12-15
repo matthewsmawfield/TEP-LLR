@@ -1,25 +1,25 @@
-[19:26:02] ═══ Initiating Inter-Station Consistency Deep Scan...
-[19:26:02]     Comparing 5 independent instruments:
-[19:26:02]       Grasse    : η = -5.4018e-04 ± 1.0875e-04 (SNR=4.97σ)
-[19:26:02]       Haleakala : η = 3.5535e-03 ± 1.4487e-03 (SNR=2.45σ)
-[19:26:02]       McDonald2 : η = -5.0094e-04 ± 3.6058e-04 (SNR=1.39σ)
-[19:26:02]       Matera    : η = -1.8131e-05 ± 8.7066e-04 (SNR=0.02σ)
-[19:26:02]       APO       : η = -2.3984e-04 ± 8.6641e-05 (SNR=2.77σ)
-[19:26:02] 
-[19:26:02] >>> --- META-ANALYSIS SUMMARY ---
-[19:26:02]     Combined η (fixed effects): -3.5118e-04 ± 6.6335e-05
-[19:26:02]     Combined SNR:               5.29σ
-[19:26:02]     Heterogeneity Q-statistic:  12.25 (df=4)
-[19:26:02]     Heterogeneity p-value:      0.0156
-[19:26:02]     I² statistic:               67.4%
-[19:26:02] 
-[19:26:02] ⚠   RESULT: Significant heterogeneity detected between stations (p < 0.05).
-[19:26:02]     Systematic station-specific biases must be addressed in discussion.
-[19:26:02] 
-[19:26:02] >>> --- CONTROLLED POOLING (Step 050) ---
-[19:26:02]     Common-eta pooled fit: η = -4.3213e-04 ± 6.7563e-05 (6.40σ)
-[19:26:02]     F-test for station-specific η: F = 1.18, p = 0.3151
-[19:26:02]     Pooled meta-analysis (station-specific systematics): η = -4.3717e-04 ± 6.7784e-05 (6.45σ), Q = 3.59, p_het = 0.1664
-[19:26:02] ✓   RESULT: Controlled pooling supports a single common Nordtvedt parameter.
-[19:26:02] Results saved to results/outputs/step_014_inter_station_consistency.json
-[19:26:02] ✓   Consistency Analysis Complete.
+[12:57:47] ═══ Initiating Inter-Station Consistency Deep Scan...
+[12:57:47]     Comparing 5 independent instruments:
+[12:57:47]       Grasse    : η = -5.1258e-04 ± 1.0904e-04 (SNR=4.70σ)
+[12:57:47]       Haleakala : η = 1.9740e-03 ± 1.4511e-03 (SNR=1.36σ)
+[12:57:47]       McDonald2 : η = -2.8673e-04 ± 3.6043e-04 (SNR=0.80σ)
+[12:57:47]       Matera    : η = 2.5520e-04 ± 8.9012e-04 (SNR=0.29σ)
+[12:57:47]       APO       : η = -2.5859e-04 ± 8.6737e-05 (SNR=2.98σ)
+[12:57:47] 
+[12:57:47] >>> --- META-ANALYSIS SUMMARY ---
+[12:57:47]     Combined η (fixed effects): -3.4633e-04 ± 6.6451e-05
+[12:57:47]     Combined SNR:               5.21σ
+[12:57:47]     Heterogeneity Q-statistic:  6.39 (df=4)
+[12:57:47]     Heterogeneity p-value:      0.1719
+[12:57:47]     I² statistic:               37.4%
+[12:57:47] 
+[12:57:47] ✓   RESULT: High cross-instrumental consistency certified (p > 0.05).
+[12:57:47]     Signal is not driven by a single station systematic.
+[12:57:47] 
+[12:57:47] >>> --- CONTROLLED POOLING (Step 050) ---
+[12:57:47]     Common-eta pooled fit: η = -4.0834e-04 ± 6.8076e-05 (6.00σ)
+[12:57:47]     F-test for station-specific η: F = 2.21, p = 0.0648
+[12:57:47]     Pooled meta-analysis (station-specific systematics): η = -4.1079e-04 ± 6.8299e-05 (6.01σ), Q = 3.61, p_het = 0.1647
+[12:57:47] ✓   RESULT: Controlled pooling supports a single common Nordtvedt parameter.
+[12:57:47] Results saved to results/outputs/step_014_inter_station_consistency.json
+[12:57:47] ✓   Consistency Analysis Complete.

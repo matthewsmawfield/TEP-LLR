@@ -47,6 +47,7 @@ from scripts.utils.statistical_utils import (
     detect_outliers_sigma,
     robust_regression,
     wild_cluster_bootstrap,
+    wild_cluster_bootstrap_fixed_design,
     block_bootstrap_station_era,
     cluster_robust_variance,
 )
@@ -94,7 +95,7 @@ def assign_era(jd):
 
 
 def run_wild_cluster_bootstrap(verbose=False):
-    print_status("═══ Step 073: Wild Cluster Bootstrap (small-G robustness) ═══", "TITLE")
+    print_status("═══ Step 074: Wild Cluster Bootstrap (small-G robustness) ═══", "TITLE")
 
     input_path = PROJECT_ROOT / "data" / "processed" / "INPOP19a_all_stations_residuals.csv"
     df = pd.read_csv(input_path)
@@ -172,6 +173,38 @@ def run_wild_cluster_bootstrap(verbose=False):
     print_status(
         f"  η = {rad_scaled['beta']:.4e} ± {rad_scaled['se']:.4e} "
         f"({rad_scaled['snr']:.2f}σ Rademacher)",
+        "RESULT",
+    )
+
+    # --- 1b. Wild cluster bootstrap on the hardware-era WLS headline design ---
+    # The ordinary five-station block bootstrap is not a valid uncertainty
+    # benchmark here: Grasse supplies most of the phase coverage and precision,
+    # so resampling only five exchangeable station blocks frequently deletes or
+    # duplicates the dominant information channel.  The wild cluster bootstrap
+    # is the appropriate small-G inferential companion.  Extending it to the
+    # fixed hardware-era WLS design tests the actual headline estimator rather
+    # than only the unweighted sensitivity model.
+    print_status("--- Hardware-era WLS wild cluster bootstrap (Webb 6-point) ---", "INFO")
+    from scripts.utils.hardware_weights import hardware_noise_scales
+    sigma_era, _, hardware_calibration = hardware_noise_scales(y, X, st, jd)
+    wls_weights = 1.0 / sigma_era**2
+    wild_wls = wild_cluster_bootstrap_fixed_design(
+        y, X, st,
+        observation_weights=wls_weights,
+        n_bootstrap=n_boot,
+        weight_scheme="webb",
+        seed=seed + 3,
+        target_idx=0,
+        scale_factor=ETA_SCALE_FACTOR,
+    )
+    wild_wls_scaled = wild_wls["scaled"]
+    print_status(
+        f"  η(WLS) = {wild_wls_scaled['beta']:.4e} ± {wild_wls_scaled['se']:.4e} "
+        f"({wild_wls_scaled['snr']:.2f}σ wild bootstrap)",
+        "RESULT",
+    )
+    print_status(
+        f"  95% CI: [{wild_wls_scaled['ci_95_lower']:.4e}, {wild_wls_scaled['ci_95_upper']:.4e}]",
         "RESULT",
     )
 
@@ -264,6 +297,22 @@ def run_wild_cluster_bootstrap(verbose=False):
             "ci_95_lower": rad_scaled["ci_95_lower"],
             "ci_95_upper": rad_scaled["ci_95_upper"],
             "p_value_two_tailed": wild_rad["p_value_two_tailed"],
+        },
+        "hardware_wls_wild_cluster_bootstrap": {
+            "weight_scheme": wild_wls["weight_scheme"],
+            "n_bootstrap": wild_wls["n_bootstrap"],
+            "n_clusters": wild_wls["n_clusters"],
+            "eta": wild_wls_scaled["beta"],
+            "eta_error": wild_wls_scaled["se"],
+            "snr": wild_wls_scaled["snr"],
+            "ci_95_lower": wild_wls_scaled["ci_95_lower"],
+            "ci_95_upper": wild_wls_scaled["ci_95_upper"],
+            "ci_99_lower": wild_wls_scaled["ci_99_lower"],
+            "ci_99_upper": wild_wls_scaled["ci_99_upper"],
+            "p_value_two_tailed": wild_wls["p_value_two_tailed"],
+            "cluster_score_contributions": wild_wls["cluster_score_contributions"],
+            "noise_calibration": hardware_calibration,
+            "method_note": "Exact fixed-design weighted wild cluster bootstrap; hardware-era scales are plug-in nuisance parameters.",
         },
         "station_era_block_bootstrap": {
             "n_bootstrap": era_boot["n_bootstrap"],

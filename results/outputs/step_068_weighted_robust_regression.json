@@ -5,28 +5,80 @@
         "n_obs": 25445
     },
     "weighted_robust_m_estimator": {
-        "eta": -0.00036442272561063005,
-        "eta_error_ols": 3.555560332117159e-05,
-        "eta_error_cluster": 3.982032358484465e-05,
-        "snr_ols": 10.249375388706582,
-        "snr_cluster": 9.151676651601267,
+        "eta": -0.000356963654936238,
+        "eta_error_ols": 2.425840016355119e-05,
+        "eta_error_cluster": 1.9817705575746057e-05,
+        "snr_ols": 14.715053446623582,
+        "snr_cluster": 18.012360390150754,
         "converged": true,
-        "n_iterations": 11,
-        "mad_final_m": 0.03745047100746414,
-        "frac_downweighted": 0.1219493024169778,
+        "n_iterations": 7,
+        "mad_final_m": 0.03745870815685126,
+        "frac_downweighted": 0.12222440558066418,
         "n_clusters": 5
     },
     "theilsen_comparison": {
-        "eta": -0.00034973532533164097,
-        "eta_error": 0.00011202127755620956,
-        "snr": 3.1220437131343397
+        "eta": -0.0002964813236765062,
+        "eta_error": 0.0001119432100682516,
+        "snr": 2.648497604238274
     },
     "station_rms_map": {
         "APO": 0.03161518296520261,
-        "Grasse": 0.05902263869865752,
+        "Grasse": 0.059022638698657516,
         "Haleakala": 0.10624811895862268,
         "Matera": 0.058856587276723105,
         "McDonald2": 0.08069853340704666
+    },
+    "hardware_noise_calibration": {
+        "APO:era0": {
+            "n": 707,
+            "sigma_m": 0.027079329649872457,
+            "station_fallback": false
+        },
+        "APO:era1": {
+            "n": 1888,
+            "sigma_m": 0.02862747639571769,
+            "station_fallback": false
+        },
+        "Grasse:era0": {
+            "n": 651,
+            "sigma_m": 0.15865862915393333,
+            "station_fallback": false
+        },
+        "Grasse:era1": {
+            "n": 2576,
+            "sigma_m": 0.10062424095686648,
+            "station_fallback": false
+        },
+        "Grasse:era2": {
+            "n": 5509,
+            "sigma_m": 0.05810954844660758,
+            "station_fallback": false
+        },
+        "Grasse:era3": {
+            "n": 1410,
+            "sigma_m": 0.026555476236253976,
+            "station_fallback": false
+        },
+        "Grasse:era4": {
+            "n": 8596,
+            "sigma_m": 0.021542270405693766,
+            "station_fallback": false
+        },
+        "Haleakala:era0": {
+            "n": 666,
+            "sigma_m": 0.11397178011243952,
+            "station_fallback": false
+        },
+        "Matera:era0": {
+            "n": 345,
+            "sigma_m": 0.0508788463108577,
+            "station_fallback": false
+        },
+        "McDonald2:era0": {
+            "n": 3097,
+            "sigma_m": 0.07269644672685135,
+            "station_fallback": false
+        }
     },
     "interpretation": "The weighted robust M-estimator recovers an \u03b7 consistent with OLS because it correctly weights by station precision and downweights residual outliers, rather than taking the median of pairwise slopes that are dominated by noisy stations. The Theil-Sen discrepancy is an estimator artefact, not a physical lower bound."
 }

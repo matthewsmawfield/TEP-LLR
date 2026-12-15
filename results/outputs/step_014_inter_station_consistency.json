@@ -1,6 +1,6 @@
 {
     "step_id": "step_014",
-    "consistency_result": "POOLING_SUPPORTED",
+    "consistency_result": "CONSISTENT",
     "n_stations": 5,
     "station_names": [
         "Grasse",
@@ -10,38 +10,38 @@
         "APO"
     ],
     "meta_analysis": {
-        "weighted_mean_eta": -0.0003511782505422583,
-        "weighted_error_eta": 6.633538684508227e-05,
-        "snr": 5.293980592325326,
+        "weighted_mean_eta": -0.00034633044790470237,
+        "weighted_error_eta": 6.645090099442505e-05,
+        "snr": 5.211824711507795,
         "method": "inverse-variance fixed-effects on cosD-only station slopes (Step 004)"
     },
     "heterogeneity": {
-        "Q": 12.254773640074248,
+        "Q": 6.389034979868837,
         "df": 4,
-        "p_value": 0.01555392660108823,
-        "I_squared_pct": 67.35965822396238,
-        "is_consistent": false
+        "p_value": 0.17191773922207,
+        "I_squared_pct": 37.392735951461056,
+        "is_consistent": true
     },
     "controlled_pooling": {
         "common_eta": {
-            "eta": -0.0004321302481762647,
-            "eta_error": 6.756305491449571e-05,
-            "snr": 6.395954841342599
+            "eta": -0.0004083378835761236,
+            "eta_error": 6.807645059075811e-05,
+            "snr": 5.998225231083927
         },
         "f_test_station_specific_eta": {
-            "F": 1.1848563308535363,
-            "p": 0.31512201504916215
+            "F": 2.2138935019796024,
+            "p": 0.06484416399477921
         },
         "pooled_meta_analysis": {
-            "eta": -0.00043717119837746515,
-            "err": 6.778366521478272e-05,
-            "snr": 6.449506632493574,
-            "cochran_q": 3.5868084265515274,
-            "p_het": 0.16639276796708868,
-            "I2": 44.24012207635901
+            "eta": -0.000410793208642759,
+            "err": 6.8299299302053e-05,
+            "snr": 6.014603558757316,
+            "cochran_q": 3.607783693190888,
+            "p_het": 0.16465682053112962,
+            "I2": 44.56430401371683
         },
         "interpretation": "CosD-only station slopes can disagree under unequal phase coverage, but a common-eta model with station-specific systematics leaves no evidence for station-specific Nordtvedt parameters."
     },
     "status": "PASS",
-    "conclusion": "CosD-only station slopes show heterogeneity, but controlled pooling with station-specific systematics supports a single common Nordtvedt parameter."
+    "conclusion": "Signal is highly consistent across independent global stations."
 }

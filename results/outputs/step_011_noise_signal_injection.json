@@ -6,67 +6,67 @@
     "injection_results": {
         "n_observations": 25445,
         "n_outliers_removed": 762,
-        "null_test_eta": 1.9989642814556516e-05,
-        "null_test_eta_error": 6.055202623951678e-05,
-        "null_test_snr": 0.33012343361535773,
+        "null_test_eta": 1.4261173440152385e-05,
+        "null_test_eta_error": 6.0647990462862176e-05,
+        "null_test_snr": 0.2351466772651803,
         "null_test_pass": true,
         "noise_robustness_tests": [
             {
                 "noise_multiplier": 0.5,
-                "total_rms": 0.06905221638252122,
-                "eta": -0.00032769813108471043,
-                "eta_error": 6.777254439998667e-05,
-                "snr": 4.835263807577732,
+                "total_rms": 0.06904883068142345,
+                "eta": -0.0002934421317714303,
+                "eta_error": 6.788280762944231e-05,
+                "snr": 4.322775412785929,
                 "significant": true
             },
             {
                 "noise_multiplier": 1.0,
-                "total_rms": 0.08699317518159137,
-                "eta": -0.00029019938981401466,
-                "eta_error": 8.540086510559376e-05,
-                "snr": 3.398084895922285,
+                "total_rms": 0.08697587710922769,
+                "eta": -0.0002582219080242434,
+                "eta_error": 8.55231951973306e-05,
+                "snr": 3.0193201672182517,
                 "significant": true
             },
             {
                 "noise_multiplier": 2.0,
-                "total_rms": 0.13639186327455005,
-                "eta": -0.00021502824343867162,
-                "eta_error": 0.00013391896206047966,
-                "snr": 1.6056594236562398,
+                "total_rms": 0.13639394810783478,
+                "eta": -0.00018748145093031658,
+                "eta_error": 0.0001341347547737737,
+                "snr": 1.3977097229313558,
                 "significant": false
             },
             {
                 "noise_multiplier": 3.0,
-                "total_rms": 0.19555972525746235,
-                "eta": -0.0003349154676954037,
-                "eta_error": 0.0001920123085362402,
-                "snr": 1.7442395763508676,
+                "total_rms": 0.1955606329808628,
+                "eta": -0.0003288527307369329,
+                "eta_error": 0.00019231775141439933,
+                "snr": 1.7099447571448199,
                 "significant": false
             }
         ],
         "signal_recovery": {
-            "eta_injected": -0.00031772666444063755,
-            "eta_recovered": -0.0002474605330949629,
-            "recovery_error_percent": 22.115276811714626,
-            "recovery_z_score": 1.1585787980845135,
+            "eta_injected": -0.0002839162589529285,
+            "eta_recovered": -0.00021427044509598196,
+            "recovery_error_percent": 24.53040699880924,
+            "recovery_z_score": 1.1465342627753659,
             "recovery_pass": true
         },
         "detection_thresholds": [
             {
                 "confidence_sigma": 1.0,
-                "min_detectable_eta": 6.054977614852684e-05
+                "min_detectable_eta": 6.064567282153805e-05
             },
             {
                 "confidence_sigma": 2.0,
-                "min_detectable_eta": 0.00012109955229705369
+                "min_detectable_eta": 0.0001212913456430761
             },
             {
                 "confidence_sigma": 3.0,
-                "min_detectable_eta": 0.00018164932844558053
+                "min_detectable_eta": 0.00018193701846461416
             },
             {
                 "confidence_sigma": 5.0,
-                "min_detectable_eta": 0.0003027488807426342
+                "min_detectable_eta": 0.00030322836410769024
             }
         ],
         "injection_valid": true

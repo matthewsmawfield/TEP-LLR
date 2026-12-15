@@ -6,33 +6,33 @@
         "n_outliers_removed": 762
     },
     "full_systematic_cluster_ar1": {
-        "eta": -0.00044517106677590155,
-        "eta_error_ols": 9.71444909981028e-05,
-        "eta_error_cluster": 9.865140367069084e-05,
-        "snr_ols": 4.582566259826258,
-        "snr_cluster": 4.512566980414503,
-        "rho": 0.4115370913097373,
-        "durbin_watson": 1.1768551538769676,
-        "n_eff": 10607.89603320319,
+        "eta": -0.0004256432068781325,
+        "eta_error_ols": 9.768847084189179e-05,
+        "eta_error_cluster": 2.219902533897357e-05,
+        "snr_ols": 4.357148834554217,
+        "snr_cluster": 19.173959233735133,
+        "rho": 0.41086196739894704,
+        "durbin_watson": 1.1782061049114343,
+        "n_eff": 10625.148020093251,
         "n_clusters": 5
     },
     "cosd_only_cluster_ar1": {
-        "eta": -0.00032647557516311723,
-        "eta_error_cluster": 9.478568318283267e-05,
-        "snr_cluster": 3.444355351993154,
-        "rho": 0.4161967521392108
+        "eta": -0.0002961697915947479,
+        "eta_error_cluster": 3.285934363580937e-05,
+        "snr_cluster": 9.013259512341227,
+        "rho": 0.41552594326029674
     },
     "comparison": {
         "cluster_robust_only": {
-            "eta": -0.00040611545725110945,
-            "eta_error": 6.224625170663243e-05,
-            "snr": 6.524335941787115
+            "eta": -0.00038094616158064324,
+            "eta_error": 5.809296748420141e-05,
+            "snr": 6.557526290669227
         },
         "ar1_gls_only": {
-            "eta": -0.00044517106677590155,
-            "eta_error": 9.71444909981028e-05,
-            "snr": 4.582566259826258
+            "eta": -0.0004256432068781325,
+            "eta_error": 9.768847084189179e-05,
+            "snr": 4.357148834554217
         }
     },
-    "interpretation": "The combined cluster-robust + AR(1) row is the most conservative frequentist sensitivity bound on the full-systematic design; the headline remains precision-weighted WLS (Step 050) because it retains all observations while down-weighting heterogeneous station noise."
+    "interpretation": "The combined cluster-robust + AR(1) row is a mid-tier frequentist sensitivity check on the full-systematic design. NOTE (Issue #132): with only 5 station clusters the CRVE is asymptotically unreliable and is NOT the most conservative bound; the station block bootstrap (Step 050) and the day-clustered Newey-West HAC tiers at 30-90 day bandwidths (Step 062) are more conservative. NOTE (Issue #131): after the Liang-Zeger meat correction the combined pre-whitened row's standard error collapses to a degenerate small-G value (the rank-5 meat cancels on Cochrane-Orcutt transformed scores), so that row must not be quoted as anti-conservative evidence either; the valid small-G companions are the exact-enumeration wild cluster bootstrap (Step 074) and the HAC tiers (Step 062). The headline remains precision-weighted WLS (Step 050) because it retains all observations while down-weighting heterogeneous station noise."
 }

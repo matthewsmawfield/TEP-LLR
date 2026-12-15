@@ -3,49 +3,49 @@
     "status": "PASS",
     "total_observations": 26207,
     "high_leverage_threshold": 0.00015263097645667187,
-    "total_high_leverage_points": 1031,
+    "total_high_leverage_points": 1041,
     "temporal_bins": {
         "1984-1989": {
             "total_obs": 2196,
-            "high_lev_obs": 701,
-            "percent_of_all_high_lev": 67.99224054316197,
+            "high_lev_obs": 702,
+            "percent_of_all_high_lev": 67.43515850144092,
             "expected_percent": 8.379440607471286,
-            "overrepresentation_factor": 8.11417417083172
+            "overrepresentation_factor": 8.047692162328152
         },
         "1989-1994": {
             "total_obs": 2833,
-            "high_lev_obs": 213,
-            "percent_of_all_high_lev": 20.659553831231815,
+            "high_lev_obs": 220,
+            "percent_of_all_high_lev": 21.133525456292027,
             "expected_percent": 10.810088907543786,
-            "overrepresentation_factor": 1.9111363475294463
+            "overrepresentation_factor": 1.9549816506637667
         },
         "1994-1999": {
             "total_obs": 4298,
-            "high_lev_obs": 80,
-            "percent_of_all_high_lev": 7.75945683802134,
+            "high_lev_obs": 77,
+            "percent_of_all_high_lev": 7.396733909702209,
             "expected_percent": 16.400198420269394,
-            "overrepresentation_factor": 0.4731318877478484
+            "overrepresentation_factor": 0.4510149036099716
         },
         "1999-2004": {
             "total_obs": 2748,
-            "high_lev_obs": 17,
-            "percent_of_all_high_lev": 1.6488845780795343,
+            "high_lev_obs": 19,
+            "percent_of_all_high_lev": 1.8251681075888568,
             "expected_percent": 10.485748082573359,
-            "overrepresentation_factor": 0.15725006600338556
+            "overrepresentation_factor": 0.17406179256033905
         },
         "2004-2009": {
             "total_obs": 1601,
-            "high_lev_obs": 16,
-            "percent_of_all_high_lev": 1.5518913676042678,
+            "high_lev_obs": 18,
+            "percent_of_all_high_lev": 1.729106628242075,
             "expected_percent": 6.109054832678292,
-            "overrepresentation_factor": 0.2540313371068398
+            "overrepresentation_factor": 0.28303995881536576
         },
         "2009-2014": {
             "total_obs": 2426,
-            "high_lev_obs": 4,
-            "percent_of_all_high_lev": 0.38797284190106696,
+            "high_lev_obs": 5,
+            "percent_of_all_high_lev": 0.48030739673390976,
             "expected_percent": 9.257068722097149,
-            "overrepresentation_factor": 0.0419109821422146
+            "overrepresentation_factor": 0.051885473809586045
         },
         "2014-2019": {
             "total_obs": 9031,
@@ -63,9 +63,9 @@
         }
     },
     "station_distribution": {
-        "Grasse": 853,
-        "McDonald2": 104,
-        "Haleakala": 73,
+        "Grasse": 862,
+        "McDonald2": 106,
+        "Haleakala": 72,
         "Matera": 1
     },
     "conclusions": {

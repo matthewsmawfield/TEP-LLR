@@ -1,0 +1,108 @@
+{
+  "step": "079b_dynamical_transfer_closure",
+  "status": "PASS",
+  "replaces": "step_079_dynamical_transfer_closure (quarantined, issues.md #108)",
+  "pre_registered_controls": {
+    "C1_amplitude_range_m": [
+      12.5,
+      13.5
+    ],
+    "C1_observed_mean_m": 12.945911452761033,
+    "C1_observed_std_m": 0.02497721539981423,
+    "C1_pass": true,
+    "C2_null_snr_max": 3.0,
+    "C2_null_eta_mean": 2.4862733959090685e-05,
+    "C2_null_err_median": 7.603116898716433e-05,
+    "C2_null_snr": 0.32700712471339277,
+    "C2_pass": true,
+    "C3_corr_min": 0.95,
+    "C3_observed_mean": 0.9927819306722746,
+    "C3_pass": true,
+    "C4_F_weighted_mean": 0.8994666536784178,
+    "C4_pass": true
+  },
+  "headline_eta_inj_1": {
+    "eta_resid_template_mean": 0.8993811220415754,
+    "eta_resid_template_mc_std": 6.775380610085793e-05,
+    "eta_resid_template_err_median": 0.0024054139003503216,
+    "F_template_mean": 0.8993811220415754,
+    "F_template_mc_std": 6.775380610085793e-05,
+    "eta_resid_linearized_mean": 0.921261254371195,
+    "n_noise_realizations": 20
+  },
+  "eta_sweep": [
+    {
+      "eta_inj": 0.25,
+      "eta_resid_mean": 0.22494273110167545,
+      "eta_resid_mc_std": 6.674710560534174e-05,
+      "eta_resid_err_median": 0.0006061837676413321,
+      "F_mean": 0.8997709244067018,
+      "F_mc_std": 0.00026698842242136694,
+      "F_err_median": 0.0024247350705653282
+    },
+    {
+      "eta_inj": 0.5,
+      "eta_resid_mean": 0.44964497848982676,
+      "eta_resid_mc_std": 2.8498026822270673e-05,
+      "eta_resid_err_median": 0.0012045383173942058,
+      "F_mean": 0.8992899569796535,
+      "F_mc_std": 5.6996053644541345e-05,
+      "F_err_median": 0.0024090766347884115
+    },
+    {
+      "eta_inj": 1.0,
+      "eta_resid_mean": 0.8993863806349683,
+      "eta_resid_mc_std": 7.599172807435772e-05,
+      "eta_resid_err_median": 0.002405256266997824,
+      "F_mean": 0.8993863806349683,
+      "F_mc_std": 7.599172807435772e-05,
+      "F_err_median": 0.002405256266997824
+    },
+    {
+      "eta_inj": 2.0,
+      "eta_resid_mean": 1.7988473668808065,
+      "eta_resid_mc_std": 7.864039258432295e-05,
+      "eta_resid_err_median": 0.004809297335164392,
+      "F_mean": 0.8994236834404032,
+      "F_mc_std": 3.9320196292161476e-05,
+      "F_err_median": 0.002404648667582196
+    }
+  ],
+  "provenance": {
+    "created_utc": "2026-12-13T01:56:57.874098+00:00",
+    "script": {
+      "path": "scripts/steps/step_079b_dynamical_transfer_closure.py",
+      "sha256": "c3ccd521fe0fffa200c4df0dd45ff91399e0c1d4e792eb9517be99b511c2e63c",
+      "bytes": 18430,
+      "role": "analysis script"
+    },
+    "inputs": [
+      {
+        "path": "data/ephemeris/de421.bsp",
+        "sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc",
+        "bytes": 16788480,
+        "role": "prescribed DE421 solar/lunar geometry kernel"
+      },
+      {
+        "path": "data/processed/INPOP19a_all_stations_residuals.csv",
+        "sha256": "3c081ee8caa34e0317a20727889027c8e4ccab7a925abb50134c4e909be02773",
+        "bytes": 3097603,
+        "role": "processed INPOP19a post-fit residual archive used for epochs and sigma_m"
+      }
+    ],
+    "estimand": "injection/recovery transfer fraction for a known dynamically generated lunar-range Nordtvedt perturbation through a restricted-model multi-arc state fit and template extraction",
+    "limitations": "restricted Sun+Earth+Moon geocentric validation; not a production INPOP or DE430 source-level ephemeris refit and not a full observatory-to-reflector range model"
+  },
+  "design": {
+    "blocks": 11,
+    "block_span_years": 4.0,
+    "block_step_years": 3.5,
+    "n_obs": 25445,
+    "noise_seed": 20261208,
+    "template_kernel": "data/ephemeris/de421.bsp",
+    "fit": "per-block weighted 6-parameter initial-state refit (multi-arc linearized Gauss-Newton on the homogeneous state-transition design); global weighted extraction with production nuisance set",
+    "transfer_definition": "F = eta_resid / eta_inj (injected amplitude)",
+    "scope_limitations": "Restricted Sun+Earth+Moon problem with prescribed de421 Sun; state-only fit (mass parameters, station coordinates, and empirical model parameters not fitted; their absorption is bounded separately by the step_065/066 high-dimensional proxy). Multi-arc anchoring emulates, but is not identical to, a single-arc production ephemeris solution."
+  },
+  "note": "Validated replacement for the quarantined Step 079. Control C1 verifies the canonical ~12.9 m per-unit-eta forced response on the SAME integrations used for the transfer experiment; C2 verifies the null; C4 verifies linearity. F is defined against the injected physical amplitude, not a prefit ratio."
+}

@@ -22,8 +22,9 @@ STEPS_DIR = PROJECT_ROOT / "scripts" / "steps"
 OUTPUTS_DIR = PROJECT_ROOT / "results" / "outputs"
 
 OUTPUT_NAME_OVERRIDES = {
-    # Historical output stem retained for manuscript compatibility.
+    # Historical output stems retained for manuscript/downstream compatibility.
     "step_043_temporal_bin_variation_analysis.py": "step_043_temporal_bin_variation.json",
+    "step_056b_integrated_dynamical_eta_refit.py": "step_056b_integrated_dynamical_eta.json",
 }
 
 

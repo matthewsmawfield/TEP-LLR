@@ -1,12 +1,18 @@
 <div class="abstract">
     <h2>Abstract</h2>
+    <p>
+        Does the Earth&ndash;Moon range retain a signal at the lunar synodic period after the orbit has been fitted?
+        In the INPOP19a lunar laser ranging residuals, the range varies with the Moon&rsquo;s elongation from the Sun
+        with a fitted cosine amplitude of $-4.55\pm0.40$ mm. The sign persists in DE430, although the amplitude
+        depends on which observations enter the fit.
+    </p>
 
     <p>
         The Temporal Equivalence Principle (TEP) proposes that the local rate of proper time
         is governed by a dynamical scalar field $\phi=\bar\phi+M_{\rm Pl}u$ rather than treated as a fixed geometric parameter.
         This field couples universally to all matter via the canonical unified metric
-        $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$
-        ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$, $A_{\rm loc}(u_{\rm grav})=e^{\beta_A u_{\rm grav}}$, $A_{\rm sp}(u_{\rm drift})=e^{\beta_A u_{\rm drift}}=e^{-u_{\rm drift}}$; Paper 0, §2.2, Step 80). Temporal Shear is pinned
+        $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B_{\rm eff}(\phi,X)\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$
+        ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$, $A_{\rm loc}(u_{\rm grav})=e^{\beta_A u_{\rm grav}}$, $A_{\rm sp}(u_{\rm drift})=e^{\beta_A u_{\rm drift}}=e^{-u_{\rm drift}}$; Paper 0, §2.2). Temporal Shear is pinned
         where the ambient time-gradient is steep — weak-field language:
         $g \gg g_t \approx cH_0/2$ — by the environmental-state operator
         $\mathcal S_\Sigma(\mathcal E)$. The canonical pairwise
@@ -19,51 +25,62 @@
         (an Observable Response Coefficient, distinct from the standard metric
         Nordtvedt parameter $\eta$). Evaluating both the Cassini Shapiro delay and the
         Earth&ndash;Moon laser path on the single solved two-branch solar profile
-        $(k/\sqrt{2})q y^2+q^2 y^3=1$ ($k=16.03$, $g_t=cH_0/2$; Step 083) gives
-        $y_{\rm tb}(1.6\,R_\odot)=2.16\times10^{-8}$ ($\gamma_{\rm PPN}-1=-4.32\times10^{-8}$,
-        passing Cassini) and $y_{\rm tb}(1\text{ AU})=1.47\times10^{-5}$, which suppresses the
+        $(k/\sqrt{2})q y^2+q^2 y^3=1$ ($k=16.03$, $g_t=cH_0/2$) gives
+        $y_{\rm tb}(1.6\,R_\odot)=2.16\times10^{-8}$ (linear $\gamma_{\rm PPN}-1\equiv 0$ at $B_{\rm eff}=0$ under canonical $\sigma=1$ Causal Area Reciprocity, with kinetically dressed disformal coupling at $B_0=+1$ contributing $\delta\gamma_{\rm disf}=+4.62\times10^{-8}$, passing Cassini by $498\times$) and $y_{\rm tb}(1\text{ AU})=1.47\times10^{-5}$, which suppresses the
         direct scalar optical excursion across the Earth&ndash;Moon baseline to
-        $\delta u_\odot^{\rm tb}=7.43\times10^{-16}\cos D$ ($\delta r_{\rm path}^{\rm tb}=-1.43\times10^{-4}$ mm,
-        $\eta_{\rm tb}=-1.10\times10^{-8}$), $3.4\times10^4$ times below the measured post-fit
-        INPOP19a amplitude $\eta_{\rm resid} = -(3.91\pm0.56)\times10^{-4}$ ($-5.08\pm0.73$ mm) and
+        $\delta u_\odot^{\rm tb}=7.43\times10^{-16}\cos D$ ($\delta r_{\rm path}^{\rm tb}=-2.86\times10^{-4}$ mm,
+        $\eta_{\rm tb}=-2.20\times10^{-8}$), $1.6\times10^4$ times below the measured post-fit
+        INPOP19a amplitude $\eta_{\rm resid} = -(3.50\pm0.31)\times10^{-4}$ ($-4.55\pm0.40$ mm) and
         consistent with direct-fit LLR bounds. Because at a fixed cosmic epoch inside the screened Solar System ($A_{\rm sp}(t_0)=1$) TEP's spatial 3-metric
-        $\tilde\gamma_{ij}=\gamma_{ij}=(1-2\Phi_N/c^2)\delta_{ij}$ is identical to GR's, the
+        $\tilde\gamma_{ij}=A_{\rm loc}^{-2}(u_{\rm grav})\gamma_{ij}=(1-2\Phi_N/c^2)\delta_{ij}+O(10^{-15})$ matches GR's up to the screened $O(10^{-15})$ scalar perturbation, the
         unscreened solar Newtonian potential differential $\Delta\Phi_{N,\odot}/c^2=2.54\times10^{-11}\cos D$
-        (which defines an unscreened reference ceiling $-\tfrac12 L\,\delta\phi_{\rm eff}\cos D=-4.85$ mm $\cos D$,
-        $\eta_{\rm ceiling}=-3.73\times10^{-4}$ at $T_{\rm Moon}=0.9969$; Paper 0 Step 76, Step 083)
-        cancels in the BCRS$\to$GCRS reduction identically to GR and would give
-        $\gamma_{\rm PPN}-1=-2/3$ at Cassini if attributed to an unscreened solar scalar field;
+        (which defines an unscreened reference ceiling $-L\,\delta\phi_{\rm eff}\cos D=-9.70$ mm $\cos D$, $\eta_{\rm ceiling}=-7.46\times10^{-4}$ on $\sigma=1$, or $-\tfrac12 L\,\delta\phi_{\rm eff}\cos D=-4.85$ mm $\cos D$, $\eta_{\rm ceiling}=-3.73\times10^{-4}$ on the $\sigma=0$ half-path comparator)
+        cancels in the BCRS$\to$GCRS reduction identically to GR;
         the measured $\eta_{\rm resid}$ is therefore reported as an empirical post-fit
         residual-channel detection whose dynamical or ephemeris-reduction transfer map awaits a
         source-level integrator refit.
     </p>
 
     <p>
-        This work analyses 26,207 raw Lunar Laser Ranging O–C residuals from
+        This work analyses 26,207 observed-minus-computed lunar ranges from
         the public INPOP19a ephemeris archives (Paris Observatory, Geoazur),
         comprising $N = 25{,}445$ measurements from five international stations
-        (1984–2019) after standard $6\sigma$ MAD outlier cleaning. The primary
-        estimand is a precision-weighted synodic regression on the post-fit
-        residual channel, with inverse station-variance weighting and a full
-        systematic model with annual, monthly, and thermal $\cos(2D)$
+        (1984–2019) after standard $6\sigma$ MAD outlier cleaning. Both INPOP and DE430 use the UTC epochs recorded in the normal points.
+        The primary regression weights observations by inverse variance using robust noise estimates
+        for each station and hardware era. The model includes annual, monthly, and thermal $\cos(2D)$
         regressors and a common intercept.
     </p>
 
     <p>
         The primary precision-weighted residual-channel estimate is
-        $\eta_{\rm resid} = -3.91 \times 10^{-4} \pm 5.63 \times 10^{-5}$
-        (nominal WLS $6.94\sigma$; $6.78\sigma$ cluster-robust; wild cluster bootstrap 95% CI $[-5.37, -2.73]\times 10^{-4}$ across the $G=5$ station clusters). The amplitude
+        $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$.
+        The coefficient-to-standard-error ratio is 11.27 under nominal weighted least squares and 14.25 with station clustering.
+        With only five stations, uncertainty is assessed by enumerating all 7,776 combinations of Webb weights in a wild-cluster bootstrap.
+        The conservative unweighted fit gives a 95% interval of $[-4.71,-2.90]\times10^{-4}$ ($7.33\sigma$, $p=1.3\times10^{-4}$).
+        The fixed-design hardware-weighted interval is $[-3.88,-3.12]\times10^{-4}$ ($15.94\sigma$).
+        Station-only weighting gives $\eta_{\rm resid}=-3.75\times10^{-4}$ with a nominal signal-to-noise ratio of 6.59.
+    </p>
+
+    <p>
+        The amplitude
         stabilises in the band $-3.2$ to $-4.1 \times 10^{-4}$ across the
-        estimator hierarchy, from cosD-only ($5.25\sigma$) through
-        full-systematic OLS ($6.17\sigma$) to precision-weighted
-        ($6.94\sigma$). Robustness checks — common-$\eta_{\rm resid}$ mixed model,
-        leave-one-station-out meta-analysis, wild cluster bootstrap,
-        phase-locked differential, cross-ephemeris validation on cleaned DE430
-        ($\eta_{\rm resid} = -7.04 \times 10^{-4}$, $5.96\sigma$;
-        confirming the sign but differing in amplitude by $2.77\sigma$
-        from INPOP19a in the matched window),
-        parametric GR-null bootstrap, and a frequency null scan — all
-        support residual-channel survival of the synodic component
+        estimator hierarchy, from cosD-only ($4.68\sigma$) through
+        full-systematic OLS ($5.75\sigma$) to precision-weighted
+        ($11.27\sigma$). Robustness checks — common-$\eta_{\rm resid}$ mixed model,
+        leave-one-station-out sensitivity analysis, wild cluster bootstrap,
+        phase-locked differential, and a hash-locked cross-ephemeris residual comparison on cleaned DE430
+        (cosD-only $\eta_{\rm resid} = -8.65 \times 10^{-4}$, $7.34\sigma$;
+        full-systematic $\eta = -8.56 \times 10^{-4}$, $7.10\sigma$) support residual-channel survival of the synodic component.
+    </p>
+
+    <p>
+        Integrated-template extraction uses a common prescribed DE421-geometry response template, not a physical INPOP or DE430 production-ephemeris refit: on the full archives it gives
+        $\eta_{\rm int} = -4.80 \pm 0.66 \times 10^{-4}$ ($7.28\sigma$) for INPOP19a and
+        $\eta_{\rm int} = -7.59 \pm 1.17 \times 10^{-4}$ ($6.51\sigma$) for DE430,
+        with nominal zero-covariance difference
+        $\Delta\eta_{\rm int} = 2.79 \pm 1.34 \times 10^{-4}$ ($2.08\sigma$);
+        restriction to the exact DE430 time window enlarges the amplitude spread to
+        $5.17 \pm 1.23 \times 10^{-4}$ ($4.21\sigma$), a composition diagnostic rather than an independent replication. A restricted-model injection/recovery test of a known lunar-range Nordtvedt perturbation recovers $F = 0.899$ of the injected coupling after multi-arc state-fit absorption. Parametric GR-null bootstrap and frequency null scans complete the robustness hierarchy
         (Section 4).
         If interpreted within the static Parametrized Post-Newtonian framework —
         an interpretation the residual-channel estimand does not yet license
@@ -76,7 +93,7 @@
     <p>
         The result is therefore framed as a high-significance residual-channel
         candidate with a TEP interpretation, not as a completed replacement for
-        direct-fit LLR bounds. The $6.94\sigma$ figure is a detection of a
+        direct-fit LLR bounds. The $11.27\sigma$ figure is a detection of a
         synodic pattern in post-fit residuals; it is not a measurement of the
         Nordtvedt parameter, and the quantitative relationship between
         $\eta_{\rm resid}$ and the direct-fit $\eta$ is not yet established.

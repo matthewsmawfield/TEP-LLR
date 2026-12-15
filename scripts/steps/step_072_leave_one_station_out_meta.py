@@ -214,29 +214,34 @@ def run_loso_meta_analysis(verbose=False):
     print_status(f"Max shift (powered): {max_shift_powered:.2f}σ", "INFO")
 
     if len(powered_results) >= 2:
-        weights = [
-            1.0 / (r["eta_err_cluster"] or r["eta_err"]) ** 2 for r in powered_results
-        ]
-        meta_eta = sum(w * r["eta"] for w, r in zip(weights, powered_results)) / sum(weights)
-        meta_err = np.sqrt(1.0 / sum(weights))
-        meta_snr = abs(meta_eta) / meta_err
-        print_status("\nInverse-variance meta-analysis (powered only):", "INFO")
-        print_status(f"  η_meta = {meta_eta:.6e} ± {meta_err:.6e} ({meta_snr:.2f}σ)", "CALC")
+        # Issue #133: leave-one-station-out fits share up to ~98.6% of their
+        # observations, so an inverse-variance meta-analysis (and Cochran's
+        # Q/I^2) that treats them as independent double-counts the data and
+        # returns spuriously tiny errors (previously archived as "12.77 sigma").
+        # The valid combined precision statement is the full-sample fit
+        # itself; LOSO is a stability diagnostic. Report DESCRIPTIVE
+        # statistics of the powered exclusions only — no combined error bar.
+        etas_pw = np.array([r["eta"] for r in powered_results])
+        meta_eta = float(np.mean(etas_pw))
+        meta_err = np.nan  # not estimable without the inter-fit covariance
+        meta_snr = np.nan
+        Q = np.nan
+        df_q = np.nan
+        I2 = np.nan
+        loso_eta_min = float(np.min(etas_pw))
+        loso_eta_max = float(np.max(etas_pw))
+        loso_eta_spread = float(np.max(etas_pw) - np.min(etas_pw))
+        print_status("\nDescriptive summary of powered exclusions (NO inverse-variance", "INFO")
+        print_status("combination: LOSO fits share up to ~98.6% of observations, so", "INFO")
+        print_status("their joint covariance is not the diagonal inverse-variance form):", "INFO")
+        print_status(f"  mean η = {meta_eta:.6e}, range [{loso_eta_min:.6e}, {loso_eta_max:.6e}],", "CALC")
+        print_status(f"  spread = {loso_eta_spread:.6e}; full-sample η = {eta_full:.6e}", "CALC")
     else:
-        meta_eta = meta_err = meta_snr = np.nan
-        print_status("\nInsufficient powered exclusions for meta-analysis", "WARNING")
-
-    if len(powered_results) >= 2:
-        etas = np.array([r["eta"] for r in powered_results])
-        errs = np.array([r["eta_err_cluster"] or r["eta_err"] for r in powered_results])
-        weights_arr = 1.0 / errs**2
-        meta_eta_val = np.sum(weights_arr * etas) / np.sum(weights_arr)
-        Q = np.sum(weights_arr * (etas - meta_eta_val) ** 2)
-        df_q = len(powered_results) - 1
-        I2 = max(0, (Q - df_q) / Q * 100) if Q > 0 else 0.0
-        print_status(f"  Cochran's Q = {Q:.3f} (df={df_q}), I² = {I2:.1f}%", "CALC")
-    else:
+        meta_eta = np.nan
+        meta_err = meta_snr = np.nan
         Q = df_q = I2 = np.nan
+        loso_eta_min = loso_eta_max = loso_eta_spread = np.nan
+        print_status("\nInsufficient powered exclusions for a descriptive summary", "WARNING")
 
     figures_dir = PROJECT_ROOT / "results" / "figures"
     figure_path = figures_dir / "fig_05_loso_forest.png"
@@ -298,12 +303,25 @@ def run_loso_meta_analysis(verbose=False):
             "jackknife_consistent": bool(all_same_sign_powered and max_shift_powered < 5.0),
         },
         "meta_analysis": {
-            "eta": float(meta_eta),
-            "eta_err": float(meta_err),
-            "snr": float(meta_snr),
-            "cochrans_Q": float(Q),
-            "Q_df": int(df_q) if not np.isnan(df_q) else None,
-            "I2_percent": float(I2),
+            "method": "descriptive_only",
+            "validity_note": (
+                "Leave-one-station-out fits share up to ~98.6% of their "
+                "observations, so an inverse-variance meta-analysis treating "
+                "them as independent (and Cochran's Q/I^2) is invalid and "
+                "has been removed (Issue #133). The previously archived "
+                "'12.77 sigma, I2=0%' was an artifact of double-counting "
+                "overlapping data. The valid combined precision statement "
+                "is the full-sample cluster-robust fit above; this block "
+                "reports descriptive spread of the powered exclusions only."
+            ),
+            "descriptive_mean_eta": float(meta_eta),
+            "eta_min": float(loso_eta_min),
+            "eta_max": float(loso_eta_max),
+            "eta_spread": float(loso_eta_spread),
+            "n_powered_exclusions": int(n_powered),
+            "combined_error": "not estimable without the inter-fit covariance matrix",
+            "cochrans_Q": None,
+            "I2_percent": None,
         },
     }
 

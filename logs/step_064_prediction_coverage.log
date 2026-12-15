@@ -1,20 +1,20 @@
-[19:29:45]     ============================================================
-[19:29:45]     UNCERTAINTY CALIBRATION (Step 064-PI)
-[19:29:45]     ============================================================
-[19:29:45]     Full dataset: 26207; 6σ retained: 25445
-[19:29:45]     
+[15:20:20]     ============================================================
+[15:20:20]     UNCERTAINTY CALIBRATION (Step 064-PI)
+[15:20:20]     ============================================================
+[15:20:20]     Full dataset: 26207; 6σ retained: 25445
+[15:20:20]     
 --- Prediction-interval coverage ---
-[19:29:45]       wls_published_sigma: 68% nominal → 0.859 observed (χ²_red=0.477)
-[19:29:45]       ols_homoskedastic: 68% nominal → 0.022 observed (χ²_red=1.000)
-[19:29:45]       cluster_robust_scaled: 68% nominal → 0.846 observed (χ²_red=0.477)
-[19:29:45]       cluster_ar1_scaled: 68% nominal → 0.863 observed (χ²_red=0.477)
-[19:29:45]       σ calibration scale for 68% nominal PI coverage: c = 0.514
-[19:29:45]     
+[15:20:20]       wls_published_sigma: 68% nominal → 0.859 observed (χ²_red=0.477)
+[15:20:20]       ols_homoskedastic: 68% nominal → 0.023 observed (χ²_red=1.000)
+[15:20:20]       cluster_robust_scaled: 68% nominal → 0.826 observed (χ²_red=0.477)
+[15:20:20]       cluster_ar1_scaled: 68% nominal → 0.411 observed (χ²_red=0.477)
+[15:20:20]       σ calibration scale for 68% nominal PI coverage: c = 0.514
+[15:20:20]     
 --- Headline η intervals ---
-[19:29:51]       η (WLS) = -3.9088e-04 ± 5.6283e-05 (6.94σ)
-[19:29:51]       η bootstrap SNR = 1.65σ (95% CI [-5.4407e-04, 5.1992e-05])
-[19:29:51]       η LOSO conformal 95%: [-7.3295e-04, -4.8823e-05] (SNR = 1.14σ vs half-width)
-[19:29:51]     
-Interpretation: Prediction intervals are conservative (observed coverage exceeds nominal at 68–95%). Published σ and/or the pooled regression variance scale are larger than residual scatter after the full-systematic fit (χ²_red < 1). Headline formal σ-based significance is therefore not inflated by underestimated errors; station-block bootstrap and LOSO conformal intervals provide σ-free significance brackets alongside WLS and cluster-robust paths.
-[19:29:51] Results saved to results/outputs/step_064_prediction_coverage.json
-[19:29:51] ✓   ✓   Uncertainty calibration complete.
+[15:20:28]       η (WLS) = -3.4986e-04 ± 3.1037e-05 (11.27σ)
+[15:20:28]       η bootstrap SNR = 1.41σ (95% CI [-4.8789e-04, 7.7121e-05])
+[15:20:28]       η LOSO conformal 95%: [-6.5779e-04, -4.1936e-05] (SNR = 1.14σ vs half-width)
+[15:20:28]     
+Interpretation: Prediction coverage uses archived sigma values and is a separate diagnostic from the hardware-era-weighted coefficient uncertainty. It cannot calibrate a discovery significance. Report the nominal WLS result together with the station-resampling interval; only five stations are available.
+[15:20:28] Results saved to results/outputs/step_064_prediction_coverage.json
+[15:20:28] ✓   ✓   Uncertainty calibration complete.

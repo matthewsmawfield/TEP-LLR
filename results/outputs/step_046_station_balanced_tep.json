@@ -12,15 +12,15 @@
             "n_used": 25445,
             "n_outliers": 762,
             "cosd_only": {
-                "eta": -0.00031772666444063755,
-                "eta_error": 6.051938437550738e-05,
-                "snr": 5.249998289295616,
+                "eta": -0.00028391625895292843,
+                "eta_error": 6.062193120934533e-05,
+                "snr": 4.683391856529318,
                 "significant": true
             },
             "full_systematic": {
-                "eta": -0.00040611545725110945,
-                "eta_error": 6.57779989203431e-05,
-                "snr": 6.1740318026839605,
+                "eta": -0.00038094616158064313,
+                "eta_error": 6.619820884869792e-05,
+                "snr": 5.754629440976728,
                 "significant": true
             },
             "stations": {
@@ -37,15 +37,15 @@
             "n_used": 1698,
             "n_outliers": 32,
             "cosd_only": {
-                "eta": 0.00011405414664576694,
-                "eta_error": 0.00033501798329835784,
-                "snr": 0.3404418638153924,
+                "eta": 4.348257977554152e-05,
+                "eta_error": 0.00033450701461570437,
+                "snr": 0.12999003870067158,
                 "significant": false
             },
             "full_systematic": {
-                "eta": -3.2836625280554475e-05,
-                "eta_error": 0.00039653436453006307,
-                "snr": 0.0828090279627328,
+                "eta": -8.400712097340867e-05,
+                "eta_error": 0.0003996544095150593,
+                "snr": 0.21019940972337306,
                 "significant": false
             },
             "stations": {
@@ -62,15 +62,15 @@
             "n_used": 9283,
             "n_outliers": 129,
             "cosd_only": {
-                "eta": -0.00020918993483937288,
-                "eta_error": 0.00011792504878184074,
-                "snr": 1.7739228179279414,
+                "eta": -0.00018946175087749655,
+                "eta_error": 0.00011799328061843395,
+                "snr": 1.6056994930938226,
                 "significant": false
             },
             "full_systematic": {
-                "eta": -0.0002779898805260993,
-                "eta_error": 0.0001359951451892216,
-                "snr": 2.0441162082610256,
+                "eta": -0.0002782795320709551,
+                "eta_error": 0.000137551384005222,
+                "snr": 2.023095107937195,
                 "significant": false
             },
             "stations": {
@@ -85,12 +85,12 @@
     "bootstrap": {
         "n_iterations": 200,
         "estimand": "full_systematic",
-        "eta_mean": -0.00011172002070238881,
-        "eta_std": 0.0002471672443550686,
-        "eta_ci95_lower": -0.0006632369024506446,
-        "eta_ci95_upper": 0.00032298862157265464,
-        "snr_mean": 0.5121692650523153,
-        "snr_std": 0.4322789126281043,
+        "eta_mean": -0.00014061267196135912,
+        "eta_std": 0.0002538756523058779,
+        "eta_ci95_lower": -0.0007064960053375827,
+        "eta_ci95_upper": 0.0003163797618619955,
+        "snr_mean": 0.5497127855315338,
+        "snr_std": 0.448585076841103,
         "all_significant": false
     },
     "conclusion": "Primary full-systematic detection remains significant, but equal-N subsamples lose power under enforced station balance. This is a power-limited stress-test outcome, not a failure of the primary full-systematic TEP detection."

@@ -5,10 +5,10 @@
       "pillar": "Primary synodic estimand (precision-weighted WLS)",
       "source": "step_040_unified_results_table.json / step_050_corrected_tep_analysis.json",
       "result": {
-        "eta": -0.0003908842592328793,
-        "eta_error": 5.628330931172215e-05,
-        "snr": 6.944940942757778,
-        "snr_cluster": 6.778993661474754,
+        "eta": -0.000349861223956453,
+        "eta_error": 3.103692178377493e-05,
+        "snr": 11.27242019662365,
+        "snr_cluster": 10.318228176512937,
         "n_obs": 25445
       },
       "interpretation": "Headline Nordtvedt estimate from precision-weighted full-systematic WLS on all cleaned shots (no row deletion)."
@@ -17,25 +17,25 @@
       "pillar": "Uncertainty calibration (prediction intervals and \u03b7 brackets)",
       "source": "step_064_prediction_coverage.json",
       "result": {
-        "wls_68pct_observed": 0.8590685792886619,
-        "wls_95pct_observed": 0.9783847514246414,
-        "chi2_reduced_wls": 0.47684275540117066,
-        "headline_snr_wls": 6.944940942757778,
+        "wls_68pct_observed": 0.8592650815484378,
+        "wls_95pct_observed": 0.9781882491648654,
+        "chi2_reduced_wls": 0.4771923890611145,
+        "headline_snr_wls": 11.272420196623646,
         "sigma_calibration_scale": 0.5140625,
         "loso_conformal_95_excludes_zero": true
       },
-      "interpretation": "Prediction intervals are conservative (observed coverage exceeds nominal at 68\u201395%). Published \u03c3 and/or the pooled regression variance scale are larger than residual scatter after the full-systematic fit (\u03c7\u00b2_red < 1). Headline formal \u03c3-based significance is therefore not inflated by underestimated errors; station-block bootstrap and LOSO conformal intervals provide \u03c3-free significance brackets alongside WLS and cluster-robust paths."
+      "interpretation": "Prediction coverage uses archived sigma values and is a separate diagnostic from the hardware-era-weighted coefficient uncertainty. It cannot calibrate a discovery significance. Report the nominal WLS result together with the station-resampling interval; only five stations are available."
     },
     {
       "pillar": "Leverage diagnostic and cross-station support",
       "source": "step_040_unified_results_table.json / step_050_corrected_tep_analysis.json",
       "result": {
-        "cooks_excised_eta": -0.0003874095086520409,
-        "cooks_excised_snr": 7.820816439850612,
-        "cooks_excised_n_obs": 23837,
-        "common_eta": -0.0004321302481762647,
-        "common_eta_snr": 6.395954841342599,
-        "station_deviation_p": 0.31512201504916215
+        "cooks_excised_eta": -0.00037292064754983016,
+        "cooks_excised_snr": 7.485279692800411,
+        "cooks_excised_n_obs": 23833,
+        "common_eta": -0.00040833788357612344,
+        "common_eta_snr": 5.998225231083925,
+        "station_deviation_p": 0.06484416399544246
       },
       "interpretation": "Cook's-Distance excised OLS and common-eta mixed model remain negative and significant; sign stable under leverage removal."
     },
@@ -43,8 +43,8 @@
       "pillar": "Known-systematic-only simulations",
       "source": "step_061_systematic_sensitivity_analysis.json",
       "result": {
-        "required_amplitude_cm": 0.5279500944264424,
-        "minimum_required_to_known_ratio": 1.48639537290634,
+        "required_amplitude_cm": 0.49523001005483613,
+        "minimum_required_to_known_ratio": 0.9267619312559544,
         "minimum_ratio_systematic": "ephemeris",
         "max_p_exceed_observed": 0.0,
         "n_mc_per_systematic": 2000
@@ -55,40 +55,44 @@
       "pillar": "Adversarial nuisance + blind hold-out (Step 061)",
       "source": "step_061_systematic_sensitivity_analysis.json",
       "result": {
-        "pca_joint_eta": -0.00029268432604201455,
-        "pca_joint_snr": 2.951011491908427,
-        "gp_absorption_fraction": 0.8317176653897614,
-        "blind_holdout_eta": -0.0003679334566584792,
-        "blind_holdout_snr": 6.031664134492357,
+        "pca_joint_eta": -0.00027302570613026264,
+        "pca_joint_snr": 2.6909934319255218,
+        "gp_absorption_fraction": 0.9999402677273201,
+        "blind_holdout_eta": -0.0003465198704697238,
+        "blind_holdout_snr": 5.672909152613553,
         "interaction_cells_fitted": 26,
-        "interaction_cells_negative_eta": 13
+        "interaction_cells_negative_eta": 15
       },
       "interpretation": "Data-driven PCA does not absorb cos(D); blind year hold-out recovers significant negative eta with nuisances trained only on non-held-out years."
     },
     {
-      "pillar": "Linearized post-fit extraction",
-      "source": "step_056_dynamical_integrator_eta_refit.json",
+      "pillar": "Linearized and integrated dynamical post-fit extraction (Steps 056 / 056b)",
+      "source": "step_056_dynamical_integrator_eta_refit.json / step_056b_integrated_dynamical_eta.json",
       "result": {
-        "inpop_eta": -0.00040611545725110945,
-        "inpop_snr": 6.1740318026839605,
-        "de430_eta": -0.0005976986169522779,
-        "de430_snr": 5.043270577167519
+        "inpop_eta": -0.00038094616158064313,
+        "inpop_snr": 5.754629440976728,
+        "de430_eta": -0.0008555886724695111,
+        "de430_snr": 7.10303778114366,
+        "inpop_integrated_eta": -0.0004804327761000346,
+        "inpop_integrated_snr": 7.27526097430409,
+        "de430_integrated_eta": -0.0007593784285164972,
+        "de430_integrated_snr": 6.514320267520046
       },
-      "interpretation": "Published residual archives recover a consistent negative eta under the same full-systematic nuisance design."
+      "interpretation": "Published residual archives recover consistent negative eta under both the linearized static template (Step 056) and the numerically integrated Nordtvedt response template with the 6-parameter homogeneous initial-state transient projected out per block (Step 056b: A = 12.95 +/- 0.02 m per unit eta, corr(s_eta, cos D) = 0.992; INPOP19a eta_int = -4.80e-04, 7.28sigma; DE430 eta_int = -7.59e-04, 6.51sigma, nominal cross-ephemeris template difference 2.08 sigma (zero-covariance diagnostic, not an independent replication)."
     },
     {
       "pillar": "Directional residual structure",
       "source": "step_055_cmb_rigorous_falsification.json",
       "result": {
-        "diagnostics_passed": 4,
+        "diagnostics_passed": 3,
         "diagnostics_total": 5,
-        "sky_scramble_p": 0.09559,
-        "correlation_matched_p": 0.2663664323374341,
+        "sky_scramble_p": 0.08924,
+        "correlation_matched_p": 0.26824686446765017,
         "phase_null_p_eff": 0.0006,
-        "orthogonal_scramble_p_eff": 0.0902,
-        "dual_axis_r_cmb_gal": 0.9844371572475196,
-        "dual_eta_cmb_t": 0.6820228998612328,
-        "dual_eta_gal_t": -2.626021605012265
+        "orthogonal_scramble_p_eff": 0.0834,
+        "dual_axis_r_cmb_gal": 0.9844656961292713,
+        "dual_eta_cmb_t": 0.43883347696825026,
+        "dual_eta_gal_t": -2.353725193023305
       },
       "interpretation": "Corroborative fixed-sky directional anatomy on the residual channel, not a replacement eta estimator. Synodic phase coupling is decisively rejected; uniform-axis uniqueness remains marginal. Dual-axis fit: r(cos theta_CMB, cos theta_gal)=0.984; Planck term absorbed when both axes are included."
     },
@@ -96,14 +100,14 @@
       "pillar": "Leave-one-station-out meta (Step 072)",
       "source": "step_072_leave_one_station_out_meta.json",
       "result": {
-        "eta_meta": -0.00042067098858038904,
-        "eta_meta_err": 3.293980616979328e-05,
-        "snr_meta": 12.770900545436605,
-        "cochrans_Q": 0.05039569615801788,
-        "I2_percent": 0.0,
+        "descriptive_mean_eta": -0.00039231276452019435,
+        "eta_min": -0.00041005472686312446,
+        "eta_max": -0.0003782171653422491,
+        "eta_spread": 3.183756152087537e-05,
+        "combined_error": "not estimable without the inter-fit covariance matrix",
         "n_powered_loso": 4
       },
-      "interpretation": "Four of five LOSO exclusions remain powered with the same negative sign; excluding Grasse is underpowered. Inverse-variance meta on powered exclusions: 12.77sigma, I2=0%."
+      "interpretation": "Four of five LOSO exclusions remain powered with the same negative sign; excluding Grasse is underpowered. The LOSO fits share up to ~98.6% of their observations, so they are reported as a descriptive spread only (issues.md #133): no inverse-variance combination, Q, or I2 is computed. Powered-exclusion eta range [-4.101e-04, -3.782e-04], all negative."
     }
   ],
   "bounded_risks": [
@@ -112,10 +116,10 @@
       "source": "step_029_station_power_analysis.json / step_059_grasse_systematic_sufficiency.json / step_072_leave_one_station_out_meta.json / step_071_stratified_equal_n.json",
       "result": {
         "loso_powered_exclusions": 4,
-        "loso_meta_snr": 12.770900545436605,
-        "exclude_grasse_snr": 1.0449814893071714,
-        "non_grasse_eta": -0.00016478018808587322,
-        "non_grasse_snr": 1.0449814893071714,
+        "loso_descriptive_mean_eta": -0.00039231276452019435,
+        "exclude_grasse_snr": 1.240537144170397,
+        "non_grasse_eta": -0.00019186344810333828,
+        "non_grasse_snr": 1.1832396974704347,
         "equal_n_sign_retained": true
       },
       "status": [
@@ -124,13 +128,31 @@
         "PASS",
         "PASS"
       ],
-      "interpretation": "Grasse leverage is material: excluding Grasse is underpowered, but four other LOSO exclusions remain powered with the same negative sign (meta-analysis 12.77sigma). Non-Grasse and Grasse-conditioned estimands retain negative eta; equal-N balance reduces SNR without sign reversal."
+      "interpretation": "Grasse leverage is material: excluding Grasse is underpowered, but four other LOSO exclusions remain powered with the same negative sign (descriptive mean eta -3.923e-04; issues.md #133). Non-Grasse and Grasse-conditioned estimands retain negative eta; equal-N balance reduces SNR without sign reversal."
     },
     {
       "risk": "Source-level absorption/refit",
-      "source": "step_065_high_dimensional_absorption_test.json",
-      "status": "PASS",
-      "interpretation": "High-dimensional residual-basis stress test supports sideband survival but preserves the need for source-level INPOP/DE430 eta-free refits."
+      "source": "step_065_high_dimensional_absorption_test.json / step_079b_dynamical_transfer_closure.json (validated replacement) / step_079_dynamical_transfer_closure.json (quarantined audit artifact)",
+      "status": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "interpretation": "High-dimensional residual-basis stress test supports sideband survival. The original auxiliary controlled-integrator closure (step_079) was quarantined (issues.md #108, 2026-12-04) after failing its own fidelity control by four orders of magnitude; its output is retained as an audit artifact only. The validated replacement (step_079b) passes all four pre-registered controls (forced response 12.946 m per unit eta vs canonical 12.9 m; null 0.33 sigma; template-cosD correlation 0.993; linear eta sweep) and measures a post-fit transfer fraction F = 0.899 +/- 0.002 under a weighted multi-arc state fit on the real INPOP19a epochs: order-unity survival of the physical coupling in the residual channel at the state-fit level. Mass/empirical-parameter absorption is bounded separately (step_065/066); source-level INPOP/DE430 eta-free refits remain the definitive closure."
+    },
+    {
+      "risk": "Lunar interior saturation geometry, two-closure BVP, and Blue Ghost Mission 1 audit (steps 087-093)",
+      "source": "step_087_lunar_saturation_geometry.json / step_088_lunar_interior_bvp.json / step_089_lunar_transition_atlas.json / step_090_moonquake_catalogue.json / step_091_external_ep_constraint.json / step_092_lambda_c0_consistency_sweep.json / step_093_blue_ghost_mission1_audit.json",
+      "status": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "interpretation": "Geometric R_T(M_Moon) = 957.1 km (depth 780 km, 1-sigma depth window 632-871 km, 17.5% of mantle depth a priori). Under Closure B (Paper-6 Step-14/Step-16 core-anchored two-branch nonlinear Picard operator applied verbatim, regular in 3D via p=4 > d=3 point capacity; step_092), the lunar transition centroid sits at r_grad^NL = 1,017-1,029 km (depth 709-720 km, r_grad^NL/R_T = 1.063-1.075), inside the 1-sigma R_T window; the same operator places the Moon on its own Step-16 terrestrial sequence. The Moon and its metallic core are sub-Compton by size (R_core/lambda_c = 0.098), so Closure B is an operator-consistency choice, not a physically derived lunar boundary condition. Closure A (unanchored Neumann BVP) relaxes to the mass-moment centroid at 357 km depth with L_c^vol = 927-1034 km inside the R_T window. A lambda_c0 sensitivity scan shows the pinned lunar centroid leaves the R_T window for lambda_c0 <~ 1.6 x 10^3 km, so the Cassini-normalization match is non-trivial. Nakamura (2005) measured-depth moonquake nests (n = 65) cluster in radii 707-907 km (mean radius 779 km) immediately below the predicted transition, but there is no excess inside the window (depth-window enrichment z = -0.61). External Ke et al. 2026 EP limits bound direct S-proportional solar coupling at alpha_S <~ 7.3e-13 and are satisfied with a 36.5x margin. Blue Ghost Mission 1 instruments provide engineering and prospective context only (LuGRE clock precision ~6 m, LMS horizon ~600 km, NGLR-1 single-NP timing leverage)."
     }
   ]
 }

@@ -1,18 +1,18 @@
-[19:29:57] ═══ ═══ Step 071: Stratified Equal-N Test ═══
-[19:29:57]     Cleaned dataset: N=25,445
-[19:29:57]     Full archive (reference): η = -4.061e-04 ± 6.225e-05 (6.52σ)
-[19:29:57]       25 unique combined bins
-[19:29:57]     Stations: ['APO', 'Grasse', 'Haleakala', 'Matera', 'McDonald2']
-[19:29:57]     --- TEST 1: Random equal-N (reproduce Step 046) ---
-[19:29:57]       Random equal-N: η = -1.053e-04 ± 3.670e-04 (0.29σ), N=1725
-[19:29:57]     --- TEST 2: Stratified equal-N by environmental bins ---
-[19:29:57]       Stratified equal-N: η = -2.726e-04 ± 3.655e-04 (0.75σ), N=1389
-[19:29:57]     --- TEST 3: Bootstrap over stratified draws (200 iterations) ---
-[19:30:01]       Bootstrap mean η = -2.791e-04 ± 2.475e-04
-[19:30:01]       95% CI = [-7.500e-04, 2.336e-04]
-[19:30:01]       Mean SNR = 0.83σ
-[19:30:01]     --- STABILITY vs full archive ---
-[19:30:01]       Sign retained (all subsamples): True
-[19:30:01]       Stratified SNR / random SNR = 2.60
-[19:30:01] Results saved to results/outputs/step_071_stratified_equal_n.json
-[19:30:01] ✓   Step 071 complete.
+[13:07:26] ═══ ═══ Step 071: Stratified Equal-N Test ═══
+[13:07:26]     Cleaned dataset: N=25,445
+[13:07:26]     Full archive (reference): η = -3.809e-04 ± 6.286e-05 (6.06σ)
+[13:07:26]       25 unique combined bins
+[13:07:26]     Stations: ['APO', 'Grasse', 'Haleakala', 'Matera', 'McDonald2']
+[13:07:26]     --- TEST 1: Random equal-N (reproduce Step 046) ---
+[13:07:26]       Random equal-N: η = -1.435e-04 ± 3.718e-04 (0.39σ), N=1725
+[13:07:26]     --- TEST 2: Stratified equal-N by environmental bins ---
+[13:07:26]       Stratified equal-N: η = -1.116e-04 ± 3.464e-04 (0.32σ), N=1400
+[13:07:26]     --- TEST 3: Bootstrap over stratified draws (200 iterations) ---
+[13:07:30]       Bootstrap mean η = -2.322e-04 ± 2.245e-04
+[13:07:30]       95% CI = [-6.543e-04, 1.715e-04]
+[13:07:30]       Mean SNR = 0.71σ
+[13:07:30]     --- STABILITY vs full archive ---
+[13:07:30]       Sign retained (all subsamples): True
+[13:07:30]       Stratified SNR / random SNR = 0.84
+[13:07:30] Results saved to results/outputs/step_071_stratified_equal_n.json
+[13:07:30] ✓   Step 071 complete.

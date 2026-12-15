@@ -26,14 +26,14 @@
                     "n_years": 36,
                     "years_with_sparse_data": 0,
                     "fraction_years_sparse": 0.0,
-                    "elongation_uniformity": 1.3266756705607539
+                    "elongation_uniformity": 1.3209673359912686
                 },
                 "systematic_correlations": {
-                    "seasonal_correlation": 0.10459113610877743,
-                    "sin_elongation_correlation": 0.003976900840163662,
-                    "temporal_trend_correlation": -0.026648366832871938
+                    "seasonal_correlation": 0.10462204632785511,
+                    "sin_elongation_correlation": 0.007443110878579071,
+                    "temporal_trend_correlation": -0.02664836683287193
                 },
-                "eta_original": -0.0005401787712150655
+                "eta_original": -0.0005125811415489848
             },
             "Haleakala": {
                 "quality_metrics": {
@@ -51,14 +51,14 @@
                     "n_years": 7,
                     "years_with_sparse_data": 1,
                     "fraction_years_sparse": 0.14285714285714285,
-                    "elongation_uniformity": 2.0338407407175647
+                    "elongation_uniformity": 2.0813275374659406
                 },
                 "systematic_correlations": {
-                    "seasonal_correlation": 0.06325610384755179,
-                    "sin_elongation_correlation": 0.10125480197766408,
+                    "seasonal_correlation": 0.0633002765902172,
+                    "sin_elongation_correlation": 0.08008697687334315,
                     "temporal_trend_correlation": 0.08987488612039259
                 },
-                "eta_original": 0.0035535108747732245
+                "eta_original": 0.001974033453990167
             },
             "McDonald2": {
                 "quality_metrics": {
@@ -76,14 +76,14 @@
                     "n_years": 26,
                     "years_with_sparse_data": 0,
                     "fraction_years_sparse": 0.0,
-                    "elongation_uniformity": 1.6717330388854212
+                    "elongation_uniformity": 1.6611473925013862
                 },
                 "systematic_correlations": {
-                    "seasonal_correlation": 0.02171498419716165,
-                    "sin_elongation_correlation": -0.013665202378745094,
+                    "seasonal_correlation": 0.02211833778077621,
+                    "sin_elongation_correlation": 0.005823615356581878,
                     "temporal_trend_correlation": 0.038092998790967954
                 },
-                "eta_original": -0.000500935599867165
+                "eta_original": -0.00028672968841197835
             },
             "Matera": {
                 "quality_metrics": {
@@ -101,14 +101,14 @@
                     "n_years": 17,
                     "years_with_sparse_data": 7,
                     "fraction_years_sparse": 0.4117647058823529,
-                    "elongation_uniformity": 1.7256344225180171
+                    "elongation_uniformity": 1.7320508075688772
                 },
                 "systematic_correlations": {
-                    "seasonal_correlation": 0.28329298672518566,
-                    "sin_elongation_correlation": -0.04981298082747771,
+                    "seasonal_correlation": 0.28302247137090314,
+                    "sin_elongation_correlation": -0.05473765444634229,
                     "temporal_trend_correlation": -0.0490147714457523
                 },
-                "eta_original": -1.813114721859315e-05
+                "eta_original": 0.00025520408357368647
             },
             "APO": {
                 "quality_metrics": {
@@ -126,14 +126,14 @@
                     "n_years": 11,
                     "years_with_sparse_data": 0,
                     "fraction_years_sparse": 0.0,
-                    "elongation_uniformity": 1.2151588135683415
+                    "elongation_uniformity": 1.250587500830639
                 },
                 "systematic_correlations": {
-                    "seasonal_correlation": 0.1204941922490195,
-                    "sin_elongation_correlation": -0.07131976115511707,
+                    "seasonal_correlation": 0.12007031870122746,
+                    "sin_elongation_correlation": -0.08208434121223843,
                     "temporal_trend_correlation": 0.0416835586615107
                 },
-                "eta_original": -0.00023983556784707945
+                "eta_original": -0.0002585876248011146
             }
         },
         "rms_statistics": {
@@ -159,11 +159,11 @@
             "n_years": 7,
             "years_with_sparse_data": 1,
             "fraction_years_sparse": 0.14285714285714285,
-            "elongation_uniformity": 2.0338407407175647
+            "elongation_uniformity": 2.0813275374659406
         },
         "systematics": {
-            "seasonal_correlation": 0.06325610384755179,
-            "sin_elongation_correlation": 0.10125480197766408,
+            "seasonal_correlation": 0.0633002765902172,
+            "sin_elongation_correlation": 0.08008697687334315,
             "temporal_trend_correlation": 0.08987488612039259
         },
         "quality_cut_tests": {
@@ -171,18 +171,18 @@
                 "n_original": 737,
                 "n_after_cuts": 737,
                 "fraction_retained": 1.0,
-                "eta": 0.0035535108747732245,
-                "eta_error": 0.0014467817320507617,
-                "snr": 2.456148564812364,
+                "eta": 0.001974033453990167,
+                "eta_error": 0.001449109821711801,
+                "snr": 1.362238682267908,
                 "sign_changed": true
             },
             "recent_only": {
                 "n_original": 737,
                 "n_after_cuts": 410,
                 "fraction_retained": 0.5563093622795116,
-                "eta": 0.004418854173673915,
-                "eta_error": 0.0018001002628721845,
-                "snr": 2.4547822500860743,
+                "eta": 0.002148400612215934,
+                "eta_error": 0.0018106978043545515,
+                "snr": 1.1865042344720584,
                 "sign_changed": true
             }
         },
@@ -206,11 +206,11 @@
             "n_years": 26,
             "years_with_sparse_data": 0,
             "fraction_years_sparse": 0.0,
-            "elongation_uniformity": 1.6717330388854212
+            "elongation_uniformity": 1.6611473925013862
         },
         "systematics": {
-            "seasonal_correlation": 0.02171498419716165,
-            "sin_elongation_correlation": -0.013665202378745094,
+            "seasonal_correlation": 0.02211833778077621,
+            "sin_elongation_correlation": 0.005823615356581878,
             "temporal_trend_correlation": 0.038092998790967954
         },
         "era_split": {
@@ -218,18 +218,18 @@
                 "n_original": 3139,
                 "n_after_cuts": 1101,
                 "fraction_retained": 0.350748646065626,
-                "eta": 0.0002457623950054327,
-                "eta_error": 0.0008016362634254647,
-                "snr": 0.3065759449993787,
+                "eta": 0.0006283586113740916,
+                "eta_error": 0.0007925244853199049,
+                "snr": 0.79285703219687,
                 "sign_changed": false
             },
             "late": {
                 "n_original": 3139,
                 "n_after_cuts": 2038,
                 "fraction_retained": 0.649251353934374,
-                "eta": -0.0008322981062903737,
-                "eta_error": 0.0003638733103300094,
-                "snr": -2.2873293606929663,
+                "eta": -0.0007101656686726507,
+                "eta_error": 0.0003654313903088075,
+                "snr": -1.9433625230512512,
                 "sign_changed": true
             }
         }

@@ -1,23 +1,23 @@
-[16:02:02] ═══ Starting Step 029: Station Power & Grasse Dominance Assessment...
-[16:02:02] ═══ ═══ Starting Step 029: Station Power & Grasse Dominance Assessment...
-[16:02:02]     ═══ STEP PURPOSE: Assess per-station statistical power and address Grasse dominance concern
-[16:02:02]     ═══ METHOD: Expected vs observed SNR analysis, Monte Carlo IPW simulation, precision-weighted regression
-[16:02:02]     ═══ DATA SUMMARY
-[16:02:02]         Dataset: N = 25,445 observations
-[16:02:02]         Measured global η: -3.17726664e-04
-[16:02:02]         Stations: ['APO', 'Grasse', 'Haleakala', 'Matera', 'McDonald2']
-[16:02:02]     ═══ ANALYSIS TRACE
-[16:02:02] >>> >>> Performing per-station power analysis
-[16:02:15]     ═══ RESULTS SUMMARY
-[16:02:15]         Expected powered stations: 2
-[16:02:15]         Actually powered stations: 1
-[16:02:15]         Overall verdict: QUALIFIED
-[16:02:15]     ═══ INTERPRETATION
-[16:02:15]         Station-level detections (SNR ≥ 3σ): 1
-[16:02:15]         Detection relies on combined analysis with N = 25,445 observations
-[16:02:15]         Expected-power miss(es): APO; station-power result is qualified
-[16:02:15]     ═══ REPRODUCIBILITY
-[16:02:15]         Output file: results/outputs/step_029_station_power_analysis.json
-[16:02:15]         Analysis components: Per-station power, phase coverage, IPW simulation, precision-weighted regression
-[16:02:15] ✓   Results saved to results/outputs/step_029_station_power_analysis.json
-[16:02:15]     Status: QUALIFIED (pipeline PASS)
+[12:56:28] ═══ Starting Step 029: Station Power & Grasse Dominance Assessment...
+[12:56:28] ═══ ═══ Starting Step 029: Station Power & Grasse Dominance Assessment...
+[12:56:28]     ═══ STEP PURPOSE: Assess per-station statistical power and address Grasse dominance concern
+[12:56:28]     ═══ METHOD: Expected vs observed SNR analysis, Monte Carlo IPW simulation, precision-weighted regression
+[12:56:28]     ═══ DATA SUMMARY
+[12:56:28]         Dataset: N = 25,445 observations
+[12:56:28]         Measured global η: -2.83916259e-04
+[12:56:28]         Stations: ['APO', 'Grasse', 'Haleakala', 'Matera', 'McDonald2']
+[12:56:28]     ═══ ANALYSIS TRACE
+[12:56:28] >>> >>> Performing per-station power analysis
+[12:56:42]     ═══ RESULTS SUMMARY
+[12:56:42]         Expected powered stations: 2
+[12:56:42]         Actually powered stations: 1
+[12:56:42]         Overall verdict: QUALIFIED
+[12:56:42]     ═══ INTERPRETATION
+[12:56:42]         Station-level detections (SNR ≥ 3σ): 1
+[12:56:42]         Detection relies on combined analysis with N = 25,445 observations
+[12:56:42]         Expected-power miss(es): APO; station-power result is qualified
+[12:56:42]     ═══ REPRODUCIBILITY
+[12:56:42]         Output file: results/outputs/step_029_station_power_analysis.json
+[12:56:42]         Analysis components: Per-station power, phase coverage, IPW simulation, precision-weighted regression
+[12:56:42] ✓   Results saved to results/outputs/step_029_station_power_analysis.json
+[12:56:42]     Status: QUALIFIED (pipeline PASS)

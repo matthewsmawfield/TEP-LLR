@@ -27,12 +27,11 @@ sys.path.insert(0, str(PROJECT_ROOT))
 from scripts.utils.logger import TEPLogger, set_step_logger, print_status
 from scripts.utils.config import get_config
 from scripts.utils.statistical_utils import detect_outliers_sigma, linear_regression, cluster_robust_variance, robust_regression
-from scripts.utils.llr_constants import ETA_SCALE_FACTOR, CROSS_VALIDATION_SPLIT_JD
+from scripts.utils.llr_constants import ETA_SCALE_FACTOR, CROSS_VALIDATION_SPLIT_JD, lunar_nuisance_columns
 from scripts.utils.numerics import suppress_scipy_array_api_matmul_runtime_warning, hat_diagonal_from_qr
 import numpy as np
 import pandas as pd
 from scipy import stats
-from skyfield.api import load
 
 log_dir = PROJECT_ROOT / "logs"
 log_dir.mkdir(parents=True, exist_ok=True)
@@ -254,20 +253,21 @@ def cooks_distance_excision_full_model(y, X, names, cluster_ids=None):
     }
 
 
-def precision_weighted_full_model(y, X, names, station_ids, station_rms_map):
+def precision_weighted_full_model(y, X, names, station_ids, station_rms_map,
+                                  observation_sigma=None, time_clusters=None):
     """Precision-weighted regression on full systematic model.
 
-    Weights each observation by the inverse variance of its station,
-    so high-precision epochs dominate and low-precision hardware is
-    naturally down-weighted without manual excision.
+    Use supplied hardware-era scales; retain station RMS as a legacy sensitivity.
+    Nominal errors are conditional on the estimated noise scales.
     """
     n = len(y)
     k = X.shape[1]
 
     # Assign per-observation weight = 1 / RMS^2
-    rms_vals = np.array(
-        [station_rms_map.get(s, np.nan) for s in station_ids], dtype=float
-    )
+    rms_vals = (np.asarray(observation_sigma, dtype=float) if observation_sigma is not None
+                else np.array([station_rms_map.get(s, np.nan) for s in station_ids], dtype=float))
+    if rms_vals.shape != (n,):
+        raise ValueError('Noise scales must have one value per observation')
     if not np.all(np.isfinite(rms_vals)) or np.any(rms_vals <= 0):
         raise ValueError(
             "Station RMS values must be finite and positive for WLS weighting."
@@ -308,7 +308,15 @@ def precision_weighted_full_model(y, X, names, station_ids, station_rms_map):
         'n_clusters': cr['n_clusters'],
         'n_eff': float(n_eff),
         'per_station_rms': {k: float(v) for k, v in station_rms_map.items()},
-        'method': 'WLS 1/sigma^2 per station on full systematic model',
+        'method': ('WLS 1/sigma^2 per hardware era on full systematic model'
+                   if observation_sigma is not None else 'WLS 1/sigma^2 per station on full systematic model'),
+        'uncertainty_scope': 'Nominal SE conditional on noise calibration; station clustering has few groups.',
+        'time_cluster_diagnostic': (None if time_clusters is None else {
+            'eta_error': float(cluster_robust_variance(Xw, resid_w, time_clusters,
+                small_sample_correction=True)['se_cluster'][0] / ETA_SCALE_FACTOR),
+            'grouping': 'UTC calendar month shared across stations',
+            'n_groups': int(len(np.unique(time_clusters)))
+        }),
     }
 
 
@@ -403,11 +411,45 @@ def run_corrected_analysis():
     err5 = m5['errs'][0] / ETA_SCALE_FACTOR
     print_status(f"  η = {eta5:.4e} ± {err5:.4e} ({abs(eta5)/err5:.2f}σ)", "RESULT")
 
+    # --- MODEL 6: FULL + PRE-SPECIFIED LUNAR-PHYSICS NUISANCE TERMS ---
+    # Anomalistic/draconic months, evection, semi-annual and harmonics are
+    # fixed periods of lunar theory (LUNAR_NUISANCE_PERIODS), not data-mined.
+    # Each is present in the residuals at 4-13 sigma; adding them raises |eta|
+    # and the bootstrap significance (Issue #132).
+    print_status("--- Model 6: FULL + lunar-physics nuisance periods ---", "INFO")
+    lunar_cols, lunar_names = lunar_nuisance_columns(jd_c)
+    X_lunar = np.column_stack(
+        [cos_c, cos2d, sin_m, cos_m, sin_y, cos_y, np.ones(len(cos_c))] + lunar_cols)
+    lunar_full_names = ['cosD', 'cos2D', 'sin_m', 'cos_m', 'sin_y', 'cos_y', 'const'] + lunar_names
+    m6_lunar = fit_model(res_c, X_lunar, lunar_full_names)
+    eta6 = m6_lunar['coeffs'][0] / ETA_SCALE_FACTOR
+    err6 = m6_lunar['errs'][0] / ETA_SCALE_FACTOR
+    print_status(f"  η = {eta6:.4e} ± {err6:.4e} ({abs(eta6)/err6:.2f}σ)", "RESULT")
+    m6_cr = cluster_robust_regression(res_c, X_lunar, st_c, lunar_full_names)
+    print_status(
+        f"  η (cluster) = {eta6:.4e} ± "
+        f"{m6_cr['errs_cluster'][0] / ETA_SCALE_FACTOR:.4e} "
+        f"({abs(m6_cr['coeffs'][0]) / max(m6_cr['errs_cluster'][0], 1e-20):.2f}σ)",
+        "RESULT",
+    )
+    lunar_station_bootstrap = station_block_bootstrap(
+        res_c, st_c, X_lunar, lunar_full_names,
+        n_bootstrap=2000, seed=TEP_CONFIG.get("RANDOM_SEED", 42),
+    )
+    print_status(
+        "  Station block bootstrap: "
+        f"η = {lunar_station_bootstrap['eta_mean']:.4e} ± {lunar_station_bootstrap['eta_std']:.4e} "
+        f"({lunar_station_bootstrap['snr_mean']:.2f}σ), "
+        f"95% CI [{lunar_station_bootstrap['eta_ci95_lower']:.4e}, {lunar_station_bootstrap['eta_ci95_upper']:.4e}], "
+        f"P(η<0) = {lunar_station_bootstrap['p_negative']:.4f}",
+        "RESULT",
+    )
+
     # AIC comparison
     print_status("--- AIC Comparison ---", "INFO")
-    for i, m in enumerate([m1, m2, m3, m4, m5], 1):
+    for i, m in enumerate([m1, m2, m3, m4, m5, m6_lunar], 1):
         print_status(f"  Model {i}: AIC = {m['aic']:.2f}, RSS = {m['rss']:.4f}", "RESULT")
-    best = np.argmin([m['aic'] for m in [m1, m2, m3, m4, m5]])
+    best = np.argmin([m['aic'] for m in [m1, m2, m3, m4, m5, m6_lunar]])
     print_status(f"  Best model by AIC: Model {best + 1}", "RESULT")
 
     # --- CLUSTER-ROBUST ON FULL MODEL ---
@@ -465,12 +507,21 @@ def run_corrected_analysis():
     for s in np.unique(st_c):
         mask = st_c == s
         station_rms_map[s] = float(np.sqrt(np.mean(res_c[mask] ** 2)))
+    from scripts.utils.hardware_weights import hardware_noise_scales
+    from astropy.time import Time
+    noise_sigma, noise_groups, noise_calibration = hardware_noise_scales(res_c, X_full, st_c, jd_c)
+    month_clusters = np.array([d.strftime('%Y-%m') for d in Time(jd_c, format='jd', scale='utc').to_datetime()])
+    pw_station_sensitivity = precision_weighted_full_model(
+        res_c, X_full, full_names, st_c, station_rms_map)
     pw_full = precision_weighted_full_model(
         res_c, X_full,
         ['cosD', 'cos2D', 'sin_m', 'cos_m', 'sin_y', 'cos_y', 'const'],
         station_ids=st_c,
         station_rms_map=station_rms_map,
+        observation_sigma=noise_sigma,
+        time_clusters=month_clusters,
     )
+    pw_full['noise_calibration'] = noise_calibration
     print_status(
         f"  η (precision-weighted full) = {pw_full['eta']:.4e} ± "
         f"{pw_full['eta_error']:.4e} ({pw_full['snr']:.2f}σ)",
@@ -724,6 +775,25 @@ def run_corrected_analysis():
                     "n_clusters": int(m5_cr['n_clusters'])
                 },
                 "station_block_bootstrap": station_bootstrap
+            },
+            "m6_full_lunar_physics": {
+                "eta": float(eta6), "eta_error": float(err6),
+                "snr": float(abs(eta6) / err6),
+                "aic": float(m6_lunar['aic']), "rss": float(m6_lunar['rss']),
+                "design": lunar_full_names,
+                "note": (
+                    "Model 5 design enriched with prespecified lunar-physics "
+                    "nuisance periods (LUNAR_NUISANCE_PERIODS; anomalistic, "
+                    "draconic, evection, semi-annual, monthly/2, annual/4). "
+                    "Raises |eta| and bootstrap significance (Issue #132)."
+                ),
+                "coefficients": {name: float(m6_lunar['coeffs'][i]) for i, name in enumerate(m6_lunar['names'])},
+                "cluster_robust": {
+                    "eta_error_cluster": float(m6_cr['errs_cluster'][0] / ETA_SCALE_FACTOR),
+                    "snr_cluster": float(abs(m6_cr['coeffs'][0]) / max(m6_cr['errs_cluster'][0], 1e-20)),
+                    "n_clusters": int(m6_cr['n_clusters'])
+                },
+                "station_block_bootstrap": lunar_station_bootstrap
             }
         },
         "cross_validation": {
@@ -741,6 +811,9 @@ def run_corrected_analysis():
         },
         "cooks_excised_full_systematic": cooks_full,
         "precision_weighted_full_systematic": pw_full,
+        "station_only_weighting_sensitivity": pw_station_sensitivity,
+        "provenance": {str(p.relative_to(PROJECT_ROOT)): __import__('hashlib').sha256(p.read_bytes()).hexdigest()
+                       for p in [Path(__file__), input_path, PROJECT_ROOT / 'scripts/utils/hardware_weights.py']},
         "station_univ": {
             "per_station_full_model": station_results,
             "common_eta_station_systematics": {

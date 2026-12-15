@@ -1,0 +1,84 @@
+[22:32:35] ═══ ═══ Step 050: Corrected TEP Analysis ═══
+[22:32:35]     Rows sorted by date_julian (+ station) for AR(1) / lag-1 diagnostics.
+[22:32:35]     Dataset: N=25,445 (removed 762 outliers)
+[22:32:35]     --- Model 1: cosD only (baseline) ---
+[22:32:35]       η = -2.8392e-04 ± 6.0622e-05 (4.68σ)
+[22:32:35]     --- Model 2: cosD + annual ---
+[22:32:35]       η = -2.2510e-04 ± 6.0694e-05 (3.71σ)
+[22:32:35]       Annual amplitude = 6.4801e-03
+[22:32:35]     --- Model 3: cosD + annual + monthly ---
+[22:32:35]       η = -2.5859e-04 ± 6.1496e-05 (4.20σ)
+[22:32:35]       Monthly amplitude = 4.4477e-03
+[22:32:35]     --- Model 4: cosD + cos(2D) + annual ---
+[22:32:35]       η = -3.5994e-04 ± 6.5247e-05 (5.52σ)
+[22:32:35]       cos(2D) coeff = -4.2767e-03
+[22:32:35]     --- Model 5: FULL (cosD + cos2D + monthly + annual) ---
+[22:32:35]       η = -3.8095e-04 ± 6.6198e-05 (5.75σ)
+[22:32:35]     --- Model 6: FULL + lunar-physics nuisance periods ---
+[22:32:35]       η = -5.0160e-04 ± 6.6178e-05 (7.58σ)
+[22:32:35]       η (cluster) = -5.0160e-04 ± 9.6294e-05 (5.21σ)
+[22:32:49]       Station block bootstrap: η = -4.5035e-04 ± 3.2198e-04 (1.40σ), 95% CI [-1.0329e-03, 7.7549e-05], P(η<0) = 0.9530
+[22:32:49]     --- AIC Comparison ---
+[22:32:49]       Model 1: AIC = -141797.65, RSS = 96.6799
+[22:32:49]       Model 2: AIC = -141946.13, RSS = 96.1023
+[22:32:49]       Model 3: AIC = -142003.31, RSS = 95.8715
+[22:32:49]       Model 4: AIC = -141975.58, RSS = 95.9836
+[22:32:49]       Model 5: AIC = -142026.09, RSS = 95.7782
+[22:32:49]       Model 6: AIC = -143101.82, RSS = 91.7268
+[22:32:49]       Best model by AIC: Model 6
+[22:32:49]     --- Cluster-Robust SEs (Model 5) ---
+[22:32:49]           cosD: coeff=-4.9523e-03, cluster-SE=7.5521e-04 (6.56σ)
+[22:32:49]          cos2D: coeff=-3.8190e-03, cluster-SE=1.0824e-03 (3.53σ)
+[22:32:49]          sin_m: coeff=-3.1886e-04, cluster-SE=2.8104e-03 (0.11σ)
+[22:32:49]          cos_m: coeff=4.2097e-03, cluster-SE=6.2639e-04 (6.72σ)
+[22:32:49]          sin_y: coeff=7.0682e-03, cluster-SE=4.9018e-04 (14.42σ)
+[22:32:49]          cos_y: coeff=1.7364e-03, cluster-SE=5.8805e-04 (2.95σ)
+[22:32:49]          const: coeff=-3.6017e-03, cluster-SE=1.0653e-03 (3.38σ)
+[22:32:49]     --- Station Block Bootstrap (Model 5) ---
+[22:32:54]       Station block bootstrap: η = -3.4300e-04 ± 1.8375e-04 (1.87σ), 95% CI [-6.8179e-04, 5.7352e-05], P(η<0) = 0.9545
+[22:32:54]     --- AR(1) GLS on full model ---
+[22:32:54]       AR(1) ρ = 0.4109, DW = 1.178
+[22:32:54]       η (GLS) = -4.2564e-04 ± 9.7688e-05 (4.36σ)
+[22:32:54]       η (cluster) = -4.2564e-04 ± 2.2199e-05 (19.17σ)
+[22:32:54]     --- Precision-weighted regression on full systematic model (primary headline) ---
+[22:32:55]       η (precision-weighted full) = -3.4986e-04 ± 3.1037e-05 (11.27σ)
+[22:32:55]       η (cluster) = -3.4986e-04 ± 2.4548e-05 (14.25σ)
+[22:32:55]       Effective sample size (Kish): 14737.9
+[22:32:55]     --- Cook's Distance excision on full systematic model (leverage diagnostic) ---
+[22:32:55]       Removed 1612/25445 observations (D > 1.57e-04)
+[22:32:55]       η (Cook's-excised full) = -3.7292e-04 ± 4.9821e-05 (7.49σ)
+[22:32:55]       η (cluster) = -3.7292e-04 ± 8.9220e-05 (4.18σ)
+[22:32:55]     --- Cross-Validation (train pre-2008, test post-2008) ---
+[22:32:55]       Pre-2008 N = 12707, Post-2008 N = 12738
+[22:32:55]       Predictive R² (post-2008) = -0.1758
+[22:32:55]       cosD coeff: pre=-1.2429e-02, post=-4.5254e-03, ratio=0.36
+[22:32:55]       cos2D coeff: pre=-1.4388e-02, post=-8.8090e-04, ratio=0.06
+[22:32:55]     --- Per-Station Full Model (Model 5) ---
+[22:32:55]           Grasse: η=-4.4161e-04 ± 7.0837e-05 (6.23σ), N=18742
+[22:32:55]              APO: η=-6.9284e-05 ± 1.0547e-04 (0.66σ), N=2595
+[22:32:55]        McDonald2: η=-7.0071e-04 ± 4.5517e-04 (1.54σ), N=3097
+[22:32:55]           Matera: η=1.0394e-03 ± 8.9941e-04 (1.16σ), N=345
+[22:32:55]        Haleakala: η=-3.2673e-03 ± 2.8730e-03 (1.14σ), N=666
+[22:32:55]     --- Mixed Model: Common η + Station-Specific Systematics ---
+[22:32:55]       This is the CORRECT test for station universality:
+[22:32:55]       H0: residual = eta_common * cosD + sum_s[alpha_s*cos2D + beta_s*sin_m + gamma_s*cos_m + delta_s*sin_y + epsilon_s*cos_y + const_s] * I(station=s)
+[22:32:55]       H1: residual = sum_s[eta_s*cosD + alpha_s*cos2D + ... + const_s] * I(station=s)
+[22:32:55]       NOTE: Forcing common systematics is INVALID because stations have disjoint temporal coverage.
+[22:32:55]       Common η = -4.0834e-04 ± 6.8076e-05 (6.00σ)
+[22:32:55]       F-test for station-specific vs common η: F(4, 25410) = 2.21, p = 0.0648
+[22:32:55]       → Cannot reject common η: stations are CONSISTENT with universal TEP signal
+[22:32:55]       Per-station η (from H1, for reference):
+[22:32:55]           Grasse: η=-4.416e-04 ± 7.400e-05 (5.97σ), P(η<0)=1.0000
+[22:32:55]              APO: η=-6.928e-05 ± 2.063e-04 (0.34σ), P(η<0)=0.6315
+[22:32:55]        McDonald2: η=-7.007e-04 ± 3.479e-04 (2.01σ), P(η<0)=0.9780
+[22:32:55]           Matera: η=+1.039e-03 ± 9.610e-04 (1.08σ), P(η<0)=0.1397
+[22:32:55]        Haleakala: η=-3.267e-03 ± 1.657e-03 (1.97σ), P(η<0)=0.9757
+[22:32:55]       Meta-analysis (Grasse+APO+McDonald2): η=-4.1079e-04 ± 6.8299e-05 (6.01σ)
+[22:32:55]       Cochran Q=3.61, p_het=0.1647, I²=44.6%
+[22:32:55]     --- Keplerian Inclusion Proxy (real INPOP residuals) ---
+[22:32:55]       Fit standard Keplerian basis {cos(M), sin(M)} then recover cos(D) on residuals.
+[22:32:55]       Keplerian-only R² = 0.0009, post-Kepler RMS = 61.64 mm
+[22:32:55]       η after Keplerian partialing (full systematics) = -3.8370e-04 ± 6.6191e-05 (5.80σ)
+[22:32:55]       η with Keplerian terms in joint full model = -4.3279e-04 ± 6.6977e-05 (6.46σ)
+[22:32:55]     Results saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/results/outputs/step_050_corrected_tep_analysis.json
+[22:32:55] ═══ ═══ Step 050 Complete ═══

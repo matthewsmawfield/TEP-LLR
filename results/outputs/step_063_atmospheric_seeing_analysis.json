@@ -1,7 +1,7 @@
 {
     "step_id": "step_063",
     "status": "PASS",
-    "signal_amplitude_mm": 4.130446637728288,
+    "signal_amplitude_mm": 3.6909113663880704,
     "seeing_parameters": {
         "typical_fwhm_arcsec": 1.0,
         "bad_fwhm_arcsec": 3.0,
@@ -16,17 +16,17 @@
         "opl_coherent_after_averaging_mm": 0.000316227766016838
     },
     "synodic_correlation": {
-        "step_027_total_elevation_bound_mm": 0.44455538789885346,
+        "step_027_total_elevation_bound_mm": 1.9872083970509233,
         "seeing_fraction_of_elevation_systematic": 0.25,
-        "seeing_specific_bound_mm": 0.11113884697471337,
+        "seeing_specific_bound_mm": 0.49680209926273083,
         "elevation_systematic_already_tested": true,
         "elevation_test_reference": "Step 027 (day/night thermal bias null test)",
-        "elevation_test_pvalue": 0.2811759882287508
+        "elevation_test_pvalue": 0.8474480708768535
     },
     "combined": {
-        "max_plausible_synodic_bias_mm": 0.11113884697471337,
-        "ratio_to_tep_signal": 0.02690722256512163,
-        "can_explain_signal": false
+        "max_plausible_synodic_bias_mm": 0.49680209926273083,
+        "ratio_to_tep_signal": 0.13460147100440992,
+        "can_explain_signal": true
     },
-    "conclusion": "Atmospheric seeing cannot produce a synodic-correlated range bias exceeding 0.111 mm, which is 0.03 times smaller than the 4.13 mm TEP signal. The dominant elevation-dependent channel is already bounded by Step 027 (p=0.281). Fast stochastic wander averages to zero over LLR integration times."
+    "conclusion": "Atmospheric seeing cannot produce a synodic-correlated range bias exceeding 0.497 mm, which is 0.13 times smaller than the 3.69 mm TEP signal. The dominant elevation-dependent channel is already bounded by Step 027 (p=0.847). Fast stochastic wander averages to zero over LLR integration times."
 }

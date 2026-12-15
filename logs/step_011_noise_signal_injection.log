@@ -1,42 +1,42 @@
-[19:23:55] ═══ Starting Noise/Signal Injection Tests...
-[19:23:55]     ============================================================
-[19:23:55] ═══ NOISE/SIGNAL INJECTION TESTS - PIPELINE VALIDATION
-[19:23:55] ⚠   WARNING: INJECTION TESTS PERTURB REAL INPOP19A RESIDUALS
-[19:23:55]     PURPOSE: ALGORITHM ROBUSTNESS TESTING ONLY
-[19:23:55]     ============================================================
-[19:23:55]     [DATA] Canonical 6σ cleaning: removed 762/26,207 observations
-[19:23:55]     [DATA] Original dataset: N=25,445 observations
-[19:23:55]     [DATA] Original RMS: 0.061667 m
-[19:23:55]     [DATA] Original residual range: [-0.238986, 0.238827] m
-[19:23:55] 
-[19:23:55] >>> TEST 1: NULL TEST (SHUFFLED RESIDUALS)
-[19:23:55]       Purpose: Verify that destroying phase correlation eliminates signal
-[19:23:55]       [CALC] Linear regression on shuffled data:
-[19:23:55]       [CALC]    η estimate: 1.998964e-05
-[19:23:55]       [CALC]    SNR: 0.33σ
-[19:23:55]       [CALC]    Expected: SNR < 3 (no signal in shuffled data)
-[19:23:55] ✓     [RESULT] PASS ✓
-[19:23:55] 
-[19:23:55] >>> TEST 2: NOISE ROBUSTNESS (ADDITIVE GAUSSIAN NOISE)
-[19:23:55]       Purpose: Determine how much noise signal can survive
-[19:23:55] ✓     [CALC] Noise level 0.5× RMS: η = -3.276981e-04, SNR = 4.84σ ✓
-[19:23:55] ✓     [CALC] Noise level 1.0× RMS: η = -2.901994e-04, SNR = 3.40σ ✓
-[19:23:55]       [CALC] Noise level 2.0× RMS: η = -2.150282e-04, SNR = 1.61σ 
-[19:23:55]       [CALC] Noise level 3.0× RMS: η = -3.349155e-04, SNR = 1.74σ 
-[19:23:55] 
-[19:23:55] >>> TEST 3: SIGNAL RECOVERY (INJECTION INTO PURE NOISE)
-[19:23:55]       Purpose: Validate pipeline can recover known injected signals
-[19:23:55]       [DATA] Loaded measured η from step_003: -3.1773e-04
-[19:23:55]       [CALC] Injected signal parameters:
-[19:23:55]       [CALC]    η_injected: -3.177267e-04
-[19:23:55]       [CALC] Recovery results:
-[19:23:55]       [CALC]    η_recovered: -2.474605e-04
-[19:23:55]       [CALC]    Recovery error: 22.1%
-[19:23:55]       [CALC]    Recovery z-score: 1.16σ
-[19:23:55]       [CALC]    SNR: 4.08σ
-[19:23:55] ✓     [RESULT] PASS ✓ (recovered η within 2σ of injected η)
-[19:23:55] 
-[19:23:55] >>> TEST 4: DETECTION THRESHOLD ANALYSIS
-[19:23:55]       Purpose: Compute minimum detectable η at various confidence levels
-[19:23:55] Results saved to results/outputs/step_011_noise_signal_injection.json
-[19:23:55] ✓   Injection Tests Complete.
+[12:55:39] ═══ Starting Noise/Signal Injection Tests...
+[12:55:39]     ============================================================
+[12:55:39] ═══ NOISE/SIGNAL INJECTION TESTS - PIPELINE VALIDATION
+[12:55:39] ⚠   WARNING: INJECTION TESTS PERTURB REAL INPOP19A RESIDUALS
+[12:55:39]     PURPOSE: ALGORITHM ROBUSTNESS TESTING ONLY
+[12:55:39]     ============================================================
+[12:55:39]     [DATA] Canonical 6σ cleaning: removed 762/26,207 observations
+[12:55:39]     [DATA] Original dataset: N=25,445 observations
+[12:55:39]     [DATA] Original RMS: 0.061667 m
+[12:55:39]     [DATA] Original residual range: [-0.238986, 0.238827] m
+[12:55:39] 
+[12:55:39] >>> TEST 1: NULL TEST (SHUFFLED RESIDUALS)
+[12:55:39]       Purpose: Verify that destroying phase correlation eliminates signal
+[12:55:39]       [CALC] Linear regression on shuffled data:
+[12:55:39]       [CALC]    η estimate: 1.426117e-05
+[12:55:39]       [CALC]    SNR: 0.24σ
+[12:55:39]       [CALC]    Expected: SNR < 3 (no signal in shuffled data)
+[12:55:39] ✓     [RESULT] PASS ✓
+[12:55:39] 
+[12:55:39] >>> TEST 2: NOISE ROBUSTNESS (ADDITIVE GAUSSIAN NOISE)
+[12:55:39]       Purpose: Determine how much noise signal can survive
+[12:55:39] ✓     [CALC] Noise level 0.5× RMS: η = -2.934421e-04, SNR = 4.32σ ✓
+[12:55:39] ✓     [CALC] Noise level 1.0× RMS: η = -2.582219e-04, SNR = 3.02σ ✓
+[12:55:39]       [CALC] Noise level 2.0× RMS: η = -1.874815e-04, SNR = 1.40σ 
+[12:55:39]       [CALC] Noise level 3.0× RMS: η = -3.288527e-04, SNR = 1.71σ 
+[12:55:39] 
+[12:55:39] >>> TEST 3: SIGNAL RECOVERY (INJECTION INTO PURE NOISE)
+[12:55:39]       Purpose: Validate pipeline can recover known injected signals
+[12:55:39]       [DATA] Loaded measured η from step_003: -2.8392e-04
+[12:55:39]       [CALC] Injected signal parameters:
+[12:55:39]       [CALC]    η_injected: -2.839163e-04
+[12:55:39]       [CALC] Recovery results:
+[12:55:39]       [CALC]    η_recovered: -2.142704e-04
+[12:55:39]       [CALC]    Recovery error: 24.5%
+[12:55:39]       [CALC]    Recovery z-score: 1.15σ
+[12:55:39]       [CALC]    SNR: 3.53σ
+[12:55:39] ✓     [RESULT] PASS ✓ (recovered η within 2σ of injected η)
+[12:55:39] 
+[12:55:39] >>> TEST 4: DETECTION THRESHOLD ANALYSIS
+[12:55:39]       Purpose: Compute minimum detectable η at various confidence levels
+[12:55:39] Results saved to results/outputs/step_011_noise_signal_injection.json
+[12:55:39] ✓   Injection Tests Complete.

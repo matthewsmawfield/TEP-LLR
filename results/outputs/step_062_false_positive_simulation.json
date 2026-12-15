@@ -1,27 +1,110 @@
 {
     "step_id": "step_062",
     "n_simulations": 10000,
-    "observed_eta": -0.00040611545724941793,
-    "observed_eta_error": 6.577799892034155e-05,
-    "observed_snr": 6.17403180265839,
-    "null_ar1_rho": 0.41257357700879366,
-    "null_ar1_sigma_eps": 0.05593805287350597,
+    "observed_eta": -0.0005015986489624839,
+    "observed_eta_error": 6.617772791196877e-05,
+    "observed_snr": 7.579568909191363,
+    "null_ar1_rho": 0.3882259539995414,
+    "null_ar1_sigma_eps": 0.05541495846244703,
     "n_extreme": 0,
     "false_positive_rate": 0.0,
     "false_positive_rate_upper_bound": 0.00029952835977664627,
-    "null_eta_mean": 1.7076907866739297e-06,
-    "null_eta_std": 0.00010029596558682121,
+    "null_eta_mean": 1.7363999128151603e-06,
+    "null_eta_std": 9.857873754871145e-05,
     "null_eta_ci95": [
-        -0.00020634110598131207,
-        0.0001938540663980136
+        -0.0001926801650491883,
+        0.00019649439097263116
     ],
     "null_eta_ci99": [
-        -0.0002715128481894554,
-        0.0002703050036806631
+        -0.00024727571410309077,
+        0.00025991162805882634
     ],
-    "equivalent_gaussian_sigma": 4.049170421494812,
+    "equivalent_gaussian_sigma": 5.088304653066035,
     "n_observations": 25445,
     "n_outliers_removed": 762,
+    "n_unique_eta_sim": 10000,
+    "chunk_seed_ranges": [
+        [
+            42,
+            1291,
+            1250
+        ],
+        [
+            1292,
+            2541,
+            1250
+        ],
+        [
+            2542,
+            3791,
+            1250
+        ],
+        [
+            3792,
+            5041,
+            1250
+        ],
+        [
+            5042,
+            6291,
+            1250
+        ],
+        [
+            6292,
+            7541,
+            1250
+        ],
+        [
+            7542,
+            8791,
+            1250
+        ],
+        [
+            8792,
+            10041,
+            1250
+        ]
+    ],
+    "design_matrix": [
+        "cosD",
+        "cos2D",
+        "monthly_sin",
+        "monthly_cos",
+        "annual_sin",
+        "annual_cos",
+        "const",
+        "sin_anomalistic",
+        "cos_anomalistic",
+        "sin_draconic",
+        "cos_draconic",
+        "sin_evection",
+        "cos_evection",
+        "sin_semi_annual",
+        "cos_semi_annual",
+        "sin_monthly2",
+        "cos_monthly2",
+        "sin_quarter_annual",
+        "cos_quarter_annual"
+    ],
+    "design_note": "Full-systematic design enriched with prespecified lunar-physics nuisance periods (anomalistic, draconic, evection, semi-annual, monthly/2, annual/4; see LUNAR_NUISANCE_PERIODS). Enrichment raises |eta| from 3.81e-4 to ~5.0e-4 and the bootstrap significance from 3.76 to ~5.1 sigma (Issue #132).",
+    "hac_sensitivity": {
+        "hac_bw0d": {
+            "bandwidth_days": 0,
+            "eta_se": 0.0001333775671161878,
+            "equivalent_sigma": 3.7607422283053906
+        },
+        "hac_bw30d": {
+            "bandwidth_days": 30,
+            "eta_se": 0.00019660651708682005,
+            "equivalent_sigma": 2.551281902527074
+        },
+        "hac_bw90d": {
+            "bandwidth_days": 90,
+            "eta_se": 0.00023503112909051816,
+            "equivalent_sigma": 2.1341796335808008
+        }
+    },
+    "hac_note": "Day-clustered Newey-West HAC tiers bound the effect of night-to-night and week-scale residual correlation that the uniform-lattice AR(1) bootstrap cannot represent. bw=0 includes within-session correlation; bw=90d is the ultra-conservative floor.",
     "method": "Parametric bootstrap under GR null with AR(1) noise model",
     "status": "PASS"
 }

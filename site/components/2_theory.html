@@ -5,8 +5,8 @@
         The Temporal Equivalence Principle (TEP) is a scalar-tensor theory in
         which proper time becomes a dynamical field $\phi=\bar\phi+M_{\rm Pl}u$ that couples to the
         local mass density. In this framework, matter couples to the canonical unified
-        metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu} + B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$, where $A_{\rm sp}(u_{\rm drift}) =
-        \exp(\beta_A u_{\rm drift})=\exp(-u_{\rm drift})$ is the cosmological spatial ruler factor and $A_{\rm loc}(u_{\rm grav})=\exp(\beta_A u_{\rm grav})$ rescales the local $(3+1)$ ADM lapse along $U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$ at unstretched spatial 3-metric $\tilde\gamma_{ij}=\gamma_{ij}$ at fixed cosmic epoch ($A_{\rm sp}(t_0)=1$; Paper 0, §2.2, Step 80). The rate at which
+        metric $\tilde{g}_{\mu\nu} = -A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu} + B_{\rm eff}(\phi,X)\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$, where $A_{\rm sp}(u_{\rm drift}) =
+        \exp(\beta_A u_{\rm drift})=\exp(-u_{\rm drift})$ is the cosmological spatial ruler factor and $A_{\rm loc}(u_{\rm grav})=\exp(\beta_A u_{\rm grav})$ rescales the local $(3+1)$ ADM lapse along $U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$ with reciprocal spatial 3-metric $\tilde\gamma_{ij}=A_{\rm loc}^{-2}(u_{\rm grav})\gamma_{ij}$ at fixed cosmic epoch ($A_{\rm sp}(t_0)=1$; Paper 0, §2.2). The rate at which
         proper time accumulates depends on the local value of $\phi$, which in
         turn is determined by the matter sources, potential, kinetic response
         and boundary conditions. The nonlinear kinetic operator suppresses the
@@ -16,7 +16,7 @@
         microscopic screening laws.
     </p>
 
-<p><strong>Screening projection notice.</strong> Screening in TEP is represented at theory level by the environmental operator S_Σ(E). Quantities such as ρ_T, R_T(M), S_⊕(r), compactness Φ/c^2, local stellar density, thermal epoch, coherence length, proximity, and boundary geometry are domain-specific projections of E, not independent screening mechanisms and not interchangeable universal thresholds.</p>
+<p><em>Screening projection notice.</em> Screening in TEP is represented at theory level by the environmental operator $\mathcal{S}_\Sigma(\mathcal{E})$. Quantities such as $\rho_T$, $R_T(M)$, $S_\oplus(r)$, compactness $\Phi/c^2$, local stellar density, thermal epoch, coherence length, proximity, and boundary geometry are domain-specific projections of $\mathcal{E}$, not independent screening mechanisms and not interchangeable universal thresholds.</p>
 
 
     <h3>2.1 The Nordtvedt Effect</h3>
@@ -63,7 +63,7 @@
         gravitational self-binding; it is distinct from the fitted synodic residual. TEP's universal conformal coupling $A(\phi)$ preserves the
         Weak Equivalence Principle (all non-gravitational processes couple to
         the same matter metric $\tilde{g}_{\mu\nu}$, consistent with the TEP framework paper, Paper 0,
-        §7.2). However, the <em>Strong</em> Equivalence Principle may be
+        §7). However, the <em>Strong</em> Equivalence Principle may be
         violated through the suppression of Temporal Shear.
     </p>
 
@@ -76,50 +76,8 @@
         by itself a measurement of a body's conserved source charge.
     </p>
 
-    <p>The compactness-squared and volumetric constructions below are retained as historical and phenomenological checks. They are not derivations of the operative kinetic operator or of the measured $\eta_{\rm resid}$. The canonical response and the coupled-field diagnostic are evaluated separately below; the empirical residual analysis does not depend on adopting the historical compactness model.</p>
-
     <p>
-        For two bodies with different compactness (Earth and Moon), the
-        differential acceleration in an external gravitational field $a_0$
-        produces a Nordtvedt-like range modulation. In an unscreened toy baseline
-        scaling simply with surface compactness, the differential coupling would be:
-    </p>
-
-    <div class="equation">
-        \begin{equation} \label{eq:effective_coupling_diff} \Delta\alpha_{\rm eff} = \alpha_{\rm eff,\oplus} - \alpha_{\rm
-        eff,{\rm Moon}} \approx \alpha_0 \left[ \left(\frac{\Phi}{c^2}\right)_\oplus
-        - \left(\frac{\Phi}{c^2}\right)_{\rm Moon} \right] \end{equation}
-    </div>
-
-    <p>
-        Substituting this naive compactness scaling and defining the residual-channel
-        parameter $\eta_{\rm resid}$ (the TEP-specific residual
-        amplitude, distinct from the standard Nordtvedt parameter $\eta_N = 2\alpha_0^2/(1+\alpha_0^2)$,
-        which vanishes under screening) yields the toy baseline:
-    </p>
-
-    <div class="equation">
-        \begin{equation} \label{eq:tep_prediction} \eta_{\rm resid} \approx \frac{\delta a}{a_0} \approx \alpha_0^2 \left[
-        \left(\frac{\Phi_\oplus}{c^2}\right)^2 - \left(\frac{\Phi_{\rm
-        Moon}}{c^2}\right)^2 \right] \end{equation}
-    </div>
-
-    <p>
-        where $\Phi_{\oplus}/c^2 \approx 7 \times 10^{-10}$ is Earth's compactness
-        and $\Phi_{\rm Moon}/c^2 \approx 3 \times 10^{-11}$ is the Moon's
-        compactness. As established below (Section 2.1), this naive surface-compactness baseline yields
-        $\eta_{\rm resid} \sim 10^{-18}$ at the bare coupling — and $\lesssim 3\times10^{-29}$
-        once the screened solar source charge is folded in — and serves only as a null check confirming that
-        bare surface compactness cannot drive the LLR anomaly. The negative response
-        assigned by the volumetric model in Eq.&nbsp;($\ref{eq:volumetric_suppression}$)
-        is a property of that phenomenological construction, not a separately
-        established sign prediction of the kinetic field-to-range map.
-    </p>
-
-    <p>
-        Second, in the Damour&ndash;Esposito-Far&egrave;se (DEF) scalar-tensor
-        framework the Nordtvedt parameter is linear in the sensitivity
-        difference:
+        In the Damour&ndash;Esposito-Far&egrave;se (DEF) scalar-tensor framework, the mediated differential-fall Nordtvedt parameter between two bodies of gravitational self-energy sensitivities $s_\oplus$ and $s_{\rm Moon}$ is
     </p>
 
     <div class="equation">
@@ -129,114 +87,43 @@
     </div>
 
     <p>
-        where $s_\oplus$ and $s_{\rm Moon}$ are the gravitational self-energies
-        (sensitivities) of Earth and the Moon. The TEP-specific volumetric
-        model adopted here uses a different functional form that integrates
-        interior density profiles against the saturation scale $\rho_T$:
-    </p>
-
-    <div class="equation">
-        \begin{equation} \label{eq:eta_from_alpha_eff}
-        \eta \approx \alpha_{\rm eff,\oplus}^2 - \alpha_{\rm eff,{\rm Moon}}^2 .
-        \end{equation}
-    </div>
-
-    <p>
-        Substituting Eq.&nbsp;($\ref{eq:effective_coupling_diff}$) into
-        Eq.&nbsp;($\ref{eq:eta_from_alpha_eff}$) yields the TEP prediction in
-        Eq.&nbsp;($\ref{eq:tep_prediction}$). Earth's deeper potential well flattens
-        Temporal Topology more strongly than the Moon's, suppressing Temporal
-        Shear and yielding a significantly smaller effective coupling.
-    </p>
-
-    <p>
-        Two theoretically distinct estimates are evaluated. The
-        <em>compactness-squared</em> expression above uses only the surface
-        compactness differential, evaluated with
-        $(\alpha_0 S_\Sigma^{(\odot)})^2$ as the effective squared coupling.
-        Even at the Cassini ceiling $|\alpha_0 S_\Sigma^{(\odot)}| \lesssim 1.6\times10^{-5}$
-        ($S_\Sigma^{(\odot)} \lesssim 1.15\times10^{-5}$ under the unified unstretched-space metric, or $5.8\times10^{-6}$ on the isotropic benchmark, with $\alpha_0 = \sqrt{2}\,\beta_A = -\sqrt{2}$; Paper 0, Step 80), and
-        $\Delta(\Phi^2/c^4) \approx 5\times10^{-19}$, this
-        gives $\eta_{\rm resid} \approx \alpha_0^2 S_\Sigma^{(\odot)\,2}\,\Delta(\Phi^2/c^4)
-        \lesssim (1.6\times10^{-5})^2\times5\times10^{-19}
-        \approx 1.3\times10^{-28}$ ($3\times10^{-29}$ on the isotropic benchmark) &mdash; essentially zero. This baseline is not a
-        physical prediction for LLR; it is a consistency check that confirms
-        the measured $\eta_{\rm resid}$ cannot arise from the bare coupling alone. $\eta_{\rm resid}$ is an
-        emergent observable response coefficient, not a microscopic parameter.
-    </p>
-
-    <p>
-        The <em>phenomenological</em> TEP prediction is obtained from the
-        volumetric suppression model, which integrates interior
-        density profiles rather than surface compactness:
+        whereas naive surface-compactness scaling ($\Delta(\Phi^2/c^4)\approx 5\times 10^{-19}$ with $\Phi_\oplus/c^2\approx 7\times 10^{-10}$ and $\Phi_{\rm Moon}/c^2\approx 3\times 10^{-11}$) folded against a Cassini-screened solar source charge $|\alpha_0 S_\Sigma^{(\odot)}|\lesssim 1.6\times 10^{-5}$ yields $\eta_{\rm resid}\lesssim 1.3\times 10^{-28}$ — confirming that bare surface compactness cannot drive a millimetre-scale LLR signal. An earlier phenomenological volumetric benchmark integrated interior PREM density profiles against the terrestrial saturation scale $\rho_T \approx 20\text{ g/cm}^3$ (Paper 6):
     </p>
 
     <div class="equation">
         \begin{equation} \label{eq:volumetric_suppression} \eta_{\rm resid} \approx \alpha_{\rm eff}^{(\oplus-{\rm Moon})} \left(
         \langle(\rho/\rho_T)^3\rangle_\oplus -
-        \langle(\rho/\rho_T)^3\rangle_{\rm Moon} \right) \end{equation}
+        \langle(\rho/\rho_T)^3\rangle_{\rm Moon} \right) , \end{equation}
     </div>
 
     <p>
-        Using physical parameters from the TEP framework paper (Paper 0, Jakarta v0.16): the canonical bare scalar-tensor coupling $\alpha_0 = -\sqrt{2}$ (DEF normalisation, $\alpha_0 = \sqrt{2}\,\beta_A$ with $\beta_A = -1$), an illustrative effective Earth&ndash;Moon coupling $\alpha_{\rm eff}^{(\oplus-{\rm Moon})} \approx 3 \times 10^{-3}$, and a simplified PREM density model with $\rho_T \approx 20$ g/cm³ from GNSS
-        calibration (Paper 6) yielding an Earth-Moon shielding differential
-        $\Delta\langle(\rho/\rho_T)^3\rangle \approx 3.22\times10^{-2}$. The phenomenological volumetric model prediction is therefore $\eta_{\rm resid} \approx (-3 \times 10^{-3}) \times (3.22 \times 10^{-2}) \approx -9.7 \times 10^{-5}$, agreeing in sign and order of magnitude but underestimating the measured headline value by a factor of approximately four; the magnitude match is contingent on the illustrative $\alpha_{\rm eff}$ and is not a test of the theory. This
-        phenomenological volumetric model supplies a negative response in the
-        $10^{-4}$ regime under its assumed weighting and normalization.
-        It does not yet provide a first-principles, parameter-free
-        prediction of $\eta_{\rm resid}$. The headline precision-weighted estimate
-        $\eta_{\rm resid} = -3.91\times10^{-4}$ and the naïve OLS robustness check
-        $\eta_{\rm resid} = -3.18\times10^{-4}$ lie in the same order-of-magnitude
-        regime, but the phenomenological model
-        uncertainties — PREM simplification, the exponent in $(\rho/\rho_T)^3$,
-        $\rho_T = 20 \pm 7$ g/cm³, and the illustrative nature of the
-        $\alpha_{\rm eff}^{(\oplus-{\rm Moon})}$ normalization — preclude a precision comparison at this stage.
+        giving $(-3\times 10^{-3})\times(3.22\times 10^{-2})\approx -9.7\times 10^{-5}$ at the illustrative effective response normalization $\alpha_{\rm eff}^{(\oplus-{\rm Moon})}\approx 3\times 10^{-3}$ (compare the precision-weighted headline $\eta_{\rm resid} = -3.50\times 10^{-4}$ and $\cos D$-only OLS $\eta_{\rm resid} = -2.84\times 10^{-4}$). This historical volumetric ansatz is superseded by the master-action potential and kinetic derivations below.
     </p>
 
     <p>
-        Step 83 separates the historical volumetric weighting from the
-        equilibrium-depth relation supplied by the potential sector
-        (Paper 0 v0.16, Appendix E). The quartic
-        matter-branch potential pins the equilibrium interior level as
+        First, the quartic matter-branch potential (Paper 0 v0.19, Appendix E) pins the equilibrium interior level as
         $\phi_{\min}(\rho) \propto \rho^{1/3}$ — the derived density response is
         the cube root, not the cube — supplying the depth-bookkeeping factor
         $S_A = \min[1,(\bar\rho/\rho_T)^{1/3}]$:
         $S_A^{(\oplus)} = 0.650$ ($0.43$–$0.88$ across the $\rho_T$ band) at $\bar\rho_\oplus = 5.49$ g/cm³ versus
         $S_A^{(\rm Moon)} = 0.550$ ($0.36$–$0.75$ across the $\rho_T$ band) at $\bar\rho_{\rm Moon} = 3.33$ g/cm³, an equilibrium-depth
-        differential $\Delta S_A=0.100$, not a replacement for the illustrative
-        $\alpha_{\rm eff}$ in a force or range equation. Volume-integrated over the same PREM-style profiles,
-        the derived pinning differential $\Delta\langle(\rho/\rho_T)^{1/3}\rangle = 8.8\times10^{-2}$
-        likewise supersedes the phenomenological $\Delta\langle(\rho/\rho_T)^3\rangle = 3.22\times10^{-2}$
-        (which over-concentrates the weighting on the core). The $S_A$ factors
-        record where each body's equilibrium interior level sits; they are not
-        the excursion-transmission factor. The corrected static boundary
-        calculation in Paper 0, Appendix E R17, separates infinitesimal
-        susceptibilities from finite-excursion responses and does not establish
-        a universal lunar transmission. Under the canonical unified metric
-        $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$
-        ($U_\mu\equiv-\nabla_\mu\bar\phi/\sqrt{2\bar X}$, reducing at fixed cosmic epoch $A_{\rm sp}(t_0)=1$ to $\tilde g_{\mu\nu}=g_{\mu\nu}-(A_{\rm loc}^2(u_{\rm grav})-1)U_\mu U_\nu+B(\phi)\Pi_\mu^\alpha\Pi_\nu^\beta\nabla_\alpha\phi\nabla_\beta\phi$), where the optical refractive index is
-        $n(x)\simeq 1-2\Phi_N/c^2-\beta_A u_{\rm grav}(x)$, both the Cassini Shapiro delay and the direct
+        differential $\Delta S_A=0.100$ (volume-integrated PREM differential $\Delta\langle(\rho/\rho_T)^{1/3}\rangle = 8.8\times10^{-2}$). Second, under the canonical unified $\sigma=1$ reciprocal metric
+        $\tilde g_{\mu\nu}=-A_{\rm loc}^2(u_{\rm grav}(\mathbf x))U_\mu U_\nu+A_{\rm loc}^{-2}(u_{\rm grav}(\mathbf x))A_{\rm sp}^2(u_{\rm drift}(t,\mathbf x))\Pi_{\mu\nu}+B_{\rm eff}(\phi,X)\bigl[\nabla_\mu\phi\nabla_\nu\phi-(U\cdot\nabla\phi)^2 U_\mu U_\nu\bigr]$
+        ($U_\mu\equiv-\nabla_\mu\theta/\sqrt{-(\nabla\theta)^2}$, reducing at fixed cosmic epoch $A_{\rm sp}(t_0)=1$ to $\tilde\gamma_{ij}=A_{\rm loc}^{-2}(u_{\rm grav})\gamma_{ij}$; Paper 0, §2.2), where the optical refractive index is
+        $n(x)\simeq 1-2\Phi_N/c^2-2\beta_A u_{\rm grav}(x)=1-2\Phi_{\rm dyn}(x)/c^2$, both the Cassini Shapiro delay and the direct
         scalar optical delay along the Earth&ndash;Moon laser path sample the same solar field
-        $u_\odot(r)$. Step 83 evaluates both observables on the single solved two-branch solar
-        profile $(k/\sqrt{2})q y^2+q^2 y^3=1$ ($k=16.03$, $g_t=cH_0/2$): at solar conjunction
-        ($1.6\,R_\odot$), $y_{\rm tb}(1.6\,R_\odot)=2.16\times10^{-8}$ gives
-        $\gamma_{\rm PPN}-1=-2\beta_A^2 y_{\rm tb}/(1+2\beta_A^2 y_{\rm tb})=-4.32\times10^{-8}$
-        (passing Cassini by $532\times$), while at $1\text{ AU}$ the same solution gives
+        $u_\odot(r)$. Evaluating both observables on the single solved two-branch solar
+        profile $(k/\sqrt{2})q y^2+q^2 y^3=1$ ($k=16.03$, $g_t=cH_0/2$): on canonical $\sigma=1$ linear $\gamma_{\rm PPN}-1\equiv 0$ identically at $B_{\rm eff}=0$ (with kinetically dressed disformal coupling at natural $B_0=+1$ contributing $\delta\gamma_{\rm disf}=+4.62\times10^{-8}$ at $1.6\,R_\odot$, passing Cassini by $498\times$, while the historical $\sigma=0$ diagnostic gives $y_{\rm tb}(1.6\,R_\odot)=2.16\times10^{-8}$ and $\gamma_{\rm PPN}-1=-4.32\times10^{-8}$), and at $1\text{ AU}$ the same solution gives
         $y_{\rm tb}(1\text{ AU})=1.47\times10^{-5}$, suppressing the Earth&ndash;Moon scalar
         excursion to $\delta u_\odot^{\rm tb}=7.43\times10^{-16}\cos D$ and the direct two-way
-        scalar optical path delay to $\delta r_{\rm path}^{\rm tb}=-\tfrac12 L\,\delta u_\odot^{\rm tb}\cos D
-        =-1.43\times10^{-4}\text{ mm}\cos D$ ($\eta_{\rm tb}=-1.10\times10^{-8}$, $3.4\times10^4$
-        times smaller than the measured $\eta_{\rm resid}$ and consistent with direct-fit LLR bounds).
-        Conversely, if the solar scalar field $u_\odot(r)$ along the optical path were unscreened
-        ($y=1$, $\delta\phi_\odot=2.536\times10^{-11}\cos D$), it would give
-        $\gamma_{\rm PPN}-1=-2/3$ at Cassini. Because at a fixed cosmic epoch inside the screened Solar System ($A_{\rm sp}(t_0)=1$) TEP's spatial 3-metric
-        $\tilde\gamma_{ij}=\gamma_{ij}=(1-2\Phi_N/c^2)\delta_{ij}$ is identical to GR's
-        (&ldquo;unstretched&rdquo; in Paper 0 denoting the absence of an additional local scalar factor
-        $A_{\rm loc}^2(u_{\rm grav})$ on $\gamma_{ij}$, not the absence of GR's Newtonian spatial curvature),
+        scalar optical path delay to $\delta r_{\rm path}^{\rm tb}=-L\,\delta u_\odot^{\rm tb}\cos D=-2.86\times 10^{-4}\text{ mm}\cos D$ ($-0.29\text{ nm}\cos D$, $\eta_{\rm tb}=-2.20\times10^{-8}$, $1.6\times10^4$
+        times smaller than the measured $\eta_{\rm resid}$ and fully consistent with direct-fit LLR bounds).
+        Because at a fixed cosmic epoch inside the screened Solar System ($A_{\rm sp}(t_0)=1$, $|\delta u_{\rm grav,\odot}|\sim 7.4\times 10^{-16}$) TEP's spatial 3-metric
+        $\tilde\gamma_{ij}=A_{\rm loc}^{-2}(u_{\rm grav})\gamma_{ij}=(1-2\Phi_N/c^2)\delta_{ij}+O(10^{-15})$ matches GR's
+        up to the screened $O(10^{-15})$ scalar perturbation,
         the external solar Newtonian potential differential $\Delta\Phi_{N,\odot}/c^2=2.536\times10^{-11}\cos D$
-        enters the BCRS$\to$GCRS transformation identically in TEP and GR. The $-4.851\text{ mm}\cos D$
-        scale ($\eta_{\rm ceiling}=-3.732\times10^{-4}$ at $T_{\rm Moon}=0.99685$, endpoint ceiling
-        $L\,\delta\phi_{\rm eff}=9.702$ mm; Step 083) is therefore retained strictly as an unscreened
+        enters the BCRS$\to$GCRS transformation identically in TEP and GR. The $-9.702\text{ mm}\cos D$
+        scale ($\eta_{\rm ceiling}=-7.463\times10^{-4}$ on $\sigma=1$, or $-4.851\text{ mm}\cos D$, $\eta_{\rm ceiling}=-3.732\times10^{-4}$ on the $\sigma=0$ half-path comparator at $T_{\rm Moon}=0.99685$) is therefore retained strictly as an unscreened
         reference ceiling (excluded as a direct solar scalar gradient by Cassini), not as a
         derived BCRS$\to$GCRS coordinate residual, and the quantitative mapping of the measured
         post-fit $\eta_{\rm resid}$ awaits a source-level integrator refit.
@@ -262,7 +149,7 @@
 
     <p>
         <em>Nested unit-term control.</em> The retained master-action control's
-        screening closure (Paper 0 v0.16, Appendix E R11) derives the nested
+        screening closure (Paper 0 v0.19, Appendix E R11) derives the nested
         pairwise response $\mathcal{R}(s) = \mathcal{S}_\Sigma(X_{\rm env})^2\,y(s)$
         — the flux-conserving shear profile $y[1+y^2(r_*/r)^4]=1$ propagated with
         the ambient inverse-stiffness factor at both vertices of the pair, with
@@ -270,7 +157,7 @@
         3.4\times10^{-10}$ m s$^{-2}$. For the Earth–Moon pair — a hierarchical
         system embedded in Earth's nonlinear field plus the solar field at 1 AU —
         the dominant-member contribution makes the vertex factors asymptotically
-        equal to the profile value (the identity $2X_{\rm dom}/\Lambda_X^4=(1-y)/y$),
+        equal to the profile value (the identity $2X_{\rm dom}/\Lambda_T^4=(1-y)/y$, with derived cosmic-drift scale $\Lambda_T = \sqrt{M_{\rm Pl}H_{\rm drift}/c} = 1.91\text{ meV}$),
         with the external ambients deepening the suppression further, returning
         $\mathcal{R} \simeq 2.2\times10^{-15}$ (the quartic-limit bookkeeping
         $y^3 \sim s^4$ gives $1.6\times10^{-14}$, the corpus's earlier
@@ -317,12 +204,46 @@
         addresses.
     </p>
 
-    <p>Finite-body bridge geometry is tested separately in Step 084 (<code>results/outputs/step_084_earth_moon_solar_bridge.json</code>). Radial baseline and two-branch flux laws are evaluated for uniform-density Earth and Moon sources at the measured separation, then combined with a locally uniform solar-gradient background over five orientations. Under this explicitly matched-profile ansatz, exact collinearity permits an exterior bridge cancellation: the two-branch local $P_{,X}$ reaches its numerical $10^{-8}$ regulator from a solar-background value near $6.8\times10^4$. The transverse configuration retains the ambient stiffness, while $P_{,X}&lt;1$ occurs only within about $0.020^\circ$ of collinearity. This identifies a sharply defined nonlinear boundary channel rather than an additional detected force. Superposed isolated profiles are not the solution of the coupled nonlinear three-source equation; the local minimum alone determines neither integrated scalar charge nor a synodic range perturbation. The INPOP19a estimate $\eta_{\rm resid}=(-4.06\pm0.66)\times10^{-4}$ from Step 056 is the empirical comparator, not an output of Step 084. Paper 0 supplies the common kinetic operator and test-probe scope; the finite-body and ranging calculation belongs to this paper.</p>
+    <p>Finite-body bridge geometry is tested separately in Step 084 (<code>results/outputs/step_084_earth_moon_solar_bridge.json</code>). Radial baseline and two-branch flux laws are evaluated for uniform-density Earth and Moon sources at the measured separation, then combined with a locally uniform solar-gradient background over five orientations. Under this explicitly matched-profile ansatz, exact collinearity permits an exterior bridge cancellation: the two-branch local $P_{,X}$ reaches its numerical $10^{-8}$ regulator from a solar-background value near $6.8\times10^4$. The transverse configuration retains the ambient stiffness, while $P_{,X}&lt;1$ occurs only within about $0.020^\circ$ of collinearity. This identifies a sharply defined nonlinear boundary channel rather than an additional detected force. Superposed isolated profiles are not the solution of the coupled nonlinear three-source equation; the local minimum alone determines neither integrated scalar charge nor a synodic range perturbation. The INPOP19a estimate $\eta_{\rm resid}=(-3.81\pm0.66)\times10^{-4}$ from Step 056 is the empirical comparator, not an output of Step 084. Paper 0 supplies the common kinetic operator and test-probe scope; the finite-body and ranging calculation belongs to this paper.</p>
 
     <p>Step 086 (<code>results/outputs/step_086_earth_moon_coupled_pde.json</code>) supplies the coupled solve that Step 084's ansatz only diagnoses: the nonlinear two-source equation is integrated in a uniform solar-gradient background at the two axisymmetric syzygy configurations (Full Moon $u_0&gt;0$ and New Moon $u_0&lt;0$), on the finite-volume cylinder discretisation shared with Paper 0. Smoothed Earth and Moon source charges and per-sector solar gradients are solved by damped Newton iteration to relative residual $&lt;10^{-6}$; the Gaussian source widths and grid do not resolve the actual body interiors or the solar tidal variation. At Full Moon ($u_0&gt;0$, where terrestrial and solar gradients add between Earth and Moon and the lunar-side saddle lies inside the smoothed source width), the field along the pair axis stays solar-dominated with $|\nabla\phi|_{\min}\approx335\,g_t$ ($P_{,X}\sim1.2\times10^{5}$); at New Moon ($u_0&lt;0$, where terrestrial and solar gradients oppose between the bodies), the axial gradient crosses zero at $z/d\approx0.432$ (axial cell-centre minimum $|\nabla\phi|_{\min}\approx36.3\,g_t$, $P_{,X}\sim1.7\times10^{3}$), but off-axis transverse gradients keep the resolved $P_{,X}&lt;1$ volume fraction at $0.0$ in both orientations. An isolated axial saddle point therefore does not unscreen a macroscopic corridor or relax Solar-System range constraints. Step 084's orientation scan remains an ansatz diagnostic, not a rigorous bound on the nonlinear off-axis solution. Physical finite-source matching and the range-model projection delimit application to LLR.</p>
 
     <p>
-        The cosD-only baseline $\eta_{\rm resid} = -3.18\times10^{-4}$ is also ~14&times; larger than the standard scalar-tensor
+        <em>Lunar interior saturation geometry and two-closure BVP audit (Steps 087–092).</em>
+        At the fixed terrestrial calibration $\rho_T = 20 \pm 7\text{ g/cm}^3$ (Paper 6), the geometric
+        saturation radius of the Moon is $R_T(M_{\rm Moon}) = (3M_{\rm Moon}/4\pi\rho_T)^{1/3} =
+        957.1^{+147.8}_{-91.1}\text{ km}$, corresponding to a selenocentric depth of $780.3\text{ km}$
+        with a $1\sigma$ depth window of $[632.5,\,871.4]\text{ km}$ covering $17.5\%$ of the lunar
+        mantle span and volumetric screening ratios $S_{\rm Moon} = R_T/R_{\rm Moon} = 0.551$ versus
+        $S_\oplus = 0.651$ ($\Delta S = 0.100$; Step 087,
+        <code>results/outputs/step_087_lunar_saturation_geometry.json</code>). To test whether the
+        scalar field exhibits a dynamical transition at this radius rather than geometric bookkeeping
+        alone, Step 088 (<code>results/outputs/step_088_lunar_interior_bvp.json</code>) ports both
+        Paper-6 Step-14/Step-16 interior operators onto the 10-layer seismic density profile of
+        Weber et al. (2011; $R_{\rm CMB} = 330\text{ km}$, $\rho_{\rm mantle} = 3.3\text{–}3.4\text{ g/cm}^3$,
+        $\rho_{\rm core} = 5.1\text{–}8.0\text{ g/cm}^3$). The core-anchored Picard comparison in Steps 088 and 092 puts the centroid at $1{,}017$–$1{,}029$ km. This uses an imposed central value and a reduced stiffness. For a regular centre with no point source, the integrated scalar flux must vanish as $r\to0$. A singular gradient $|u'|\propto r^{-2/3}$ gives finite nonzero $r^2|u'|^3$ on the high-gradient branch and cannot supply that boundary condition.</p>
+    <p>Step 094 applies the two-branch finite-volume equation of Paper 0 and the multipole response of Paper 6, Step 17, to the same smoothed Weber layers. At $200$ lunar radii the central excursion is $6.53\times10^{-8}$ of equilibrium. The gradient centroid is $1{,}331.7$ km (depth $405.7$ km), outside the geometric $R_T$ window. Doubling the grid from 8,000 to 16,000 nodes changes the centroid by less than $0.001$ km. With matched angular distances and fractional radial coverage the conditional shell and distributed-source lengths are $1{,}111$ and $1{,}026$ km. Their lunar-to-terrestrial ratios of $0.269$ and $0.273$ are closer to the radius ratio $0.273$ than to the cube-root mass ratio $0.231$. These projections assume the same angular source statistics. A lunar clock network could test that assumption. The geometric radius, gradient centroid and fitted angular scale are distinct observables.</p>
+    <p> Published lunar interior features (Step 089; Weber et al. 2011 $738\text{ km}$
+        velocity discontinuity, Chang et al. 2026 $800\text{–}1{,}100\text{ km}$ high-conductivity zone) and
+        the 65 measured-depth deep moonquake nests of Nakamura (2005; Step 090;
+        mean depth $958.0\text{ km}$, mean radius $779.4\text{ km}$, median radius $791.4\text{ km}$)
+        cluster in the radius range $707\text{–}907\text{ km}$, and show no excess inside the $[632.5,\,871.4]\text{ km}$ depth window against a
+        uniform-support null ($16/65 = 24.6\%$, $z = -0.61$). These geophysical comparisons are
+        therefore non-discriminating at current $\rho_T = 20 \pm 7\text{ g/cm}^3$ precision
+        ($17.5\%$ a-priori mantle coverage and zero mid-mantle bulk density jump in Weber 2011)
+        pending direct cislunar clock-correlation measurements or farside symmetry tests. Finally, Step 091
+        (<code>results/outputs/step_091_external_ep_constraint.json</code>) registers the Ke et al. (2026)
+        direct EP limits ($\Delta(m_g/m_i)_{\rm EM} = (0.900 \pm 3.183)\times 10^{-14}$ on EPM21),
+        yielding $\alpha_S &lt; 7.27\times 10^{-13}$ ($2\sigma$) per unit $\Delta S = 0.100$ and
+        confirming that the Step-085 nested kinetic prediction ($\Delta_{\rm EM} = 1.99\times 10^{-15}$)
+        satisfies the tightest external bound with a $36.5\times$ safety margin, while Step 093
+        (<code>results/outputs/step_093_blue_ghost_mission1_audit.json</code>; Section 5.20) integrates
+        the Blue Ghost Mission 1 Mare Crisium empirical results across LuGRE cislunar GNSS timing,
+        LMS non-PKT electromagnetic sounding, and NGLR-1 single-corner laser ranging.
+    </p>
+
+    <p>
+        The cosD-only baseline $\eta_{\rm resid} = -2.84\times10^{-4}$ is also ~14&times; larger than the standard scalar-tensor
         benchmark estimate $\eta_{\rm BD} = 2\alpha_0^2/(1+\alpha_0^2) \approx 2.3\times10^{-5}$ evaluated at the standard
         unscreened Cassini bound $\alpha_0 \lesssim 3.4\times10^{-3}$, consistent with the interpretation that the LLR
         observable response absorbs contributions from the TEP screening
@@ -357,11 +278,11 @@
         The predicted amplitude scales linearly: $|\delta r| = 13 |\eta_{\rm resid}|$
         meters. For the order-of-magnitude estimate $\eta_{\rm resid} \sim 10^{-4}$, this
         gives $\sim$1.3 mm. The headline precision-weighted estimate
-        ($\eta_{\rm resid} = -3.91 \times 10^{-4}$, Section 4.1) predicts an amplitude
-        of $\sim$5.1 mm, while the leverage-excised robustness check
-        ($\eta_{\rm resid} \approx -3.6 \times 10^{-4}$) predicts $\sim$4.7 mm and the
-        naïve cosD-only OLS robustness check ($\eta_{\rm resid} \approx -3.18 \times
-        10^{-4}$) yields $\sim$4.13 mm. These amplitudes are small compared to
+        ($\eta_{\rm resid} = -3.50 \times 10^{-4}$, Section 4.1) predicts an amplitude
+        of $\sim$4.55 mm, while the Cook's-Distance-excised full-systematic robustness check
+        ($\eta_{\rm resid} \approx -3.73 \times 10^{-4}$) predicts $\sim$4.85 mm and the
+        naïve cosD-only OLS robustness check ($\eta_{\rm resid} \approx -2.84 \times
+        10^{-4}$) yields $\sim$3.69 mm. These amplitudes are small compared to
         the centimetre-level residual RMS, but with 26,207 observations over 35
         years, statistical averaging provides sensitivity well below the
         per-observation noise floor.
@@ -370,7 +291,7 @@
     <h3>2.3 Continuous Gradient Suppression and the Saturation Scale</h3>
 
     <p>
-        The operative v0.16 shear-screening mechanism is the nonlinear kinetic
+        The operative v0.19 shear-screening mechanism is the nonlinear kinetic
         response $P_{,X}$ of the solved scalar gradient. Density, compactness
         and $\rho_T$ are environmental diagnostics, not independent microscopic
         screening laws. The canonical Earth–Moon pairwise benchmark is strongly

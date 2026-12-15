@@ -1,9 +1,9 @@
-[13:59:49] ═══ Step 042: Formal Multiple Testing Correction
-[13:59:51]     Collected 51 significance tests from the analysis pipeline
-[13:59:51] ✓   
-The pipeline collected 51 significance measures. Of these, 4 are independent hypotheses and 47 are sensitivity analyses (same hypothesis, different estimator). Multiple-testing correction is applied only to the independent hypotheses. The headline precision-weighted full-systematic detection (6.94σ) is the primary analysis on the full INPOP19a dataset. Sensitivity analyses (bootstrap, permutation, Theil-Sen, leverage excision, station splits) validate robustness but do not constitute additional independent hypothesis tests. Correcting only independent hypotheses, the primary detection remains significant.
-[13:59:51]     
+[12:57:22] ═══ Step 042: Formal Multiple Testing Correction
+[12:57:24]     Collected 51 significance tests from the analysis pipeline
+[12:57:24] ✓   
+The pipeline collected 51 significance measures. Of these, 4 are independent hypotheses and 47 are sensitivity analyses (same hypothesis, different estimator). Multiple-testing correction is applied only to the independent hypotheses. The headline precision-weighted full-systematic detection (11.27σ) is the primary analysis on the full INPOP19a dataset. Sensitivity analyses (bootstrap, permutation, Theil-Sen, leverage excision, station splits) validate robustness but do not constitute additional independent hypothesis tests. Correcting only independent hypotheses, the primary detection remains significant.
+[12:57:24]     
 ======================================================================
-[13:59:51] ✓   Step 042 completed successfully
-[13:59:51]     ======================================================================
-[13:59:51] Results saved to results/outputs/step_042_multiple_testing_correction.json
+[12:57:24] ✓   Step 042 completed successfully
+[12:57:24]     ======================================================================
+[12:57:24] Results saved to results/outputs/step_042_multiple_testing_correction.json

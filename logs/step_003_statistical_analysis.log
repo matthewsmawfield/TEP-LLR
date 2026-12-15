@@ -1,60 +1,60 @@
-[19:23:28] ═══ ═══ Starting Step 003: Statistical Analysis...
-[19:23:28]     ═══ STEP PURPOSE: Primary TEP Nordtvedt parameter estimation using OLS and Bayesian MCMC methods
-[19:23:28]     ═══ METHOD: Unweighted OLS regression + Bayesian MCMC with emcee sampler
-[19:23:28]     ═══ PARAMETERS: 6σ-equivalent (MAD-based) outlier cleaning, 32 walkers, 5000 steps, 1000 burn-in
-[19:23:28]     ═══ DATA SUMMARY
-[19:23:28]         Dataset: N = 26,207 observations
-[19:23:28]         Stations: 5 (APO, Grasse, Matera, McDonald2, Haleakala)
-[19:23:28]     Applied 6σ-equivalent (MAD-based) outlier cleaning: removed 762/26207 outliers
-[19:23:28]         Cleaned dataset: N = 25,445 observations
-[19:23:28]     Rows sorted by date_julian (+ station) for AR(1) / lag-1 diagnostics.
-[19:23:28]     ═══ ANALYSIS TRACE
-[19:23:28] >>> >>> Performing unweighted OLS regression
-[19:23:28]         Unweighted Regression Complete (N=25445, DOF=25443):
-[19:23:28]           RSS = 9.665854e+01
-[19:23:28]           χ²_red = 0.003799
-[19:23:28]           Birge Ratio = 0.062
-[19:23:28]           Condition Number κ(R) = 2.11e+00
-[19:23:28]           Final η = -3.17726664e-04 ± 6.05193844e-05
-[19:23:28] >>> >>> Running Bayesian MCMC analysis
-[19:23:28]         Number of walkers: 32
-[19:23:28]         Total steps: 5000
-[19:23:28]         Burn-in steps: 1000
-[19:23:28]         Initial position: η=-3.17726664e-04, b=-1.05020579e-03
-[19:23:43]     ═══ MCMC CONVERGENCE DIAGNOSTICS
-[19:23:43]         Autocorrelation time: 34.53
-[19:23:43]         Steps per autocorr: 115.8
-[19:23:43]         Acceptance fraction: 0.717
-[19:23:43]         Convergence status: CONVERGED
-[19:23:43] >>> >>> Performing AR(1) GLS regression (autocorrelation-aware error estimation)
-[19:23:43]     AR(1) GLS Regression Results:
-[19:23:43]       η (GLS) = -3.26475575e-04 ± 9.00011560e-05
-[19:23:43]       η (GLS, cluster-robust) = -3.26475575e-04 ± 9.47856832e-05
-[19:23:43]       Cluster-robust SE inflation: 1.05x
-[19:23:43]       AR(1) parameter ρ = 0.4162 ± 0.0057
-[19:23:43]       Durbin-Watson = 1.168
-[19:23:43]       Interpretation: Significant autocorrelation
-[19:23:43]     ═══ RESULTS SUMMARY
-[19:23:43]         OLS η: -3.17726664e-04 ± 6.05193844e-05
-[19:23:43]         MCMC η: -2.88166054e-04 ± 6.60715776e-05
-[19:23:43]         AR(1) GLS η: -3.26475575e-04 ± 9.00011560e-05
-[19:23:43]         AR(1) GLS η (cluster-robust): -3.26475575e-04 ± 9.47856832e-05
-[19:23:43]         Cluster-robust SNR: 3.44σ
-[19:23:43]         AR(1) parameter ρ: 0.4162 ± 0.0057
-[19:23:43]         Durbin-Watson: 1.168
-[19:23:43]         SNR (MCMC): 4.36σ
-[19:23:43]         Status: DETECTION
-[19:23:43]     ═══ INTERPRETATION
-[19:23:43]         The negative η indicates TEP Nordtvedt violation is present
-[19:23:43]         Statistical significance: 4.36σ (DETECTION)
-[19:23:43]         Convergence: CONVERGED
-[19:23:43]         Temporal autocorrelation: ρ = 0.4162 (DW = 1.168)
-[19:23:43]         Autocorrelation impact: Error inflation factor = 0.73x if significant
-[19:23:43]         Limitations: OLS is unweighted (Birge ratio diagnostic); MCMC uses fixed station-specific sigma_m
-[19:23:43]     ═══ REPRODUCIBILITY
-[19:23:43]         Output file: results/outputs/step_003_statistical_analysis.json
-[19:23:43]         MCMC walkers: 32
-[19:23:43]         MCMC steps: 5000
-[19:23:43]         MCMC burn-in: 1000
-[19:23:43] Results saved to results/outputs/step_003_statistical_analysis.json
-[19:23:43] ✓   Statistical Analysis Complete. SNR = 4.4σ
+[15:25:00] ═══ ═══ Starting Step 003: Statistical Analysis...
+[15:25:00]     ═══ STEP PURPOSE: Primary TEP Nordtvedt parameter estimation using OLS and Bayesian MCMC methods
+[15:25:00]     ═══ METHOD: Unweighted OLS regression + Bayesian MCMC with emcee sampler
+[15:25:00]     ═══ PARAMETERS: 6σ-equivalent (MAD-based) outlier cleaning, 32 walkers, 5000 steps, 1000 burn-in
+[15:25:00]     ═══ DATA SUMMARY
+[15:25:00]         Dataset: N = 26,207 observations
+[15:25:00]         Stations: 5 (APO, Grasse, Matera, McDonald2, Haleakala)
+[15:25:00]     Applied 6σ-equivalent (MAD-based) outlier cleaning: removed 762/26207 outliers
+[15:25:00]         Cleaned dataset: N = 25,445 observations
+[15:25:00]     Rows sorted by date_julian (+ station) for AR(1) / lag-1 diagnostics.
+[15:25:00]     ═══ ANALYSIS TRACE
+[15:25:00] >>> >>> Performing unweighted OLS regression
+[15:25:00]         Unweighted Regression Complete (N=25445, DOF=25443):
+[15:25:00]           RSS = 9.667990e+01
+[15:25:00]           χ²_red = 0.003800
+[15:25:00]           Birge Ratio = 0.062
+[15:25:00]           Condition Number κ(R) = 2.11e+00
+[15:25:00]           Final η = -2.83916259e-04 ± 6.06219312e-05
+[15:25:00] >>> >>> Running Bayesian MCMC analysis
+[15:25:00]         Number of walkers: 32
+[15:25:00]         Total steps: 5000
+[15:25:00]         Burn-in steps: 1000
+[15:25:00]         Initial position: η=-2.83916259e-04, b=-9.69747126e-04
+[15:25:13]     ═══ MCMC CONVERGENCE DIAGNOSTICS
+[15:25:13]         Autocorrelation time: 30.52
+[15:25:13]         Steps per autocorr: 131.1
+[15:25:13]         Acceptance fraction: 0.716
+[15:25:13]         Convergence status: CONVERGED
+[15:25:13] >>> >>> Performing AR(1) GLS regression (autocorrelation-aware error estimation)
+[15:25:13]     AR(1) GLS Regression Results:
+[15:25:13]       η (GLS) = -2.96169792e-04 ± 9.00897769e-05
+[15:25:13]       η (GLS, cluster-robust) = -2.96169792e-04 ± 3.28593436e-05
+[15:25:13]       Cluster-robust SE inflation: 0.36x
+[15:25:13]       AR(1) parameter ρ = 0.4155 ± 0.0057
+[15:25:13]       Durbin-Watson = 1.169
+[15:25:13]       Interpretation: Significant autocorrelation
+[15:25:13]     ═══ RESULTS SUMMARY
+[15:25:13]         OLS η: -2.83916259e-04 ± 6.06219312e-05
+[15:25:13]         MCMC η: -2.76846959e-04 ± 6.65240926e-05
+[15:25:13]         AR(1) GLS η: -2.96169792e-04 ± 9.00897769e-05
+[15:25:13]         AR(1) GLS η (cluster-robust): -2.96169792e-04 ± 3.28593436e-05
+[15:25:13]         Cluster-robust SNR: 9.01σ
+[15:25:13]         AR(1) parameter ρ: 0.4155 ± 0.0057
+[15:25:13]         Durbin-Watson: 1.169
+[15:25:13]         SNR (MCMC): 4.16σ
+[15:25:13]         Status: DETECTION
+[15:25:13]     ═══ INTERPRETATION
+[15:25:13]         The negative η indicates TEP Nordtvedt violation is present
+[15:25:13]         Statistical significance: 4.16σ (DETECTION)
+[15:25:13]         Convergence: CONVERGED
+[15:25:13]         Temporal autocorrelation: ρ = 0.4155 (DW = 1.169)
+[15:25:13]         Autocorrelation impact: Error inflation factor = 0.74x if significant
+[15:25:13]         Limitations: OLS is unweighted (Birge ratio diagnostic); MCMC uses fixed station-specific sigma_m
+[15:25:13]     ═══ REPRODUCIBILITY
+[15:25:13]         Output file: results/outputs/step_003_statistical_analysis.json
+[15:25:13]         MCMC walkers: 32
+[15:25:13]         MCMC steps: 5000
+[15:25:13]         MCMC burn-in: 1000
+[15:25:13] Results saved to results/outputs/step_003_statistical_analysis.json
+[15:25:13] ✓   Statistical Analysis Complete. SNR = 4.2σ

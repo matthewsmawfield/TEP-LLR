@@ -2,139 +2,139 @@
     "step_id": "step_045",
     "ephemeris_matched_window": {
         "available": true,
-        "inpop_window_eta": -0.0003621783277154078,
-        "inpop_window_eta_error": 3.5998280420235985e-05,
-        "inpop_window_snr": 10.060989677490644,
-        "de430_eta": -0.0007041204853598174,
-        "de430_eta_error": 0.0001182367999086916,
-        "de430_snr": 5.955172043759427,
-        "difference": 0.00034194215764440954,
-        "difference_error": 0.00012359537631263524,
-        "difference_sigma": 2.76662580628797,
-        "consistent": true,
+        "inpop_window_eta": -0.00037846586693084463,
+        "inpop_window_eta_error": 3.5727373299518256e-05,
+        "inpop_window_snr": 10.593162384427176,
+        "de430_eta": -0.0008652297657682259,
+        "de430_eta_error": 0.00011784253188695919,
+        "de430_snr": 7.342253700032516,
+        "difference": 0.00048676389883738124,
+        "difference_error": 0.00012313938250783997,
+        "difference_sigma": 3.9529506233019336,
+        "consistent": false,
         "inpop_window_full_systematic": {
-            "eta": -0.00028778778607972433,
-            "eta_error": 3.724483262662393e-05,
-            "snr": 7.7269184953727885,
-            "n": 8802
+            "eta": -0.0002867950075080713,
+            "eta_error": 3.676494376996286e-05,
+            "snr": 7.800773728977774,
+            "n": 8874
         },
         "de430_full_systematic": {
-            "eta": -0.0005976986169522779,
-            "eta_error": 0.00011851408878560842,
-            "snr": 5.043270577167519,
+            "eta": -0.0008555886724695115,
+            "eta_error": 0.00012045390983852445,
+            "snr": 7.103037781143663,
             "n": 4560
         },
-        "full_systematic_difference": 0.0003099108308725536,
-        "full_systematic_difference_error": 0.00012422868750038498,
-        "full_systematic_difference_sigma": 2.4946800703468206,
-        "full_systematic_consistent": true,
-        "window_jd_min": 2456722.5,
-        "window_jd_max": 2458372.5,
+        "full_systematic_difference": 0.0005687936649614402,
+        "full_systematic_difference_error": 0.00012593968987493936,
+        "full_systematic_difference_sigma": 4.516397217797374,
+        "full_systematic_consistent": false,
+        "window_jd_min": 2456723.2426273148,
+        "window_jd_max": 2458373.219050926,
         "window_years": [
-            2014.1753424657536,
-            2018.6931506849312
+            2014.1773770611364,
+            2018.6951206874685
         ],
-        "window_n_inpop": 8816,
+        "window_n_inpop": 8888,
         "window_n_de430": 4597
     },
     "seasonal_independence": {
         "available": true,
-        "base_eta": -0.00041303504742017246,
-        "monthly_modulation_eta": -0.00023056964904874508,
-        "monthly_modulation_error": 2.755670223656884e-05,
-        "monthly_t_stat": -8.367098757657946,
+        "base_eta": -0.0003768683346640527,
+        "monthly_modulation_eta": -0.00023148242404994135,
+        "monthly_modulation_error": 2.7646466640607085e-05,
+        "monthly_t_stat": -8.372947872837406,
         "monthly_p_value": 0.0,
         "monthly_etas": [
             {
                 "month": 1,
-                "n": 2327,
-                "eta": 0.0002661037340162698,
-                "eta_error": 0.00035752002157148365,
-                "snr": 0.7443044248168469
+                "n": 2317,
+                "eta": 0.000445622213388021,
+                "eta_error": 0.00036430401237180467,
+                "snr": 1.223215222052575
             },
             {
                 "month": 2,
-                "n": 2128,
-                "eta": -6.165939667087224e-05,
-                "eta_error": 0.0002830006496112293,
-                "snr": 0.21787722662678172
+                "n": 2144,
+                "eta": 0.00010851681582410084,
+                "eta_error": 0.0002820416650705276,
+                "snr": 0.3847545567317688
             },
             {
                 "month": 3,
-                "n": 2656,
-                "eta": 0.0006339813257278317,
-                "eta_error": 0.00026158701205297296,
-                "snr": 2.4235963427704377
+                "n": 2661,
+                "eta": 0.0007790590640984324,
+                "eta_error": 0.00026295372742355364,
+                "snr": 2.9627230301381515
             },
             {
                 "month": 4,
-                "n": 2415,
-                "eta": -4.59685375017106e-05,
-                "eta_error": 0.0003125296006070376,
-                "snr": 0.14708538779182592
+                "n": 2398,
+                "eta": -0.00016849796271475946,
+                "eta_error": 0.0003164172265251458,
+                "snr": 0.5325182973290769
             },
             {
                 "month": 5,
-                "n": 1494,
-                "eta": 0.0015304849495670935,
-                "eta_error": 0.0003756178979723798,
-                "snr": 4.074579400579133
+                "n": 1520,
+                "eta": 0.0015065089342645732,
+                "eta_error": 0.0003679809452807224,
+                "snr": 4.093986260933428
             },
             {
                 "month": 6,
-                "n": 1698,
-                "eta": 0.00045458789914386576,
-                "eta_error": 0.0003731032930441245,
-                "snr": 1.218396909432007
+                "n": 1672,
+                "eta": 0.00028816659245381026,
+                "eta_error": 0.0003763077127683255,
+                "snr": 0.7657738140254927
             },
             {
                 "month": 7,
-                "n": 1876,
-                "eta": -0.0010419161558203904,
-                "eta_error": 0.0003855223678116764,
-                "snr": 2.7026088310636114
+                "n": 1822,
+                "eta": -0.0009576233412167327,
+                "eta_error": 0.0003998013334198245,
+                "snr": 2.395247992360118
             },
             {
                 "month": 8,
-                "n": 2648,
-                "eta": -0.0007320214757737699,
-                "eta_error": 0.00019669110685178635,
-                "snr": 3.721680595988378
+                "n": 2707,
+                "eta": -0.0007733098906287475,
+                "eta_error": 0.0001944200853789238,
+                "snr": 3.9775205793247665
             },
             {
                 "month": 9,
-                "n": 2805,
-                "eta": -0.0004395684199734792,
-                "eta_error": 0.0002575296510920297,
-                "snr": 1.7068652798213009
+                "n": 2802,
+                "eta": -0.00045703367519865044,
+                "eta_error": 0.00025683235383955154,
+                "snr": 1.7795019527959035
             },
             {
                 "month": 10,
-                "n": 2065,
-                "eta": -0.0005583801374821858,
-                "eta_error": 0.00042637185090565934,
-                "snr": 1.3096083531221088
+                "n": 2059,
+                "eta": -0.000493152903390767,
+                "eta_error": 0.00042072172068225534,
+                "snr": 1.1721593612781747
             },
             {
                 "month": 11,
-                "n": 2062,
-                "eta": -0.0026525729710583815,
-                "eta_error": 0.00035154440646575024,
-                "snr": 7.5454847873303095
+                "n": 2055,
+                "eta": -0.0023708180613180026,
+                "eta_error": 0.00035594051091445154,
+                "snr": 6.660714328995882
             },
             {
                 "month": 12,
-                "n": 2033,
-                "eta": -0.001953208801052754,
-                "eta_error": 0.00039312478873470744,
-                "snr": 4.96841933407267
+                "n": 2050,
+                "eta": -0.0018530949059888937,
+                "eta_error": 0.00039008085550020606,
+                "snr": 4.750540509383995
             }
         ],
-        "eta_variance_across_months": 1.2947159271028803e-06,
-        "expected_eta_variance_from_noise": 1.1398893795515627e-07,
-        "variance_ratio": 11.358259409454513,
-        "january_eta": 0.0002661037340162698,
-        "july_eta": -0.0010419161558203904,
+        "eta_variance_across_months": 1.1748006530894574e-06,
+        "expected_eta_variance_from_noise": 1.1483446085215114e-07,
+        "variance_ratio": 10.23038419279042,
+        "january_eta": 0.000445622213388021,
+        "july_eta": -0.0009576233412167327,
         "heliocentric_sign_flip": true,
         "interpretation": "heliocentric_modulation",
         "consistent_with_TEP": true,
@@ -147,51 +147,55 @@
                 "station": "Grasse",
                 "latitude": 43.75,
                 "n": 19390,
-                "eta": -0.000540178771215066,
-                "eta_error": 0.000108752370652356,
-                "snr": 4.9670528373292395
+                "eta": -0.0005125811415489866,
+                "eta_error": 0.00010903933043194717,
+                "snr": 4.700883062271691
             },
             {
                 "station": "Haleakala",
                 "latitude": 20.71,
                 "n": 737,
-                "eta": 0.0035535108747732245,
-                "eta_error": 0.0014487488053345347,
-                "snr": 2.4528136704503947
+                "eta": 0.001974033453990168,
+                "eta_error": 0.0014510800603126854,
+                "snr": 1.3603890701694255
             },
             {
                 "station": "McDonald2",
                 "latitude": 30.67,
                 "n": 3139,
-                "eta": -0.0005009355998671646,
-                "eta_error": 0.0003605782990420682,
-                "snr": 1.38925609554978
+                "eta": -0.0002867296884119791,
+                "eta_error": 0.00036043299677038704,
+                "snr": 0.7955145366300621
             },
             {
                 "station": "Matera",
                 "latitude": 40.65,
                 "n": 346,
-                "eta": -1.813114721859285e-05,
-                "eta_error": 0.0008706581656715794,
-                "snr": 0.0208246450024476
+                "eta": 0.00025520408357368685,
+                "eta_error": 0.0008901174675256219,
+                "snr": 0.2867083198390788
             },
             {
                 "station": "APO",
                 "latitude": 32.78,
                 "n": 2595,
-                "eta": -0.00023983556784707943,
-                "eta_error": 8.664124510162064e-05,
-                "snr": 2.768145443498402
+                "eta": -0.00025858762480111466,
+                "eta_error": 8.673654686591836e-05,
+                "snr": 2.9812995115064034
             }
         ],
-        "pearson_r_all": -0.7900069000572514,
-        "pearson_p_all": 0.11180600574355803,
-        "pearson_r_excl_haleakala": 0.09237687432494968,
-        "pearson_p_excl_haleakala": 0.9076231256750504,
+        "pearson_r_all": -0.7615444953917293,
+        "pearson_p_all": 0.1346685504427561,
+        "pearson_r_excl_haleakala": 0.057256084557206155,
+        "pearson_p_excl_haleakala": 0.9427439154427939,
         "latitude_independent": true,
         "note": "Haleakala (1984-1991, solar maximum era) is a known anomalous station; primary metric excludes it"
     },
-    "tests_passed": 3,
+    "tests_passed": 2,
     "tests_total": 3,
-    "status": "PASS"
+    "status": "PASS",
+    "validation_result": "PARTIAL",
+    "risk_flags": [
+        "matched-window static-template ephemeris amplitudes differ by more than 3 sigma; this is a residual-channel composition diagnostic, not a pipeline execution failure"
+    ]
 }

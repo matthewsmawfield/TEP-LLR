@@ -1,7 +1,7 @@
 {
     "step_id": "step_038",
     "description": "Critiques North Atlantic tidal resonance explanation for lunar recession anomaly",
-    "timestamp": "2026-05-17T19:25:16.946395",
+    "timestamp": "2026-12-06T12:56:50.001330",
     "references": {
         "lunar_recession_literature": "3.82 \u00b1 0.07 cm/yr (LLRE)",
         "tidal_rhythmites": "~1.7 cm/yr historical average",
@@ -54,14 +54,14 @@
             },
             "testability": {
                 "description": "TEP makes specific predictions beyond post-hoc fitting",
-                "perihelion_enhancement": "Perihelion \u03b7 = -2.8082e-04 versus aphelion subset; 1.42\u03c3 cosD-only differential (Step 022)",
+                "perihelion_enhancement": "Perihelion \u03b7 = -1.9194e-04 versus aphelion subset; 0.92\u03c3 cosD-only differential (Step 022)",
                 "heliocentric_scaling": "1/r\u2299 dependence testable",
                 "cross_domain": "GNSS, JWST, stellar dynamics consistency"
             },
             "fine_tuning": {
                 "description": "TEP requires no fine-tuning of continental geometry",
                 "natural_parameters": "\u03b1\u2080 \u2248 0.55 from stellar dynamics (Paper 12)",
-                "suppression_density": "\u03c1_c \u2248 20 g/cm\u00b3 from multiple independent probes",
+                "suppression_density": "\u03c1_T \u2248 20 g/cm\u00b3 from multiple independent probes",
                 "universal_coupling": "A(\u03c6) applies to all matter universally"
             }
         },

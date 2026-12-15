@@ -4,65 +4,65 @@
     "peak_frequencies": {
         "static_ratio_synodic": 0.9999959999199985
     },
-    "empirical_modulation_depth": 1.6797847232264278,
-    "perihelion_aphelion_differential_sigma": 1.419099139037726,
+    "empirical_modulation_depth": 1.4727564955172552,
+    "perihelion_aphelion_differential_sigma": 0.9152961710253332,
     "primary_model_m1": {
         "modulation_depth_m": 1.0,
-        "sideband_power_D_minus_Lprime": 0.159846809430667,
-        "sideband_power_D_plus_Lprime": 0.024291917921967127,
-        "static_power_D_minus_Lprime": 0.013430250084126485,
-        "power_ratio_tep_to_static": 11.901997984355745,
+        "sideband_power_D_minus_Lprime": 0.15715883919753595,
+        "sideband_power_D_plus_Lprime": 0.022083177544017576,
+        "static_power_D_minus_Lprime": 0.012815238039055477,
+        "power_ratio_tep_to_static": 12.263435038707954,
         "theoretical_sideband_fraction_pct": 33.33
     },
     "modulation_depth_sweep": [
         {
             "modulation_depth_m": 0.017,
-            "sideband_power_D_minus_Lprime": 0.014678312816284109,
-            "sideband_power_D_plus_Lprime": 0.02458085112860734,
-            "static_power_D_minus_Lprime": 0.013430250084126485,
-            "power_ratio_tep_to_static": 1.092929225021114,
+            "sideband_power_D_minus_Lprime": 0.013985162244060215,
+            "sideband_power_D_plus_Lprime": 0.025222457783919176,
+            "static_power_D_minus_Lprime": 0.012815238039055477,
+            "power_ratio_tep_to_static": 1.0912916483829094,
             "theoretical_sideband_fraction_pct": 0.01
         },
         {
             "modulation_depth_m": 0.1,
-            "sideband_power_D_minus_Lprime": 0.02191158652204642,
-            "sideband_power_D_plus_Lprime": 0.01655699861134343,
-            "static_power_D_minus_Lprime": 0.013430250084126485,
-            "power_ratio_tep_to_static": 1.6315099409760223,
+            "sideband_power_D_minus_Lprime": 0.020842103056495177,
+            "sideband_power_D_plus_Lprime": 0.017177444255344416,
+            "static_power_D_minus_Lprime": 0.012815238039055477,
+            "power_ratio_tep_to_static": 1.6263531736965928,
             "theoretical_sideband_fraction_pct": 0.5
         },
         {
             "modulation_depth_m": 0.5,
-            "sideband_power_D_minus_Lprime": 0.07756720804999857,
-            "sideband_power_D_plus_Lprime": 0.00047693653536329326,
-            "static_power_D_minus_Lprime": 0.013430250084126485,
-            "power_ratio_tep_to_static": 5.7755594694157635,
+            "sideband_power_D_minus_Lprime": 0.07511118540681062,
+            "sideband_power_D_plus_Lprime": 0.00016684192220854562,
+            "static_power_D_minus_Lprime": 0.012815238039055477,
+            "power_ratio_tep_to_static": 5.861083904793902,
             "theoretical_sideband_fraction_pct": 11.11
         },
         {
             "modulation_depth_m": 1.0,
-            "sideband_power_D_minus_Lprime": 0.159846809430667,
-            "sideband_power_D_plus_Lprime": 0.024291917921967127,
-            "static_power_D_minus_Lprime": 0.013430250084126485,
-            "power_ratio_tep_to_static": 11.901997984355745,
+            "sideband_power_D_minus_Lprime": 0.15715883919753595,
+            "sideband_power_D_plus_Lprime": 0.022083177544017576,
+            "static_power_D_minus_Lprime": 0.012815238039055477,
+            "power_ratio_tep_to_static": 12.263435038707954,
             "theoretical_sideband_fraction_pct": 33.33
         },
         {
-            "modulation_depth_m": 1.68,
-            "sideband_power_D_minus_Lprime": 0.23544129768794275,
-            "sideband_power_D_plus_Lprime": 0.0781000702443056,
-            "static_power_D_minus_Lprime": 0.013430250084126485,
-            "power_ratio_tep_to_static": 17.530671150064148,
-            "theoretical_sideband_fraction_pct": 58.53
+            "modulation_depth_m": 1.47,
+            "sideband_power_D_minus_Lprime": 0.21527790842379174,
+            "sideband_power_D_plus_Lprime": 0.05837641972076469,
+            "static_power_D_minus_Lprime": 0.012815238039055477,
+            "power_ratio_tep_to_static": 16.79858834987808,
+            "theoretical_sideband_fraction_pct": 51.93
         }
     ],
     "sideband_period_days": 32.12808656716507,
     "geophysical_isolation": {
         "evection_period_days": 31.81,
         "Mm_tide_period_days": 27.55,
-        "rayleigh_resolution_cpd": 7.710087692138248e-05,
+        "rayleigh_resolution_cpd": 7.710002181636206e-05,
         "sideband_evection_separation_cpd": 0.0003112409976764839,
-        "separation_exceeds_rayleigh_by": 4.036802305035354
+        "separation_exceeds_rayleigh_by": 4.0368470766169455
     },
-    "conclusion": "The TEP dynamic suppression model deposits significant sideband power at D\u00b1l' frequencies (32.13 days). The modulation depth m is empirically calibrated against Step 022 perihelion/aphelion data (m\u22481.68; m=1.0 used conservatively). At m=1.0, 33% of the signal power resides in sidebands where standard static-\u03b7 solvers lack degrees of freedom. The D-l' sideband at 32.13d is spectrally isolated from lunar evection (31.81d) by 4\u00d7 the Rayleigh resolution."
+    "conclusion": "The TEP dynamic suppression model deposits significant sideband power at D\u00b1l' frequencies (32.13 days). The modulation depth m is empirically calibrated against Step 022 perihelion/aphelion data (m\u22481.47; m=1.0 used conservatively). At m=1.0, 33% of the signal power resides in sidebands where standard static-\u03b7 solvers lack degrees of freedom. The D-l' sideband at 32.13d is spectrally isolated from lunar evection (31.81d) by 4\u00d7 the Rayleigh resolution."
 }

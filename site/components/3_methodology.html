@@ -1,5 +1,9 @@
 <div class="methodology">
     <h2>3. Data and Methods</h2>
+<h3>UTC epochs and hardware-era precision weights</h3>
+<p>MINI observation epochs are decoded as complete UTC YYYYMMDDhhmmss values, including the concatenated prefix format. Decimal-year labels are retained as metadata rather than used as observation times. DE430 epochs are independently checked against the fractional-day column within two seconds. All 26,207 INPOP and 4,597 DE430 rows decode successfully.</p>
+<p>The primary Step 050 noise model partitions Grasse at 1986.5, 1994, 2009 and 2015, and APO at 2010, using the historical boundaries in Step 030. A full-design pilot fit removes the fitted carrier and nuisance terms; within-era MAD scales supply inverse-variance weights, with a 30-observation minimum and station fallback. The partition is not optimized for η or significance. The output retains station-only weighting as a separate sensitivity, and reports station-cluster and calendar-month-cluster diagnostics. Estimated noise scales do not themselves calibrate extreme tail probabilities; Step 064-PI retains station-block resampling only as a diagnostic; with five highly unequal stations it is not an adequate inferential benchmark because resampling can delete or duplicate Grasse's dominant phase coverage.</p>
+
 
     <h3>3.1 Data</h3>
 
@@ -40,7 +44,7 @@
         dominate the uncleaned covariance. The same $6\sigma$ MAD criterion is applied to both
         ephemerides and was fixed prior to the residual-channel fit. Once this standard outlier cleaning
         is applied (removing 37 observations, 0.8%), the cleaned DE430 archive ($N = 4{,}560$)
-        recovers $\eta_{\rm resid} = -7.04 \times 10^{-4} \pm 1.18 \times 10^{-4}$ at $5.96\sigma$,
+        recovers $\eta_{\rm resid} = -8.65 \times 10^{-4} \pm 1.18 \times 10^{-4}$ at $7.34\sigma$,
         independently confirming the negative synodic modulation found in INPOP19a.
         The primary detection analysis relies on the INPOP19a ephemeris due to its 35.5-year
         baseline (Section 4.1); detailed DE430 outlier and sideband behavior are presented
@@ -77,7 +81,7 @@
         estimate, all null-hypothesis simulations, and the Bayesian posterior — can
         be reproduced bit-for-bit from the repository using
         <code>seed&nbsp;=&nbsp;42</code> and the provided
-        <code>run_pipeline.sh</code> script.
+        <code>scripts/steps/run_all_steps.py</code> runner.
     </p>
 
     <h4>3.1.4 Statistical Power Criteria for Station Classification</h4>
@@ -151,7 +155,7 @@
 
     <h4>3.2.2 Amplitude Interpretation</h4>
     <p>
-        The headline residual coefficient corresponds to approximately $5.1$ mm
+        The headline residual coefficient corresponds to approximately $4.55$ mm
         in this normalization. It is measured by the regression, not supplied
         as a kinetic-theory prediction from Earth–Moon compactness. Historical
         effective-response estimates are separated from the suppressed force
@@ -163,7 +167,7 @@
 
     <h4>3.3.1 Overview of Analysis Pipeline</h4>
     <p>
-        The analysis employs a comprehensive seven-group pipeline of 91 scripts designed to detect and validate the TEP Nordtvedt signal with maximum statistical rigor:
+        The analysis employs a comprehensive nine-group pipeline of 99 scripts designed to detect and validate the TEP Nordtvedt signal with maximum statistical rigor:
     </p>
 
     <table>
@@ -203,13 +207,13 @@
             <tr>
                 <td>E</td>
                 <td>033–046b, 049–054, 057, 059–064-SRP</td>
-                <td>Advanced Defensibility & Cross-Validation</td>
+                <td>Advanced Defensibility &amp; Cross-Validation</td>
                 <td>Quantitative η prediction, dust sensitivity, station balance, clean subset, CMB robustness suite, Haleakala fluctuation, Grasse sufficiency, Gaussian process extraction, systematic sensitivity (known-systematic MC null tests; adversarial PCA/GP nuisance search; era$\times$station$\times$lunation grid; blind 5-fold year cross-validation), orbital SRP bounds (064-SRP), atmospheric seeing</td>
             </tr>
             <tr>
                 <td>F</td>
                 <td>014–015, 040–043, 055–056, 062–066, 064-PI</td>
-                <td>Results Consolidation & Spectral Validation</td>
+                <td>Results Consolidation &amp; Spectral Validation</td>
                 <td>Inter-station meta-analysis, unified results table, multiple-testing correction, ephemeris absorption simulation, orthogonality proof, sideband survival, high-dimensional absorption test, false-positive simulation, outlier sensitivity, prediction-interval calibration (064-PI)</td>
             </tr>
             <tr>
@@ -217,6 +221,18 @@
                 <td>067–071</td>
                 <td>Advanced Estimator Corrections</td>
                 <td>Cluster-robust AR(1) combined standard errors, weighted robust M-estimator, rolling η(t) environmental correlation, DE430 full environmental model, stratified equal-N test</td>
+            </tr>
+            <tr>
+                <td>H</td>
+                <td>072–078</td>
+                <td>Residual-Channel Meta-Inference</td>
+                <td>Leave-one-station-out sensitivity, Laplace Bayes factor, wild cluster bootstrap, generic PPN mapping test, directional sky scan, Gaussian-process formal model comparison, phase-locked explanation test</td>
+            </tr>
+            <tr>
+                <td>I</td>
+                <td>080–093</td>
+                <td>Theory-Bridge and External Consistency</td>
+                <td>Haleakala confound audit, ephemeris amplitude decomposition, tide-libration forward model, clock-channel amplitude, Earth–Moon–solar bridge, nested LLR constraint, coupled Earth–Moon PDE, lunar saturation geometry, lunar interior two-closure BVP, transition atlas, moonquake catalogue, external equivalence-principle constraint, Compton-consistency sweep, Blue Ghost Mission 1 multi-payload audit</td>
             </tr>
         </tbody>
     </table>
@@ -420,7 +436,7 @@
         published per-shot uncertainties $\sigma_m$ (Section 4.9), the true
         reduced chi-square is $\chi^2_{\rm red} = 0.48$, reflecting slightly
         conservative published error bars. In both conventions $R_B &lt; 1$, so the
-        Birge guard applies no downward rescaling and the nominal $6.94\sigma$
+        Birge guard applies no downward rescaling and the nominal $11.27\sigma$
         WLS significance is evaluated straight from the regression covariance
         matrix. All reported p-values are two-tailed.
     </p>
@@ -430,7 +446,7 @@
         A synodic-only Bayesian layer (emcee; Foreman-Mackey et al. 2013) uses
         heteroskedastic Gaussian likelihood with archive $\sigma_i$ and uniform
         priors $\eta \in [-10^{-2}, +10^{-2}]$, $b \in [-0.1, +0.1]$ m. The MCMC analysis
-        runs separate chains for four documented $\eta$ priors (Table 4.18.1)
+        runs separate chains for four documented $\eta$ priors (Table 4.21.1)
         and evaluates the Savage–Dickey ratio at $\eta=0$ with multiple KDE
         bandwidths. This layer is secondary to the cluster-robust frequentist
         headline and the linearized integrator extraction.
@@ -548,7 +564,7 @@
         included in the ephemeris model. A genuine TEP contribution could be
         partially absorbed by fitted ephemeris parameters. The present analysis
         tests whether a synodic component survives that absorption; its primary
-        measured amplitude is approximately 0.51 cm, compared with a residual
+        measured amplitude is approximately 0.46 cm, compared with a residual
         RMS of 9.5 cm.
     </p>
 
@@ -656,7 +672,7 @@
                 <td>Tidal modelling ($\cos 2D$ harmonic)</td>
                 <td>0.01</td>
                 <td>0.01</td>
-                <td>0.73</td>
+                <td>0.66</td>
             </tr>
             <tr>
                 <td>Thermal expansion (diurnal 24-hr cycle)</td>
@@ -872,15 +888,16 @@
         The headline Nordtvedt parameter is extracted from the same full
         systematic model that controls for annual, monthly, and
         thermal $\cos(2D)$ aliases, but fit with precision weighting: each
-        observation is weighted inversely to its station's RMS residual so that
+        observation is weighted inversely to its hardware-era noise scale so that
         all $N = 25{,}445$ shots contribute with no row deletion.
         Because only $G=5$ stations are available, analytical cluster-robust
         (sandwich) standard errors — even with a Cameron-Miller finite-cluster
         correction ($G/(G-1)$) — are known to be unreliable at small $G$.
         The primary uncertainty companion is therefore a wild cluster bootstrap
         with Webb 6-point weights on the unweighted full-systematic
-        OLS design, which gives a $95\%$ percentile interval
-        $[-5.37, -2.73] \times 10^{-4}$ (bootstrap $t$-ratio $|t|=5.56$; $5.56\sigma$ nominal equivalent).  Analytical
+        OLS design (conservative because it does not use the hardware-era precision information), evaluated by exact enumeration over all
+        $6^5 = 7{,}776$ canonical Webb 6-point weight combinations, which gives a $95\%$ percentile interval
+        $[-4.71, -2.90] \times 10^{-4}$ (bootstrap $t$-ratio $|t|=7.33$; zero exceedances among the enumerated combinations, $p = 1.3 \times 10^{-4}$).  Analytical
         cluster-robust SEs are reported for comparison but are not treated as
         the sole basis for significance claims.  Cook's-Distance excision on
         the unweighted full-systematic OLS is reported separately as a leverage
@@ -1026,8 +1043,8 @@
             </tr>
             <tr>
                 <td>$\eta_{\rm wild}$</td>
-                <td>Wild cluster bootstrap with Webb 6-point weights on unweighted full-systematic OLS; $10{,}000$ draws; $G=5$ station clusters</td>
-                <td><strong>Co-primary small-$G$ uncertainty companion</strong>; $95\%$ CI $[-5.37, -2.73] \times 10^{-4}$ ($|t|=5.56$, $5.56\sigma$ nominal)</td>
+                <td>Wild cluster bootstrap with canonical Webb 6-point weights on unweighted full-systematic OLS; exact enumeration of all $7{,}776$ weight combinations; $G=5$ station clusters</td>
+                <td><strong>Co-primary small-$G$ uncertainty companion</strong>; $95\%$ CI $[-4.71, -2.90] \times 10^{-4}$ ($|t|=7.33$, $p = 1.3 \times 10^{-4}$)</td>
             </tr>
             <tr>
                 <td>$\eta_{\rm AR(1)}$</td>
@@ -1049,22 +1066,24 @@
         raw residuals. The $\eta_{\rm AR(1)}$ estimand tests whether the
         unweighted full-systematic coefficient survives explicit temporal autocorrelation and
         cross-station correlation structure. The $\eta_{\rm dynamical}$
-        estimand approximates, in the published residual channel, the
+        estimand is a linearized residual-channel extraction motivated by the
         measurement that would be obtained by fitting $\eta$ directly as a
-        dynamical parameter in a full LLR ephemeris fit. The linearized post-fit extraction is applied to the
+        dynamical parameter in a full LLR ephemeris fit; it is not itself that
+        production-ephemeris fit. The linearized post-fit extraction is applied to the
         published INPOP19a and DE430 residual archives under the same
         full-systematic nuisance design, giving
-        $\eta = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5}$ ($6.17\sigma$;
+        $\eta = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($5.75\sigma$;
         $N = 25{,}445$) on INPOP19a and
-        $\eta = -5.98 \times 10^{-4} \pm 1.19 \times 10^{-4}$ ($5.04\sigma$;
-        $N = 4{,}560$) on DE430, with $\Delta\eta = 1.92 \times 10^{-4} \pm
-        1.36 \times 10^{-4}$ ($1.41\sigma$). The Keplerian
+        $\eta = -8.56 \times 10^{-4} \pm 1.20 \times 10^{-4}$ ($7.10\sigma$;
+        $N = 4{,}560$) on DE430, with nominal zero-covariance
+        $\Delta\eta = 4.75 \times 10^{-4} \pm
+        1.37 \times 10^{-4}$ ($3.45\sigma$). The Keplerian
         inclusion proxy on INPOP residuals: after partialing
         $\{1,\cos M,\sin M\}$, the full-systematic recovery gives
-        $\eta = -4.09 \times 10^{-4} \pm 6.58 \times 10^{-5}$
-        ($6.22\sigma$); adding the Keplerian terms to the joint full model
-        gives $\eta = -4.54 \times 10^{-4} \pm 6.65 \times 10^{-5}$
-        ($6.81\sigma$). The synthetic absorption and toy Keplerian analyses provide
+        $\eta = -3.84 \times 10^{-4} \pm 6.62 \times 10^{-5}$
+        ($5.80\sigma$); adding the Keplerian terms to the joint full model
+        gives $\eta = -4.33 \times 10^{-4} \pm 6.70 \times 10^{-5}$
+        ($6.46\sigma$). The synthetic absorption and toy Keplerian analyses provide
         orbital orthogonality checks. A full source-level dynamical refit with
         LLR analysis centers (e.g., Paris Observatory, JPL) remains the
         definitive external confirmation.
@@ -1104,7 +1123,13 @@
     <ol>
         <li>
             <strong>Model fit under null:</strong> Fit the full-systematic
-            OLS model (cosD + annual + monthly + thermal cos2D) to the
+            OLS model (cosD + annual + monthly + thermal cos2D, enriched
+            with prespecified lunar-physics nuisance periods — anomalistic
+            month 27.5546 d, draconic month 27.2122 d, evection 31.807 d,
+            semi-annual 182.625 d, sidereal-month harmonic 13.6608 d, and
+            annual harmonic 91.3125 d; each is detected in the residuals at
+            4–13σ and all periods are fixed constants of lunar theory, not
+            data-mined) to the
             6σ-cleaned INPOP19a residuals and extract the fitted values
             $\hat{y}$.
         </li>
@@ -1117,7 +1142,10 @@
         </li>
         <li>
             <strong>Synthetic dataset generation:</strong> For each of 10,000
-            trials, generate a synthetic residual series under the strict null
+            trials — drawn from non-overlapping random-seed streams whose
+            uniqueness is verified column-by-column and archived with the
+            result manifest (<code>n_unique_eta_sim = 10,000</code>) —
+            generate a synthetic residual series under the strict null
             $\eta = 0$: initialise $\epsilon_0 \sim \mathcal{N}(0,
             \sigma_\nu^2 / (1 - \rho^2))$ and iterate
             $\epsilon_t = \rho \epsilon_{t-1} + \nu_t$ with
@@ -1202,16 +1230,15 @@
         For the headline precision-weighted $\eta$, station-block bootstrap
         (2,000 resamples) and leave-one-station-out (LOSO) conformal intervals
         are computed on the same full-systematic design. These provide
-        significance brackets that do not rely solely on the regression
-        standard error $\sigma_\eta$, complementing the WLS and cluster-robust
-        paths. The reduced $\chi^2$ from this analysis
+        diagnostics that do not rely solely on the regression
+        standard error $\sigma_\eta$. Because the five stations are highly unequal in precision and phase coverage, ordinary station-block resampling is not the primary uncertainty benchmark; the small-G wild cluster bootstrap is the appropriate companion. The reduced $\chi^2$ from this analysis
         ($\chi^2_{\rm red} \approx 0.48$ on calibrated published $\sigma_m$) is distinct
         from the relative-weight metre-unit regression sum
         $\chi^2_{\rm red} = 0.0038$ on the precision-weighted headline fit
         (Section 3.3.6).
     </p>
 
-    <h4>3.4.28 Leave-One-Station-Out Meta-Analysis</h4>
+    <h4>3.4.28 Leave-One-Station-Out Sensitivity</h4>
 
     <p>
         To test whether the global detection is driven by a single
@@ -1233,13 +1260,7 @@
     </p>
 
     <p>
-        An inverse-variance meta-analysis is performed on the powered
-        leave-one-out estimates, weighting each by $1 / \sigma_{\eta}^2$.
-        Nominal Cochran's $Q$ and $I^2$ are retained as dispersion
-        diagnostics. The subsets overlap, so the usual independent-study
-        standard error and heterogeneity calibration do not apply.
-        In particular, $I^2 = 0\%$ does not establish perfect homogeneity
-        or independent confirmation across stations.
+        Step 072 reports the descriptive mean and range of the four powered leave-one-station-out estimates. Each exclusion shares most of its observations with the others, so these fits measure sensitivity to station removal.
     </p>
 
     <h4>3.4.29 Bayesian Evidence Cross-Checks</h4>
@@ -1251,9 +1272,12 @@
         ($\eta$ free) and $M_0$ ($\eta=0$), and (iii) Laplace and BIC
         approximations retained as secondary, model-dependent summaries.
         $P(\eta &lt; 0 \,|\, {\rm data})$ is taken directly from the MCMC chain.
-        Grid and bridge ${\rm BF}_{10}$ values (${\sim}70$–$100$ on the current
-        archive) are preferred for referee-facing statements over Laplace values
-        (${\sim}10^{14}$), which inherit prior-volume and curvature assumptions.
+        Grid quadrature is the primary bandwidth-free cross-check; on the current
+        archive the grid (${\rm BF}_{10} \approx 39.4$), Laplace ($\approx 52.9$), and
+        BIC ($\approx 39.9$) values are mutually consistent and are preferred for
+        referee-facing statements, while the iterative bridge-sampling estimate
+        ($\approx 1.2 \times 10^{5}$) is retained only as a stability diagnostic
+        because the nested $M_0 \subset M_1$ posterior/proposal overlap is poor.
     </p>
 
     <h4>3.4.30 Systematic Sensitivity Beyond the Known List</h4>
@@ -1263,7 +1287,7 @@
         Carlo null simulations with four defensibility layers on the same
         6σ-cleaned INPOP19a sample ($N = 25{,}445$). (i) Known-systematic-only
         injections at observed amplitudes never reproduce the full-systematic OLS
-        sensitivity $|\eta| = 4.06 \times 10^{-4}$ (2,000 deterministic draws per
+        sensitivity $|\eta| = 3.81 \times 10^{-4}$ (2,000 deterministic draws per
         source). (ii) Adversarial PCA on the 82-term ephemeris-like basis:
         the top 20 principal components ranked by residual correlation
         are added jointly with $\cos(D)$; the synodic coefficient remains
@@ -1275,8 +1299,8 @@
         grid (three eras, five stations, four synodic quartiles; $N \geq 80$ per
         fitted cell) and a blind 5-fold calendar-year cross-validation (nuisances fit on train
         years only; $\eta_{\rm resid}$ from $\cos(D)$ on held-out years) yield an out-of-sample concatenated
-        $\eta_{\rm resid} = -3.68 \times 10^{-4}$ ($6.03\sigma$) and disjoint combination
-        $\eta_{\rm resid} = -4.10 \times 10^{-4}$ (nominal $8.02\sigma$, 4 of 5 folds negative; shared-training uncertainty not propagated).
+        $\eta_{\rm resid} = -3.47 \times 10^{-4}$ ($5.67\sigma$) and disjoint combination
+        $\eta_{\rm resid} = -4.20 \times 10^{-4}$ (nominal $8.18\sigma$, 4 of 5 folds negative; shared-training uncertainty not propagated).
         The multiplicity analysis registers grid and
         blind tests in the sensitivity family without inflating the four independent
         headline hypotheses.

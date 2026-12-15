@@ -1,7 +1,7 @@
 {
   "simulation_parameters": {
     "n_total": 26000,
-    "eta_true": -0.00031772666444063755,
+    "eta_true": -0.0002839162589529285,
     "noise_rms": 0.095,
     "station_fractions": [
       0.74,
@@ -13,19 +13,19 @@
   },
   "genuine_signals": {
     "n_simulated": 500,
-    "eta_full_mean": -0.00031959881658326686,
+    "eta_full_mean": -0.00028578841109555786,
     "eta_full_std": 6.433534328780518e-05,
-    "eta_ipw_mean": -0.00031463023171008297,
+    "eta_ipw_mean": -0.0002808198262223739,
     "eta_ipw_std": 0.00014672436743410006,
     "delta_sigma_distribution": {
-      "mean": 0.7250758268034732,
+      "mean": 0.7250758268034733,
       "std": 0.5421354137967835,
-      "median": 0.6244319198585528,
-      "percentile_95": 1.7108497455066969,
-      "percentile_99": 2.406594501119241,
-      "max": 3.041330518478098
+      "median": 0.6244319198585537,
+      "percentile_95": 1.7108497455066953,
+      "percentile_99": 2.4065945011192404,
+      "max": 3.0413305184780977
     },
-    "same_sign_fraction": 0.982,
+    "same_sign_fraction": 0.97,
     "pass_rate_at_8sigma": 1.0
   },
   "null_signals": {
@@ -56,7 +56,7 @@
   "conclusions": {
     "threshold_justification": "8.0\u03c3 threshold captures 100.0% of genuine signals",
     "false_positive_risk": "0.0% of null signals exceed threshold (acceptable)",
-    "same_sign_reliability": "98.2% of genuine signals maintain same sign (highly reliable)",
+    "same_sign_reliability": "97.0% of genuine signals maintain same sign (highly reliable)",
     "recommended_use": "IPW test valid for station-balance validation with 8.0\u03c3 threshold",
     "expected_delta_sigma_for_genuine": "0.7 \u00b1 0.5\u03c3"
   }

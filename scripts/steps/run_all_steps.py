@@ -3,7 +3,7 @@
 TEP-LLR: Full Canonical Analysis Pipeline
 ==========================================
 
-Executes the complete 91-script LLR analysis pipeline in sequence.
+Executes the complete 99-script LLR analysis pipeline in sequence.
 Every step writes a JSON output to results/outputs/ and a detailed
 log to logs/.  Steps are fail-fast: execution halts on the first
 failure so that downstream steps do not consume stale data.
@@ -380,6 +380,11 @@ def main() -> None:
         # 056 — Linearized dynamical Nordtvedt refit on INPOP19a and DE430
         #        residual archives with full-systematic nuisance design.
         "step_056_dynamical_integrator_eta_refit.py",
+        # 056b — Integrated-template eta extraction: eta-response template obtained by
+        #        restricted-problem double integration (eta=0 vs eta=1) on prescribed
+        #        de421 geometry, replacing the static A*cos(D) template.  This is a
+        #        residual-template correlation, not a production ephemeris refit.
+        "step_056b_integrated_dynamical_eta_refit.py",
         # 057 — Haleakala null-fluctuation simulation under TEP vs GR (family-wise).
         "step_057_haleakala_null_fluctuation.py",
         # 058 — Predictive solar-cycle model: fit η(t) = η₀ + A·S(t) excluding
@@ -525,6 +530,39 @@ def main() -> None:
         "step_084_earth_moon_solar_bridge.py",
         "step_085_nested_llr_constraint.py",
         "step_086_earth_moon_coupled_pde.py",
+        # 087 — Lunar saturation-radius geometry: R_T(M_Moon) at fixed
+        #        corpus rho_T with asymmetric uncertainty propagation,
+        #        screening-ratio bookkeeping, and the a-priori depth
+        #        window that bounds coincidence claims.
+        "step_087_lunar_saturation_geometry.py",
+        # 088 — Lunar interior two-closure BVP (Paper-6 Step-14/Step-16
+        #        canonical-kinetic and two-branch nonlinear Picard
+        #        operators ported to the Weber 2011 density model);
+        #        evaluates Closure A (unanchored Neumann) and Closure B
+        #        (core-anchored two-branch Picard) across the Compton-
+        #        resolution threshold.
+        "step_088_lunar_interior_bvp.py",
+        # 089 — Lunar transition atlas: published interior transitions
+        #        compared against the solved scalar structure rather
+        #        than the geometric bookkeeping alone.
+        "step_089_lunar_transition_atlas.py",
+        # 090 — Nakamura 2005 deep moonquake catalogue statistics vs
+        #        TEP depth scales, with depth-uncertainty Monte Carlo
+        #        against a uniform-support null.
+        "step_090_moonquake_catalogue.py",
+        # 091 — External LLR equivalence-principle constraint registry
+        #        (Ke et al. 2026) converted to an alpha_S bound via
+        #        delta_S = 0.100 and checked against step_083/085
+        #        two-branch kinetic compliance.
+        "step_091_external_ep_constraint.py",
+        # 092 — Compton-resolution crossover and p=4 nonlinear-kinetic
+        #        core-capacity convergence audit across Earth and Moon.
+        "step_092_lambda_c0_consistency_sweep.py",
+        # 093 — Blue Ghost Mission 1 (Mare Crisium) multi-payload audit:
+        #        LuGRE cislunar/surface GNSS clock & grazing-ray dataset,
+        #        LMS non-PKT mantle conductivity symmetry & depth horizon,
+        #        and NGLR-1 single-CCR dispersion & eastern-limb leverage.
+        "step_093_blue_ghost_mission1_audit.py",
     ]
 
     run_pipeline("Full Canonical", steps, stop_on_failure=True)

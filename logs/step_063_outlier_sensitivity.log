@@ -1,28 +1,28 @@
-[19:29:33]     ============================================================
-[19:29:33] ═══ INPOP19a OUTLIER THRESHOLD SENSITIVITY (Step 063)
-[19:29:33]     ============================================================
-[19:29:33]     Full dataset: 26,207 observations
-[19:29:33] >>> Running threshold sweep (3σ–10σ MAD)...
-[19:29:33]     Threshold sweep results:
-[19:29:33]       3sigma: η=-2.733993e-04 ± 4.291526e-05 (SNR=6.37σ, N=23,471)
-[19:29:33]       4sigma: η=-2.808882e-04 ± 5.029006e-05 (SNR=5.59σ, N=24,539)
-[19:29:33]       5sigma: η=-2.845968e-04 ± 5.591262e-05 (SNR=5.09σ, N=25,104)
-[19:29:33]       6sigma: η=-3.177267e-04 ± 6.051938e-05 (SNR=5.25σ, N=25,445)
-[19:29:33]       7sigma: η=-3.254191e-04 ± 6.415450e-05 (SNR=5.07σ, N=25,651)
-[19:29:33]       8sigma: η=-3.178754e-04 ± 6.712191e-05 (SNR=4.74σ, N=25,780)
-[19:29:33]       9sigma: η=-3.093210e-04 ± 7.012780e-05 (SNR=4.41σ, N=25,886)
-[19:29:33]       10sigma: η=-3.355207e-04 ± 7.214260e-05 (SNR=4.65σ, N=25,945)
-[19:29:33]     
+[13:06:56]     ============================================================
+[13:06:56] ═══ INPOP19a OUTLIER THRESHOLD SENSITIVITY (Step 063)
+[13:06:56]     ============================================================
+[13:06:56]     Full dataset: 26,207 observations
+[13:06:56] >>> Running threshold sweep (3σ–10σ MAD)...
+[13:06:56]     Threshold sweep results:
+[13:06:56]       3sigma: η=-2.522670e-04 ± 4.299435e-05 (SNR=5.87σ, N=23,471)
+[13:06:56]       4sigma: η=-2.537367e-04 ± 5.037721e-05 (SNR=5.04σ, N=24,539)
+[13:06:56]       5sigma: η=-2.539730e-04 ± 5.600906e-05 (SNR=4.53σ, N=25,104)
+[13:06:56]       6sigma: η=-2.839163e-04 ± 6.062193e-05 (SNR=4.68σ, N=25,445)
+[13:06:56]       7sigma: η=-2.919348e-04 ± 6.426075e-05 (SNR=4.54σ, N=25,651)
+[13:06:56]       8sigma: η=-2.832835e-04 ± 6.723069e-05 (SNR=4.21σ, N=25,780)
+[13:06:56]       9sigma: η=-2.770430e-04 ± 7.024297e-05 (SNR=3.94σ, N=25,886)
+[13:06:56]       10sigma: η=-3.033533e-04 ± 7.226147e-05 (SNR=4.20σ, N=25,945)
+[13:06:56]     
 6σ outliers: 762 (2.9%)
-[19:29:33]     Phase-bin χ² = 18.31, p = 0.0004
-[19:29:33] >>> 
+[13:06:56]     Phase-bin χ² = 15.57, p = 0.0014
+[13:06:56] >>> 
 Running bootstrap (10000 draws)...
-[19:29:41]     Bootstrap 95% CI for η: [-4.233982e-04, -2.115718e-04]
-[19:29:41] >>> 
+[13:07:08]     Bootstrap 95% CI for η: [-3.892458e-04, -1.793102e-04]
+[13:07:08] >>> 
 Running permutation test (10000 shuffles)...
-[19:29:45]     Permutation p = 0.000000e+00 (0/10,000)
-[19:29:45]     
-η range across thresholds: 6.212137e-05
-[19:29:45]     η mean across thresholds:  -3.055934e-04
-[19:29:45] Results saved to results/outputs/step_063_outlier_sensitivity.json
-[19:29:45] ✓   Outlier Sensitivity Analysis Complete.
+[13:07:14]     Permutation p = 0.000000e+00 (0/10,000)
+[13:07:14]     
+η range across thresholds: 5.108633e-05
+[13:07:14]     η mean across thresholds:  -2.749384e-04
+[13:07:14] Results saved to results/outputs/step_063_outlier_sensitivity.json
+[13:07:14] ✓   Outlier Sensitivity Analysis Complete.

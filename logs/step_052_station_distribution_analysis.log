@@ -1,41 +1,41 @@
-[19:25:42] ═══ Step 052: Station Sample and Distribution Analysis
-[19:25:42]     Loaded 26207 observations from 5 stations
-[19:25:42] >>> Analyzing per-station coverage...
-[19:25:42] >>> Analyzing temporal epochs...
-[19:25:42] >>> Analyzing covariate shift (pre/post 2008)...
-[19:25:42] >>> Analyzing leave-one-station-out covariate shift...
-[19:25:42] >>> Computing per-station cosD-only regression...
-[19:25:42] ✓   Results saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/results/outputs/step_052_station_distribution_analysis.json
-[19:25:42] ═══ 
+[12:57:16] ═══ Step 052: Station Sample and Distribution Analysis
+[12:57:16]     Loaded 26207 observations from 5 stations
+[12:57:16] >>> Analyzing per-station coverage...
+[12:57:16] >>> Analyzing temporal epochs...
+[12:57:16] >>> Analyzing covariate shift (pre/post 2008)...
+[12:57:16] >>> Analyzing leave-one-station-out covariate shift...
+[12:57:16] >>> Computing per-station cosD-only regression...
+[12:57:16] ✓   Results saved to /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/results/outputs/step_052_station_distribution_analysis.json
+[12:57:16] ═══ 
 === Station Coverage Summary ===
-[19:25:42]     Grasse: n=19390, years=1984.3-2019.8, RMS=0.099m, mean|cosD|=0.439
-[19:25:42]     Haleakala: n=737, years=1984.9-1990.7, RMS=0.138m, mean|cosD|=0.355
-[19:25:42]     McDonald2: n=3139, years=1988.2-2013.9, RMS=0.096m, mean|cosD|=0.410
-[19:25:42]     Matera: n=346, years=2003.1-2019.2, RMS=0.062m, mean|cosD|=0.251
-[19:25:42]     APO: n=2595, years=2006.3-2016.9, RMS=0.032m, mean|cosD|=0.516
-[19:25:42] ═══ 
+[12:57:16]     Grasse: n=19390, years=1984.3-2019.8, RMS=0.099m, mean|cosD|=0.436
+[12:57:16]     Haleakala: n=737, years=1984.9-1990.7, RMS=0.138m, mean|cosD|=0.348
+[12:57:16]     McDonald2: n=3139, years=1988.2-2013.9, RMS=0.096m, mean|cosD|=0.412
+[12:57:16]     Matera: n=346, years=2003.1-2019.2, RMS=0.062m, mean|cosD|=0.243
+[12:57:16]     APO: n=2595, years=2006.3-2016.9, RMS=0.032m, mean|cosD|=0.519
+[12:57:16] ═══ 
 === Temporal Epoch Composition ===
-[19:25:42]     pre_1990: n=2659, dominant=Grasse, mean|cosD|=0.376
-[19:25:42]     1990_2000: n=7533, dominant=Grasse, mean|cosD|=0.416
-[19:25:42]     2000_2010: n=3716, dominant=Grasse, mean|cosD|=0.406
-[19:25:42]     post_2010: n=12299, dominant=Grasse, mean|cosD|=0.474
-[19:25:42] ═══ 
+[12:57:16]     pre_1990: n=2659, dominant=Grasse, mean|cosD|=0.375
+[12:57:16]     1990_2000: n=7533, dominant=Grasse, mean|cosD|=0.417
+[12:57:16]     2000_2010: n=3716, dominant=Grasse, mean|cosD|=0.404
+[12:57:16]     post_2010: n=12299, dominant=Grasse, mean|cosD|=0.471
+[12:57:16] ═══ 
 === Covariate Shift (pre/post 2008) ===
-[19:25:42]     Pre: n=13466, mean|cosD|=0.405
-[19:25:42]     Post: n=12741, mean|cosD|=0.473
-[19:25:42]     KS test elongation: D=0.2010, p=1.94e-232
-[19:25:42]     KS test cosD: D=0.2010, p=1.94e-232
-[19:25:42] ═══ 
+[12:57:16]     Pre: n=13466, mean|cosD|=0.404
+[12:57:16]     Post: n=12741, mean|cosD|=0.470
+[12:57:16]     KS test elongation: D=0.2034, p=7.55e-238
+[12:57:16]     KS test cosD: D=0.2034, p=7.55e-238
+[12:57:16] ═══ 
 === Leave-One-Station-Out Shift ===
-[19:25:42]     Hold out Grasse: train n=6817, test n=19390, train|cosD|=0.436, test|cosD|=0.439, KS_D=0.1512
-[19:25:42]     Hold out Haleakala: train n=25470, test n=737, train|cosD|=0.440, test|cosD|=0.355, KS_D=0.2894
-[19:25:42]     Hold out McDonald2: train n=23068, test n=3139, train|cosD|=0.442, test|cosD|=0.410, KS_D=0.1973
-[19:25:42]     Hold out Matera: train n=25861, test n=346, train|cosD|=0.440, test|cosD|=0.251, KS_D=0.2812
-[19:25:42]     Hold out APO: train n=23612, test n=2595, train|cosD|=0.429, test|cosD|=0.516, KS_D=0.1248
-[19:25:42] ═══ 
+[12:57:16]     Hold out Grasse: train n=6817, test n=19390, train|cosD|=0.437, test|cosD|=0.436, KS_D=0.1519
+[12:57:16]     Hold out Haleakala: train n=25470, test n=737, train|cosD|=0.439, test|cosD|=0.348, KS_D=0.2819
+[12:57:16]     Hold out McDonald2: train n=23068, test n=3139, train|cosD|=0.440, test|cosD|=0.412, KS_D=0.1928
+[12:57:16]     Hold out Matera: train n=25861, test n=346, train|cosD|=0.439, test|cosD|=0.243, KS_D=0.2998
+[12:57:16]     Hold out APO: train n=23612, test n=2595, train|cosD|=0.427, test|cosD|=0.519, KS_D=0.1286
+[12:57:16] ═══ 
 === Per-Station cosD Regression ===
-[19:25:42]     Grasse: eta=-5.402e-04 +/- 1.087e-04, SNR=4.97sigma, n=19390
-[19:25:42]     Haleakala: eta=3.554e-03 +/- 1.447e-03, SNR=2.46sigma, n=737
-[19:25:42]     McDonald2: eta=-5.009e-04 +/- 3.605e-04, SNR=1.39sigma, n=3139
-[19:25:42]     Matera: eta=-1.813e-05 +/- 8.681e-04, SNR=0.02sigma, n=346
-[19:25:42]     APO: eta=-2.398e-04 +/- 8.661e-05, SNR=2.77sigma, n=2595
+[12:57:16]     Grasse: eta=-5.126e-04 +/- 1.090e-04, SNR=4.70sigma, n=19390
+[12:57:16]     Haleakala: eta=1.974e-03 +/- 1.449e-03, SNR=1.36sigma, n=737
+[12:57:16]     McDonald2: eta=-2.867e-04 +/- 3.603e-04, SNR=0.80sigma, n=3139
+[12:57:16]     Matera: eta=2.552e-04 +/- 8.875e-04, SNR=0.29sigma, n=346
+[12:57:16]     APO: eta=-2.586e-04 +/- 8.670e-05, SNR=2.98sigma, n=2595

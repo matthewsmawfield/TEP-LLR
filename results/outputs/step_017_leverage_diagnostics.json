@@ -2,102 +2,102 @@
     "step_id": "step_017",
     "status": "PASS",
     "summary": {
-        "full_sample_eta_ols": -0.00045329831715336437,
-        "full_sample_eta_theilsen": -0.00029380969132409483,
-        "ols_theilsen_ratio_full": 1.5428296973817015,
-        "interpretation": "OLS inflated by leverage"
+        "full_sample_eta_ols": -0.00043180433345184436,
+        "full_sample_eta_theilsen": -0.0002930538534524573,
+        "ols_theilsen_ratio_full": 1.4734641034907832,
+        "interpretation": "moderate leverage influence"
     },
     "leverage_statistics": {
         "n_observations": 26207,
-        "mean_leverage": 7.631548822833599e-05,
-        "high_leverage_threshold": 0.00015263097645667198,
-        "n_high_leverage": 1432,
-        "fraction_high_leverage": 0.054641889571488536
+        "mean_leverage": 7.631548822833584e-05,
+        "high_leverage_threshold": 0.00015263097645667168,
+        "n_high_leverage": 1463,
+        "fraction_high_leverage": 0.05582477963902774
     },
     "phase_distribution": {
-        "total_high_leverage": 1432,
+        "total_high_leverage": 1463,
         "regions_count": {
-            "near_new_moon": 393,
+            "near_new_moon": 359,
             "near_full_moon": 0,
             "quadrature": 0,
-            "other": 1039
+            "other": 1104
         },
         "regions_percent": {
-            "near_new_moon": 27.44413407821229,
+            "near_new_moon": 24.538619275461382,
             "near_full_moon": 0.0,
             "quadrature": 0.0,
-            "other": 72.55586592178771
+            "other": 75.46138072453861
         },
         "interpretation": "distributed"
     },
     "signal_without_leverage": {
         "all_high_leverage": {
             "n_original": 26207,
-            "n_removed": 1432,
-            "n_remaining": 24775,
-            "eta_ols": -0.00040141884084070117,
-            "eta_theil_sen": -0.0002626872586486009,
-            "ols_theilsen_ratio": 1.5281245192698238,
+            "n_removed": 1463,
+            "n_remaining": 24744,
+            "eta_ols": -0.000368720224654001,
+            "eta_theil_sen": -0.00013001831626873798,
+            "ols_theilsen_ratio": 2.8359098566688425,
             "removal_type": "all_high"
         },
         "near_new_moon_only": {
             "n_original": 26207,
-            "n_removed": 393,
-            "n_remaining": 25814,
-            "eta_ols": -0.0004180326957896138,
-            "eta_theil_sen": -0.00033186800717953326,
-            "ols_theilsen_ratio": 1.2596354175335356,
+            "n_removed": 359,
+            "n_remaining": 25848,
+            "eta_ols": -0.0003913751171252243,
+            "eta_theil_sen": -0.00027406516936261544,
+            "ols_theilsen_ratio": 1.4280366893590777,
             "removal_type": "near_new_moon"
         },
         "near_full_moon_only": {
             "n_original": 26207,
             "n_removed": 0,
             "n_remaining": 26207,
-            "eta_ols": -0.00045329831715336437,
-            "eta_theil_sen": -0.00029380969132409483,
-            "ols_theilsen_ratio": 1.5428296973817015,
+            "eta_ols": -0.00043180433345184436,
+            "eta_theil_sen": -0.0002930538534524573,
+            "ols_theilsen_ratio": 1.4734641034907832,
             "removal_type": "near_full_moon"
         }
     },
     "bootstrap_analysis": {
         "eta_ols_with_highlev": {
-            "mean": -0.0004543759799354681,
-            "std": 8.066279088802572e-05,
+            "mean": -0.00043293523136323935,
+            "std": 8.059962666179469e-05,
             "ci_95": [
-                -0.0006107040030636857,
-                -0.00029481413408659617
+                -0.0005871248190893077,
+                -0.0002732032664231074
             ]
         },
         "eta_ols_without_highlev": {
-            "mean": -0.00040089181173163575,
-            "std": 9.857444091026843e-05
+            "mean": -0.0003680970978161858,
+            "std": 9.883774061853944e-05
         },
         "eta_theilsen_with_highlev": {
-            "mean": -0.00031303453733302016,
-            "std": 0.00034956483699538957
+            "mean": -0.0002965972328040889,
+            "std": 0.0003448709794837654
         },
         "eta_theilsen_without_highlev": {
-            "mean": -0.00027755779744458075,
-            "std": 0.0005635246899081297
+            "mean": -0.00020198603338983145,
+            "std": 0.0005864840815189818
         },
         "leverage_influence": "high"
     },
     "conclusion": {
         "true_eta_range": [
-            -0.00033186800717953326,
-            -0.00040141884084070117
+            -0.0002930538534524573,
+            -0.000368720224654001
         ],
         "formal_cooks_d_excision": {
             "n": 26207,
-            "n_removed": 1031,
-            "n_clean": 25176,
+            "n_removed": 1041,
+            "n_clean": 25166,
             "threshold": 0.00015263097645667187,
-            "eta_clean_ols": -0.00033054126789804083,
-            "eta_clean_se": 5.846883965213078e-05,
-            "eta_clean_snr": 5.653289339495125,
-            "eta_clean_theilsen": -0.0004063059808540395
+            "eta_clean_ols": -0.00030695822421954573,
+            "eta_clean_se": 5.845457290553949e-05,
+            "eta_clean_snr": 5.251226875193825,
+            "eta_clean_theilsen": -0.00036044624211377916
         },
-        "recommended_reporting": "CosD-only Cook's-D leverage excision (Step 017): \u03b7 = -3.31e-04 \u00b1 5.85e-05 (5.65\u03c3). Headline inference uses precision-weighted full-systematic regression (Step 050); treat this cosD-only excision as a secondary leverage diagnostic, not the primary headline.",
+        "recommended_reporting": "CosD-only Cook's-D leverage excision (Step 017): \u03b7 = -3.07e-04 \u00b1 5.85e-05 (5.25\u03c3). Headline inference uses precision-weighted full-systematic regression (Step 050); treat this cosD-only excision as a secondary leverage diagnostic, not the primary headline.",
         "key_finding": "Cook's-D excision on the simple cosD-only design stabilizes OLS against high-leverage shots while preserving strong negative \u03b7; full-systematic Cook's diagnostics are reported in Step 050."
     }
 }

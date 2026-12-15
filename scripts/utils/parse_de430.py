@@ -22,10 +22,11 @@ import pandas as pd
 from astropy.time import Time
 
 # Add the project root to the Python path
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.utils.astronomical_utils import compute_elongation
+from scripts.utils.mini_epoch import decode_mini_utc
 from scripts.utils.logger import TEPLogger, set_step_logger, print_status
 
 
@@ -55,69 +56,18 @@ def parse_de430_file(filepath: Path) -> pd.DataFrame:
                 # Column 2: Residual in meters
                 residual_m = float(parts[1])
 
-                # Column 3: Timestamp/ID - this appears to contain the actual date
-                # Format: 5120150326164716328590825462182877449301910037002793631
-                # Decoding: 5 1 2015 03 26 → year=2015, month=03, day=26
                 timestamp = parts[2]
-
-                # Decode date from timestamp
-                # The timestamp appears to be: [station_code?] [year] [month] [day] [time]...
-                # Format: 5 1 2015 03 26 16 47 16...
-                #         ^ ^ ^    ^  ^  ^  ^  ^
-                #         | | |    |  |  |  |  |
-                #         | | |    |  |  |  |  +-- hour?
-                #         | | |    |  |  |  +----- minute?
-                #         | | |    |  |  +-------- second?
-                #         | | |    |  +----------- day
-                #         | | |    +-------------- month
-                #         | | +------------------- year
-                #         | +--------------------- ??? (maybe 1 for first digit of year?)
-                #         +----------------------- ??? (maybe station code?)
-
-                # Try to extract year, month, day from timestamp
-                # Looking at pattern: 5 1 2015 03 26
-                # Position 1-2: "51" or "5" and "1"
-                # Position 3-6: "2015"
-                # Position 7-8: "03"
-                # Position 9-10: "26"
-
-                # Robust regex-based date extraction; avoids silent mis-assignment
-                # if the fixed-width position assumption breaks.
-                date_match = re.search(r'5\d(\d{4})(\d{2})(\d{2})', timestamp)
-                if date_match:
-                    try:
-                        year = int(date_match.group(1))
-                        month = int(date_match.group(2))
-                        day = int(date_match.group(3))
-
-                        # Validate extracted date components
-                        if not (1900 <= year <= 2100 and 1 <= month <= 12 and 1 <= day <= 31):
-                            print_status(
-                                f"Line {line_num}: implausible date "
-                                f"{year:04d}-{month:02d}-{day:02d} in timestamp, skipping",
-                                "WARNING")
-                            continue
-
-                        # Create astropy Time object
-                        time = Time(
-                            f'{year}-{month:02d}-{day:02d}', format='iso')
-
-                        data.append({
-                            'date_julian': time.jd,
-                            'date_julian_year': time.decimalyear,
-                            'residual_m': residual_m,
-                            'timestamp': timestamp,
-                            'station': 'DE430'
-                        })
-                    except (ValueError, IndexError) as e:
-                        print_status(
-                            f"Line {line_num} date decode error: {e}", "WARNING")
-                        continue
-                else:
-                    print_status(
-                        f"Line {line_num}: no date pattern found in timestamp: "
-                        f"{timestamp[:40]}...", "WARNING")
-                    continue
+                time = decode_mini_utc(timestamp)
+                # DE430 archive day number provides an independent epoch check.
+                if abs(time.jd - (float(parts[0]) + 2433282.5)) > 2.0 / 86400:
+                    raise ValueError("DE430 epoch disagrees with fractional-day column")
+                data.append({
+                    'date_julian': time.jd,
+                    'date_julian_year': time.decimalyear,
+                    'residual_m': residual_m,
+                    'timestamp': timestamp,
+                    'station': 'DE430'
+                })
 
             except (ValueError, IndexError) as e:
                 print_status(f"Line {line_num} parse error: {e}", "DEBUG")

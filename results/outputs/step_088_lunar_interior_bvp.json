@@ -1,0 +1,312 @@
+{
+  "step_id": "step_88",
+  "status": "PASS",
+  "scope": "Historical unit-kinetic and reduced Picard controls. Core anchoring is imposed. Step 094 supersedes their physical interpretation with regular two-branch flux.",
+  "inputs": {
+    "lambda_quartic_cassini": 7.526e-66,
+    "rho_T_g_cm3": 20.0,
+    "u_min_at_rhoT": 6.881030022192599e-09,
+    "lambda_c0_km": 2478.5136613604604,
+    "R_T_moon_km": 957.1352260096113,
+    "R_T_window_km": [
+      866.0000000000001,
+      1104.9
+    ],
+    "moon_density_model": "Weber et al. 2011, Science 331, 309 (data/lunar/weber_2011_lunar_interior.csv)",
+    "earth_density_model": "Paper-6 Step-14 4-layer PREM"
+  },
+  "earth_control": {
+    "r_grad_centroid_km": 4874.885387336961,
+    "r_grad_depth_km": 1496.1146126630392,
+    "lam_c_at_grad_km": 7807.85780306451,
+    "L_c_shell_km": 4010.21996710048,
+    "L_c_vol_km": 3043.8341941521985,
+    "L_c_vol_anchored_km": 3212.9410751159294,
+    "u_surface": 0.25689939276607043,
+    "u_center": 0.47647340531783317,
+    "bvp_success": true,
+    "bvp_rms_residual": 4.1139999114527854e-08,
+    "gradient_weight_fraction_in_R_T_window": null,
+    "gradient_weight_by_layer": {
+      "depth_0_670_km": 0.29689008366581293,
+      "depth_670_2891_km": 0.5667878101806427,
+      "depth_2891_5149_km": 0.1340091935108168,
+      "depth_5149_6371_km": 0.002312912642727525
+    },
+    "r3_volumetric_baseline_by_layer": {
+      "depth_0_670_km": 0.35882918946285014,
+      "depth_670_2891_km": 0.5521510260381889,
+      "depth_2891_5149_km": 0.08766851414936941,
+      "depth_5149_6371_km": 0.0013512741431746466
+    },
+    "r3_volumetric_centroid_km": 5096.800019183391,
+    "linearity_diagnostics": {
+      "max_u3_over_rho_ratio": 0.23126427621547993,
+      "corr_w_grad_M_enc": 0.999771374781367,
+      "max_shape_deviation_w_vs_M_enc": 0.025640227276336636
+    },
+    "reference_values": {
+      "r_grad_km_paper6": 4875.0,
+      "r_grad_km_paper6_nonlinear_picard": 4810.0,
+      "L_c_shell_km_paper6": 4010.0,
+      "L_c_vol_2param_km_paper6": 3044.0,
+      "L_c_vol_1param_anchored_km_paper6": 3213.0,
+      "L_c_vol_km_paper6_nonlinear_picard": 3170.0
+    }
+  },
+  "moon": {
+    "r_grad_centroid_km": 1380.5842166153818,
+    "r_grad_depth_km": 356.81578338461827,
+    "lam_c_at_grad_km": 217804.740305976,
+    "L_c_shell_km": 1099.7147114067022,
+    "L_c_vol_km": 927.0841454551806,
+    "L_c_vol_anchored_km": 1034.2644110961567,
+    "u_surface": 0.009753752497363068,
+    "u_center": 0.015361805757195349,
+    "bvp_success": true,
+    "bvp_rms_residual": 6.997941422206914e-09,
+    "gradient_weight_fraction_in_R_T_window": 0.10263517445398546,
+    "gradient_weight_by_layer": {
+      "depth_0_40_km": 0.08684988381624027,
+      "depth_40_238_km": 0.351087275919345,
+      "depth_238_488_km": 0.2851629447465842,
+      "depth_488_738_km": 0.15884278709986296,
+      "depth_738_1257_km": 0.10892023104930385,
+      "depth_1257_1407_km": 0.006521460736816348,
+      "depth_1407_1497_km": 0.0017864154787374923,
+      "depth_1497_1738_km": 0.0008290011531099748
+    },
+    "r3_volumetric_baseline_by_layer": {
+      "depth_0_40_km": 0.08895989909988644,
+      "depth_40_238_km": 0.3563243237434176,
+      "depth_238_488_km": 0.2872883650440186,
+      "depth_488_738_km": 0.15794214336639867,
+      "depth_738_1257_km": 0.10364057097934241,
+      "depth_1257_1407_km": 0.004537523920551081,
+      "depth_1407_1497_km": 0.0009413050023386549,
+      "depth_1497_1738_km": 0.00036655477600480203
+    },
+    "r3_volumetric_centroid_km": 1389.9209259532884,
+    "linearity_diagnostics": {
+      "max_u3_over_rho_ratio": 1.9929208413422464e-05,
+      "corr_w_grad_M_enc": 0.9999934314415638,
+      "max_shape_deviation_w_vs_M_enc": 0.0032577630173100114
+    }
+  },
+  "nonlinear_kinetic_sector": {
+    "operator": "div(w_nl grad u) = m^2(u - u_eq), w_nl = 1 + 0.35|u'|/s_ref + 0.15(|u'|/s_ref)^2 \u2014 verbatim port of Paper-6 Step-14 / Step-16",
+    "boundary_condition_test": {
+      "statement": "For the quadratic two-branch kinetic operator (principal symbol p=4 > d=3), a point in 3D has positive 4-capacity (Morrey's inequality): the Step-14/Step-16 core-equilibrium closure u(r_min) = u_eq(rho_c) is non-singular as r_min -> 0 (|u'| ~ r^{-2/3}, w = r^2|u'| ~ r^{4/3} -> 0; see step_092). For Compton-resolved Earth (R_T/lambda_c = 1.089 > 1), core-anchored and free Neumann closures agree within 1.8% (r_grad = 4,810 vs 4,895 km; L_c^shell = 3,957 vs 4,026 km). For the Moon, whose bulk mantle is sub-Compton (rho_bar = 3.34 < 4.35 g/cm^3) and whose core is also sub-Compton by size (R_core/lambda_c = 0.098), Closure B (the Paper-6 operator applied verbatim) places r_grad^NL at 1,017-1,029 km (depth 709-720 km, inside the R_T window), whereas Closure A (unanchored Neumann) relaxes to the mass moment at 1,381 km (depth 356 km).",
+      "earth_pinned": {
+        "r_grad_centroid_km": 4809.88738580662,
+        "r_grad_depth_km": 1561.11261419338,
+        "r_energy_centroid_km": 4558.954383707282,
+        "r_energy_centroid_outside_core_km": 4899.6521963685445,
+        "energy_weighting_outside_core_quantiles": {
+          "median_radius_km": 5153.895050830989,
+          "q25_radius_km": 4124.534666913023,
+          "q75_radius_km": 5830.23286228078,
+          "median_depth_km": 1217.104949169011,
+          "iqr_depth_km": [
+            540.76713771922,
+            2246.465333086977
+          ]
+        },
+        "gradient_weight_fraction_in_R_T_window": null,
+        "u_center_over_u_eq": 0.9999999999999999,
+        "u_surface_over_u_eq": 0.2870386879135039,
+        "max_nonlinear_weight_excess": 3.2852662360374953,
+        "final_iterate_relative_change": 2.671345816657597e-14,
+        "r_grad_in_R_T_window": null,
+        "r_grad_over_R_T": 1.1600124893116261,
+        "projected_surface_Lc_nonlinear_km": 3777.1374206081327,
+        "full_volume_Lc_nonlinear_anchored_km": 2765.8190177074366,
+        "lambda_eff_at_grad_km": 4020.9055731588187,
+        "Lc_method_note": "Yukawa kernel recomputed directly from the nonlinear solution with local effective screening length lambda_eff = sqrt(w_nl/m^2)."
+      },
+      "earth_free": {
+        "r_grad_centroid_km": 4894.552383947851,
+        "r_grad_depth_km": 1476.447616052149,
+        "r_energy_centroid_km": 4968.263828469313,
+        "r_energy_centroid_outside_core_km": 4971.058879360577,
+        "energy_weighting_outside_core_quantiles": {
+          "median_radius_km": 5209.322844672408,
+          "q25_radius_km": 4230.737538663626,
+          "q75_radius_km": 5852.071354526882,
+          "median_depth_km": 1161.6771553275921,
+          "iqr_depth_km": [
+            518.9286454731182,
+            2140.262461336374
+          ]
+        },
+        "gradient_weight_fraction_in_R_T_window": null,
+        "u_center_over_u_eq": 0.4796333548986278,
+        "u_surface_over_u_eq": 0.2846092490606699,
+        "max_nonlinear_weight_excess": 0.0209359374705842,
+        "final_iterate_relative_change": 7.353557123443133e-14,
+        "r_grad_in_R_T_window": null,
+        "r_grad_over_R_T": 1.180431357233812,
+        "projected_surface_Lc_nonlinear_km": 3704.0548980560156,
+        "full_volume_Lc_nonlinear_anchored_km": 2760.8810340441482,
+        "lambda_eff_at_grad_km": 4045.1607560922785,
+        "Lc_method_note": "Yukawa kernel recomputed directly from the nonlinear solution with local effective screening length lambda_eff = sqrt(w_nl/m^2)."
+      },
+      "moon_pinned": {
+        "r_grad_centroid_km": 1017.0997670557003,
+        "r_grad_depth_km": 720.3002329442998,
+        "r_energy_centroid_km": 323.104926811207,
+        "r_energy_centroid_outside_core_km": 757.7266014476222,
+        "energy_weighting_outside_core_quantiles": {
+          "median_radius_km": 621.0709618410438,
+          "q25_radius_km": 436.3732725303845,
+          "q75_radius_km": 995.0793400428776,
+          "median_depth_km": 1116.3290381589563,
+          "iqr_depth_km": [
+            742.3206599571225,
+            1301.0267274696157
+          ]
+        },
+        "gradient_weight_fraction_in_R_T_window": 0.1482149785731724,
+        "u_center_over_u_eq": 1.0,
+        "u_surface_over_u_eq": 0.10489535806494867,
+        "max_nonlinear_weight_excess": 5.327818729271563,
+        "final_iterate_relative_change": 7.668197969810064e-15,
+        "r_grad_in_R_T_window": true,
+        "r_grad_over_R_T": 1.0626500199936084,
+        "projected_surface_Lc_nonlinear_km": 1324.9733471515067,
+        "full_volume_Lc_nonlinear_anchored_km": 1105.4044789191043,
+        "lambda_eff_at_grad_km": 4616.981180017003,
+        "Lc_method_note": "Yukawa kernel recomputed directly from the nonlinear solution with local effective screening length lambda_eff = sqrt(w_nl/m^2); supersedes the earlier centroid-ratio rescaling of the linear-solve L_c, which was not physically justified."
+      },
+      "moon_pinned_step16_grid": {
+        "r_grad_centroid_km": 1028.7071778975699,
+        "r_grad_depth_km": 708.6928221024302,
+        "r_energy_centroid_km": 251.39244945267524,
+        "r_energy_centroid_outside_core_km": 784.2853719594185,
+        "energy_weighting_outside_core_quantiles": {
+          "median_radius_km": 644.8279297041449,
+          "q25_radius_km": 441.9203899559253,
+          "q75_radius_km": 1062.7752056039926,
+          "median_depth_km": 1092.5720702958552,
+          "iqr_depth_km": [
+            674.6247943960075,
+            1295.479610044075
+          ]
+        },
+        "gradient_weight_fraction_in_R_T_window": 0.1424500688413588,
+        "u_center_over_u_eq": 0.9999999999999999,
+        "u_surface_over_u_eq": 0.04278526275893995,
+        "max_nonlinear_weight_excess": 14.58851904578221,
+        "final_iterate_relative_change": 5.1311665138409907e-14,
+        "r_grad_in_R_T_window": true,
+        "r_grad_over_R_T": 1.0747772623376834,
+        "projected_surface_Lc_nonlinear_km": 1319.3533497526976,
+        "full_volume_Lc_nonlinear_anchored_km": 1094.2727847301712,
+        "lambda_eff_at_grad_km": 4574.778396767454,
+        "Lc_method_note": "Yukawa kernel recomputed directly from the nonlinear solution with local effective screening length lambda_eff = sqrt(w_nl/m^2); supersedes the earlier centroid-ratio rescaling of the linear-solve L_c, which was not physically justified."
+      },
+      "moon_free": {
+        "r_grad_centroid_km": 1381.7887342105914,
+        "r_grad_depth_km": 355.61126578940866,
+        "r_energy_centroid_km": 1439.2942688140718,
+        "r_energy_centroid_outside_core_km": 1440.505879902817,
+        "energy_weighting_outside_core_quantiles": {
+          "median_radius_km": 1504.1084520982588,
+          "q25_radius_km": 1304.4602446191566,
+          "q75_radius_km": 1634.3877733391225,
+          "median_depth_km": 233.2915479017413,
+          "iqr_depth_km": [
+            103.01222666087756,
+            432.9397553808435
+          ]
+        },
+        "gradient_weight_fraction_in_R_T_window": 0.10359675161269918,
+        "u_center_over_u_eq": 0.04592294167107829,
+        "u_surface_over_u_eq": 0.03824724842863112,
+        "max_nonlinear_weight_excess": 0.005274402431703962,
+        "final_iterate_relative_change": 9.078964821445238e-14,
+        "r_grad_in_R_T_window": false,
+        "r_grad_over_R_T": 1.4436713817037132,
+        "projected_surface_Lc_nonlinear_km": 1083.8821941740312,
+        "full_volume_Lc_nonlinear_anchored_km": 1009.4958111553464,
+        "lambda_eff_at_grad_km": 4525.256143833836,
+        "Lc_method_note": "Yukawa kernel recomputed directly from the nonlinear solution with local effective screening length lambda_eff = sqrt(w_nl/m^2); supersedes the earlier centroid-ratio rescaling of the linear-solve L_c, which was not physically justified."
+      }
+    }
+  },
+  "regime_analysis": {
+    "interior_structure_test": {
+      "gradient_weight_in_R_T_window_closure_A": 0.10263517445398546,
+      "gradient_weight_in_R_T_window_closure_B": 0.1482149785731724,
+      "uniform_baseline": 0.141578760222828,
+      "r3_volumetric_baseline": 0.1018393244043828,
+      "w_in_over_r3_baseline_closure_A": 1.0078147616773507,
+      "w_in_over_r3_baseline_closure_B": 1.4553806149051176,
+      "concentrated_at_R_T_closure_A": false,
+      "concentrated_at_R_T_closure_B": true,
+      "r_grad_centroid_km_closure_A": 1380.5842166153818,
+      "r_grad_depth_km_closure_A": 356.81578338461827,
+      "r_grad_centroid_km_closure_B": 1017.0997670557003,
+      "r_grad_depth_km_closure_B": 720.3002329442998,
+      "offset_from_R_T_km_closure_A": 423.4489906057705,
+      "offset_from_R_T_km_closure_B": 59.96454104608904,
+      "max_layer_deviation_from_r3_baseline": 0.005279660069961431,
+      "r3_volumetric_centroid_km": 1389.9209259532884,
+      "centroid_is_pure_geometry_closure_A": true,
+      "linear_regime_note": "under Closure A (unanchored canonical solve), max u^3/(rho/rho_T) = 0.231 (Earth) and 2.0e-05 (Moon), so w ~ M_enc holds to corr = 0.99999; under Closure B (core-anchored two-branch Picard), the p=4 kinetic stiffness places the lunar transition centroid at r_grad^NL = 1017.1 km (depth 720.3 km, 1.063 R_T)"
+    },
+    "observable_scale_test": {
+      "L_c_shell_over_R_T": 1.1489648291302772,
+      "L_c_vol_over_R_T": 0.9686030983524486,
+      "L_c_shell_over_R_phys": 0.6329657599900439,
+      "L_c_vol_over_R_phys": 0.5336043199350642,
+      "earth_L_c_shell_over_R_phys": 0.6294490609167289,
+      "earth_L_c_vol_over_R_phys": 0.47776396078358163
+    },
+    "sub_compton_diagnostic": {
+      "R_moon_over_lambda_c0": 0.7009846373194241,
+      "R_earth_over_lambda_c0": 2.5704921862334813,
+      "u_eq_moon_mantle": 0.5539658256754464,
+      "u_solved_moon_interior_range": [
+        0.009753752497363068,
+        0.015361805757195349
+      ],
+      "u_solved_over_u_eq": 0.027730601862425024,
+      "lambda_c_eq_mantle_km": 4474.12736758342,
+      "off_equilibrium_stiffness_scale_km_at_u_center": 161342.59868502402,
+      "stiffness_scale_note": "lambda_c0/u evaluated at the solved off-equilibrium u ~ 0.015 is the flatness scale of the potential where screening has shut off, NOT the equilibrium Compton wavelength lambda_c0/u_eq ~ 4,500 km"
+    },
+    "interior_feature_in_window_closure_A": false,
+    "interior_feature_in_window_closure_B": true,
+    "verdict": "Two-closure bifurcation across the Compton-resolution threshold (rho_bar_Moon = 3.34 g/cm^3 < rho_cross = 4.35 g/cm^3, but the Moon and even its metallic core are sub-Compton by size: R_core/lambda_c = 0.098): Closure B is the Paper-6 Step-14/Step-16 core-anchored two-branch nonlinear Picard operator applied verbatim (non-singular in 3D via p=4 > d=3 capacity); it places the lunar transition centroid at r_grad^NL = 1,017-1,029 km (depth 709-720 km, r_grad^NL/R_T = 1.063-1.075), inside the 1-sigma R_T window [866, 1,105] km. The Step-16 terrestrial sequence uses the same pinned operator, so Moon's placement is an operator-consistency statement, not an independent geological confirmation. Under Closure A (unanchored free-Neumann BVP) the bulk mantle is sub-Compton (u_c/u_eq = 0.028-0.046) and the centroid relaxes to the mass moment r_grad = 1,381 km (depth 356 km) while L_c^vol = 927-1,034 km remains inside the R_T window",
+    "physics": {
+      "lam_c_moon_mantle_km": 4474.127365294759,
+      "lam_c_moon_core_km": 3363.860571668621,
+      "lam_c_earth_mantle_km": 3960.979749387867,
+      "compton_crossover_density_earth_g_cm3": 4.35,
+      "scaling_note": "Earth (rho_bar = 5.52 g/cm^3 > 4.35 g/cm^3) is Compton-resolved (R_T/lambda_c = 1.09 > 1); the Moon's bulk mantle (3.4 g/cm^3) is sub-Compton (R_T/lambda_c = 0.21 < 1) and its metallic core is also sub-Compton by size (R_core/lambda_c = 0.098). Closure B is the Paper-6 Step-14/Step-16 operator applied verbatim; the Closure A / Closure B split reflects boundary-condition sensitivity rather than a derived lunar core-equilibrium condition"
+    }
+  },
+  "mass_scaling": {
+    "r_grad_moon_over_earth_closure_A": 0.28320342057714787,
+    "r_grad_moon_over_earth_closure_B_nonlinear": 0.21146020384116174,
+    "L_c_shell_ratio_closure_A": 0.27422802749691355,
+    "L_c_shell_ratio_closure_B_nonlinear": 0.3507876996802995,
+    "L_c_vol_ratio": 0.30457774186133096,
+    "cbrt_mass_ratio": 0.23083743261690196,
+    "radius_ratio_R_phys": 0.27270444200282534,
+    "step16_terrestrial_R_grad_over_R_T_sequence": {
+      "Mercury_n0357": 1.038,
+      "Moon_Weber2011_Step14_grid": 1.0627,
+      "Moon_Weber2011_Step16_grid": 1.0748,
+      "Earth_PREM_Step14": 1.16,
+      "Earth_polytrope_n0465": 1.1949,
+      "Venus_n0470": 1.2103
+    },
+    "discrimination_note": "Closure A tracks R_M/R_E = 0.273 (shell ratio 0.274) because lambda_c0 and rho_T cancel in the unanchored linear limit; Closure B (core-anchored two-branch Picard) yields r_grad^NL(Moon)/r_grad^NL(Earth) = 0.211 and L_c^NL(Moon)/L_c^NL(Earth) = 0.205, tracking (M_M/M_E)^{1/3} = 0.231 rather than R_M/R_E = 0.273"
+  },
+  "limitations": "Both Paper-6 Step-14/Step-16 operators are evaluated on the published Weber 2011 lunar density profile. Because the Moon's bulk density (3.34 g/cm^3) lies below the ~4.35 g/cm^3 Compton-resolution crossover while its iron core (8.0 g/cm^3) lies above it, the interior prediction depends on whether the metallic core anchors the two-branch equilibrium (Closure B: r_grad^NL = 1,017-1,029 km, depth 709-720 km, inside the R_T window) or floats under an unanchored Neumann condition (Closure A: r_grad = 1,381 km, depth 357 km). Distinguishing the two closures observationally requires either direct lunar clock-correlation measurements (LuGRE / Artemis) or farside magnetotelluric/seismic tests of spherical symmetry.",
+  "centroid_weighting_sensitivity": {
+    "statement": "The nonlinear transition centroid depends on the radial measure: the canonical r^2|u'| gradient-norm centroid places the pinned Moon at 1,017 km (depth 720 km, inside the R_T window), whereas the shell gradient-energy measure r^2 w_nl |u'|^2 is dominated by the steep gradient adjacent to the core pin itself (full-interior centroid 323 km) and yields an outside-core mantle centroid of ~758 km (depth ~980 km) \u2014 inside the deep moonquake nest band (radii 707-907 km). The free-Neumann solve is measure-insensitive (all measures 1,380-1,440 km). Because the physically correct measure for interior observables is not fixed by the operator alone, the lunar window match is registered as measure-dependent and the moonquake spatial comparison is not claimed as evidence in either direction."
+  }
+}

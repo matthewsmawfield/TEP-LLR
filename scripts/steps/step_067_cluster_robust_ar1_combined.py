@@ -246,10 +246,22 @@ def main():
             },
         },
         "interpretation": (
-            "The combined cluster-robust + AR(1) row is the most conservative "
-            "frequentist sensitivity bound on the full-systematic design; the headline "
-            "remains precision-weighted WLS (Step 050) because it retains all observations "
-            "while down-weighting heterogeneous station noise."
+            "The combined cluster-robust + AR(1) row is a mid-tier frequentist "
+            "sensitivity check on the full-systematic design. NOTE (Issue #132): "
+            "with only 5 station clusters the CRVE is asymptotically "
+            "unreliable and is NOT the most conservative bound; the "
+            "station block bootstrap (Step 050) and the day-clustered "
+            "Newey-West HAC tiers at 30-90 day bandwidths (Step 062) are more "
+            "conservative. NOTE (Issue #131): after the Liang-Zeger meat "
+            "correction the combined pre-whitened row's standard error "
+            "collapses to a degenerate small-G value (the rank-5 meat "
+            "cancels on Cochrane-Orcutt transformed scores), so that row "
+            "must not be quoted as anti-conservative evidence either; the "
+            "valid small-G companions are the exact-enumeration wild "
+            "cluster bootstrap (Step 074) and the HAC tiers (Step 062). "
+            "The headline remains precision-weighted WLS "
+            "(Step 050) because it retains all observations while "
+            "down-weighting heterogeneous station noise."
         ),
     }
 

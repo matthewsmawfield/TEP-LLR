@@ -5,14 +5,14 @@
   "n_directions": 2664,
   "grid_step_deg": 5.0,
   "max_delta_aic": {
-    "value": 106.4804209842005,
-    "best_ra_deg": 65.0,
+    "value": 101.0151876152039,
+    "best_ra_deg": 70.0,
     "best_dec_deg": -70.0
   },
   "planck_dipole": {
     "ra_deg": 168.14,
     "dec_deg": -7.22,
-    "delta_aic": 86.82302375516254,
+    "delta_aic": 81.41366098214826,
     "rank_by_delta_aic": 226,
     "percentile": 8.48,
     "tier": "top_10_percent"
@@ -21,15 +21,15 @@
     "n_scrambled_realizations": 1000,
     "p_any_axis_exceeds_observed": 0.000999000999000999,
     "p_planck_axis_exceeds_observed": 0.000999000999000999,
-    "null_median_max_delta_aic": 0.11752772866449934,
-    "null_95th_percentile": 4.928645451568889,
-    "null_99th_percentile": 8.310630389178966
+    "null_median_max_delta_aic": 0.09886894847330119,
+    "null_95th_percentile": 5.071815446803395,
+    "null_99th_percentile": 8.074209701507716
   },
   "real_data_delta_aic_percentiles": {
-    "50": 33.62024868259959,
-    "90": 85.36063361417312,
-    "95": 90.35860113496328,
-    "99": 99.66647881755628
+    "50": 31.718342787118893,
+    "90": 80.15048764672993,
+    "95": 84.9442542632716,
+    "99": 94.17420456286563
   },
-  "interpretation": "Across 2664 uniformly spaced sky directions, the maximum \u0394AIC is 106.48. Under the scrambled-sky null (n=1000), the look-elsewhere-corrected p-value for ANY axis is 0.0010. The Planck dipole ranks 226/2664 (top 8.5%) with p=0.0010. The directional signal survives look-elsewhere correction."
+  "interpretation": "Across 2664 uniformly spaced sky directions, the maximum \u0394AIC is 101.02. Under the scrambled-sky null (n=1000), the look-elsewhere-corrected p-value for ANY axis is 0.0010. The Planck dipole ranks 226/2664 (top 8.5%) with p=0.0010. The directional signal survives look-elsewhere correction."
 }

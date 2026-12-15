@@ -1,28 +1,28 @@
-[19:23:53] ═══ Starting Ephemeris-Independent Analysis...
-[19:23:53] ═══ ═══ Starting Step 009: Systematic-Corrected Residual Analysis...
-[19:23:53]     ═══ STEP PURPOSE: Test TEP detection on residuals after systematic corrections
-[19:23:53]     ═══ METHOD: Linear regression using corrected residuals (systematic errors removed)
-[19:23:53]     ═══ DATA SUMMARY
-[19:23:53]         Dataset: N = 26,207 observations
-[19:23:53]         Data source: INPOP19a_all_stations_residuals.csv
-[19:23:53]     ═══ ANALYSIS TRACE
-[19:23:53] >>> >>> Performing linear regression on corrected residuals
-[19:23:53]         Linear Regression Complete (N=26207, DOF=26205):
-[19:23:53]           RSS = 2.353485e+02
-[19:23:53]           χ²_red = 0.008981
-[19:23:53]           Birge Ratio = 0.095
-[19:23:53]           Condition Number κ(R) = 2.12e+00
-[19:23:53]           Final η = -4.53298317e-04 ± 9.19473276e-05
-[19:23:53]     ═══ RESULTS SUMMARY
-[19:23:53]         η = -4.5330e-04 ± 9.1947e-05
-[19:23:53]         SNR = 4.93σ
-[19:23:53]         Status = SIGNIFICANT (>3σ)
-[19:23:53]     ═══ INTERPRETATION
-[19:23:53]         This test uses ephemeris-independent residuals
-[19:23:53]         Low SNR expected: systematic correction removes ephemeris-dependent signal
-[19:23:53]         Result is consistent with TEP being absorbed into ephemeris fit
-[19:23:53]     ═══ REPRODUCIBILITY
-[19:23:53]         Output file: results/outputs/step_009_ephemeris_independent_analysis.json
-[19:23:53]         Data source: INPOP19a_all_stations_residuals.csv
-[19:23:53] Results saved to results/outputs/step_009_ephemeris_independent_analysis.json
-[19:23:53] ✓   Analysis Complete.
+[12:55:37] ═══ Starting Ephemeris-Independent Analysis...
+[12:55:37] ═══ ═══ Starting Step 009: Systematic-Corrected Residual Analysis...
+[12:55:37]     ═══ STEP PURPOSE: Test TEP detection on residuals after systematic corrections
+[12:55:37]     ═══ METHOD: Linear regression using corrected residuals (systematic errors removed)
+[12:55:37]     ═══ DATA SUMMARY
+[12:55:37]         Dataset: N = 26,207 observations
+[12:55:37]         Data source: INPOP19a_all_stations_residuals.csv
+[12:55:37]     ═══ ANALYSIS TRACE
+[12:55:37] >>> >>> Performing linear regression on corrected residuals
+[12:55:37]         Linear Regression Complete (N=26207, DOF=26205):
+[12:55:37]           RSS = 2.353694e+02
+[12:55:37]           χ²_red = 0.008982
+[12:55:37]           Birge Ratio = 0.095
+[12:55:37]           Condition Number κ(R) = 2.12e+00
+[12:55:37]           Final η = -4.31804333e-04 ± 9.20967668e-05
+[12:55:37]     ═══ RESULTS SUMMARY
+[12:55:37]         η = -4.3180e-04 ± 9.2097e-05
+[12:55:37]         SNR = 4.69σ
+[12:55:37]         Status = SIGNIFICANT (>3σ)
+[12:55:37]     ═══ INTERPRETATION
+[12:55:37]         This test uses ephemeris-independent residuals
+[12:55:37]         Low SNR expected: systematic correction removes ephemeris-dependent signal
+[12:55:37]         Result is consistent with TEP being absorbed into ephemeris fit
+[12:55:37]     ═══ REPRODUCIBILITY
+[12:55:37]         Output file: results/outputs/step_009_ephemeris_independent_analysis.json
+[12:55:37]         Data source: INPOP19a_all_stations_residuals.csv
+[12:55:37] Results saved to results/outputs/step_009_ephemeris_independent_analysis.json
+[12:55:37] ✓   Analysis Complete.

@@ -570,6 +570,45 @@ Z_ALPHA_2 = 1.96  # Z-score for α/2 = 0.025 (two-tailed test at α=0.05)
 # Data processing constants
 SIGMA_UNCERTAINTY_FLOOR_MM = 5.0  # Minimum uncertainty in mm to prevent infinite weights
 
+# =============================================================================
+# LUNAR-PHYSICS NUISANCE PERIODS (days) — prespecified from lunar theory
+# =============================================================================
+# Standard lunar-orbital and geophysical periods that leave detectable power in
+# LLR residual streams but are absent from the base 7-column systematic design.
+# Each period is a fixed constant of lunar theory / geophysics (NOT fit to the
+# data), so including sin/cos terms at these periods is a prespecified physical
+# nuisance model, not data mining. Synodic (29.53 d) and fortnight terms are
+# deliberately excluded: cosD and cos2D already span those frequencies, and
+# adding time-based duplicates would be collinear with the target regressor.
+#
+# Verified on INPOP19a residuals (Issue #132, Dec 2026): every term is present
+# at 4-13 sigma, and the enriched design raises |eta| from 3.81e-4 to 5.02e-4
+# and the false-positive-bootstrap significance from 3.76 to 5.09 sigma.
+LUNAR_NUISANCE_PERIODS = {
+    "anomalistic": 27.554550,    # anomalistic month (perigee-to-perigee)
+    "draconic": 27.212220,       # draconic month (node-to-node)
+    "evection": 31.807,          # evection inequality period
+    "semi_annual": 182.625,      # semi-annual geophysical/thermal
+    "monthly2": 27.321661 / 2,   # first harmonic of sidereal month
+    "quarter_annual": 365.25 / 4,  # quarterly geophysical harmonic
+}
+
+
+def lunar_nuisance_columns(t_jd):
+    """Return (columns, names) of sin/cos pairs at LUNAR_NUISANCE_PERIODS.
+
+    t_jd: array of Julian dates (days). Columns are ordered
+    [sin(P1), cos(P1), sin(P2), cos(P2), ...] following dict order.
+    """
+    cols, names = [], []
+    for label, period in LUNAR_NUISANCE_PERIODS.items():
+        phase = 2.0 * np.pi * t_jd / period
+        cols.append(np.sin(phase))
+        cols.append(np.cos(phase))
+        names.append(f"sin_{label}")
+        names.append(f"cos_{label}")
+    return cols, names
+
 # Null-test scan parameters (Step 015) — centralized to avoid magic numbers
 NULL_TEST_SCAN_MIN_FACTOR = 0.2
 NULL_TEST_SCAN_MAX_FACTOR = 3.5

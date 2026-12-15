@@ -1,41 +1,41 @@
-[19:24:16] ═══ ═══ Starting Step 019: Systematic Error Monte Carlo Propagation...
-[19:24:16]     ═══ STEP PURPOSE: Quantify systematic uncertainty through Monte Carlo error propagation for TEP detection
-[19:24:16]     ═══ METHOD: Ephemeris uncertainties, tidal model variations, atmospheric delay errors, instrumental calibration uncertainties
-[19:24:16]     ═══ PARAMETERS: MC iterations=500, seed=42, ephemeris position error=0.5m, tidal Love number error=0.01, atmospheric zenith error=5mm
-[19:24:16] Step 019: Systematic Error Monte Carlo Propagation
-[19:24:16]     ═══ DATA SUMMARY
-[19:24:16]         Dataset: N = 26,207 observations
-[19:24:16]         Data source: INPOP19a_all_stations_residuals.csv
-[19:24:16]     ═══ ANALYSIS TRACE
-[19:24:16] Loaded 26207 observations
-[19:24:16] >>> >>> Running ephemeris uncertainty MC
-[19:24:16] >>> >>> Running tidal uncertainty MC
-[19:24:16] >>> >>> Running atmospheric uncertainty MC
-[19:24:16] >>> >>> Running instrumental uncertainty MC
-[19:24:16] >>> >>> Running combined systematic MC
-[19:24:16] Running ephemeris uncertainty MC...
-[19:24:17] Running tidal uncertainty MC...
-[19:24:17] Running atmospheric uncertainty MC...
-[19:24:17] Running instrumental uncertainty MC...
-[19:24:18] Running combined systematic MC...
-[19:24:19]     ═══ RESULTS SUMMARY
-[19:24:19]         Statistical error: ±6.61e-05
-[19:24:19]         Systematic error: ±2.07e-04
-[19:24:19]         Total uncertainty: ±2.18e-04
-[19:24:19]         Signal/Total ratio: 2.1
-[19:24:19]         Dominant source: SYSTEMATIC
-[19:24:19]     ═══ INTERPRETATION
-[19:24:19]         Systematic errors dominate over statistical precision at LLR precision levels
-[19:24:19]         Data-driven systematic budget: 0.27 cm from step_008_systematic_error_analysis.json
-[19:24:19]         Recommendation: Report both statistical and systematic uncertainties
-[19:24:19]     ═══ REPRODUCIBILITY
-[19:24:19]         Output file: results/outputs/step_019_systematic_monte_carlo.json
-[19:24:19]         MC iterations: 500
-[19:24:19]         Random seed: 42
-[19:24:19]         Statistical error source: step_003_statistical_analysis.json
-[19:24:19] Results saved to results/outputs/step_019_systematic_monte_carlo.json
-[19:24:19] Statistical error: ±6.61e-05
-[19:24:19] Systematic error: ±2.07e-04
-[19:24:19] Total uncertainty: ±2.18e-04
-[19:24:19] Signal/Total ratio: 2.1
-[19:24:19] Dominant source: SYSTEMATIC
+[12:56:00] ═══ ═══ Starting Step 019: Systematic Error Monte Carlo Propagation...
+[12:56:00]     ═══ STEP PURPOSE: Quantify systematic uncertainty through Monte Carlo error propagation for TEP detection
+[12:56:00]     ═══ METHOD: Ephemeris uncertainties, tidal model variations, atmospheric delay errors, instrumental calibration uncertainties
+[12:56:00]     ═══ PARAMETERS: MC iterations=500, seed=42, ephemeris position error=0.5m, tidal Love number error=0.01, atmospheric zenith error=5mm
+[12:56:00] Step 019: Systematic Error Monte Carlo Propagation
+[12:56:00]     ═══ DATA SUMMARY
+[12:56:00]         Dataset: N = 26,207 observations
+[12:56:00]         Data source: INPOP19a_all_stations_residuals.csv
+[12:56:00]     ═══ ANALYSIS TRACE
+[12:56:00] Loaded 26207 observations
+[12:56:00] >>> >>> Running ephemeris uncertainty MC
+[12:56:00] >>> >>> Running tidal uncertainty MC
+[12:56:00] >>> >>> Running atmospheric uncertainty MC
+[12:56:00] >>> >>> Running instrumental uncertainty MC
+[12:56:00] >>> >>> Running combined systematic MC
+[12:56:00] Running ephemeris uncertainty MC...
+[12:56:01] Running tidal uncertainty MC...
+[12:56:01] Running atmospheric uncertainty MC...
+[12:56:02] Running instrumental uncertainty MC...
+[12:56:02] Running combined systematic MC...
+[12:56:04]     ═══ RESULTS SUMMARY
+[12:56:04]         Statistical error: ±6.69e-05
+[12:56:04]         Systematic error: ±3.05e-04
+[12:56:04]         Total uncertainty: ±3.12e-04
+[12:56:04]         Signal/Total ratio: 1.4
+[12:56:04]         Dominant source: SYSTEMATIC
+[12:56:04]     ═══ INTERPRETATION
+[12:56:04]         Systematic errors dominate over statistical precision at LLR precision levels
+[12:56:04]         Data-driven systematic budget: 0.40 cm from step_008_systematic_error_analysis.json
+[12:56:04]         Recommendation: Report both statistical and systematic uncertainties
+[12:56:04]     ═══ REPRODUCIBILITY
+[12:56:04]         Output file: results/outputs/step_019_systematic_monte_carlo.json
+[12:56:04]         MC iterations: 500
+[12:56:04]         Random seed: 42
+[12:56:04]         Statistical error source: step_003_statistical_analysis.json
+[12:56:04] Results saved to results/outputs/step_019_systematic_monte_carlo.json
+[12:56:04] Statistical error: ±6.69e-05
+[12:56:04] Systematic error: ±3.05e-04
+[12:56:04] Total uncertainty: ±3.12e-04
+[12:56:04] Signal/Total ratio: 1.4
+[12:56:04] Dominant source: SYSTEMATIC

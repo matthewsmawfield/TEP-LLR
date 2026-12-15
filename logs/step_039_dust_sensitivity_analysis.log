@@ -1,28 +1,28 @@
-[19:25:17]     Step 039: Dust Model Sensitivity Analysis
-[19:25:17]     Formal parameter sweep of Sabhlok et al. thermal/dust model
-[19:25:17]     Loaded measured η from step_003: -3.1773e-04
-[19:25:17]     Computed observed signal amplitude: 4.13 mm
-[19:25:17]     Running parameter sweep (thermal conductivity, dust coverage)...
-[19:25:17]     Analyzing logical structure...
-[19:25:17]     Testing robustness of 4.0× mismatch...
-[19:25:17]     Results saved to: results/outputs/step_039_dust_sensitivity_analysis.json
-[19:25:17]     
+[12:56:50]     Step 039: Dust Model Sensitivity Analysis
+[12:56:50]     Formal parameter sweep of Sabhlok et al. thermal/dust model
+[12:56:50]     Loaded measured η from step_003: -2.8392e-04
+[12:56:50]     Computed observed signal amplitude: 3.69 mm
+[12:56:50]     Running parameter sweep (thermal conductivity, dust coverage)...
+[12:56:50]     Analyzing logical structure...
+[12:56:50]     Testing robustness of 3.6× mismatch...
+[12:56:50]     Results saved to: results/outputs/step_039_dust_sensitivity_analysis.json
+[12:56:50]     
 === Dust Model Sensitivity Analysis Summary ===
-[19:25:17]     Sabhlok et al. (2024) Model Critique:
-[19:25:17]       - Claimed dust coverage: ~50%
-[19:25:17] ⚠     - Actual range (sensitivity analysis): 22% - 95%
-[19:25:17] ⚠     - Model is underdetermined (4 parameters, 2 constraints)
-[19:25:17]     
+[12:56:50]     Sabhlok et al. (2024) Model Critique:
+[12:56:50]       - Claimed dust coverage: ~50%
+[12:56:50] ⚠     - Actual range (sensitivity analysis): 22% - 95%
+[12:56:50] ⚠     - Model is underdetermined (4 parameters, 2 constraints)
+[12:56:50]     
 Quantitative Mismatch:
-[19:25:17]       - Observed signal: 4.13 mm
-[19:25:17]       - Maximum thermal (best case): 2.24 mm
-[19:25:17] ⚠     - Mismatch factor: 1.8×
-[19:25:17] ✗     - Thermal mechanism CANNOT explain signal
-[19:25:17]     
+[12:56:50]       - Observed signal: 3.69 mm
+[12:56:50]       - Maximum thermal (best case): 2.24 mm
+[12:56:50] ⚠     - Mismatch factor: 1.6×
+[12:56:50] ✗     - Thermal mechanism CANNOT explain signal
+[12:56:50]     
 Logical Analysis:
-[19:25:17] ⚠     - Circular reasoning: Affirming the consequent
-[19:25:17]       - Alternative (TEP): Makes independent predictions
-[19:25:17]       - Perihelion-aphelion split: Perihelion η = -2.8082e-04, aphelion subset non-significant; 1.42σ cosD-only differential (Step 022)
-[19:25:17]     
+[12:56:50] ⚠     - Circular reasoning: Affirming the consequent
+[12:56:50]       - Alternative (TEP): Makes independent predictions
+[12:56:50]       - Perihelion-aphelion split: Perihelion η = -1.9194e-04, aphelion subset non-significant; 0.92σ cosD-only differential (Step 022)
+[12:56:50]     
 Verdict: Dust attribution unreliable; TEP superior
-[19:25:17]     Step 039 completed successfully
+[12:56:50]     Step 039 completed successfully

@@ -1,37 +1,37 @@
-[19:25:50] ═══ Starting Systematic Projection Analysis...
-[19:25:50] ═══ ═══ Starting Step 044: Systematic Projection Analysis...
-[19:25:50]     ═══ STEP PURPOSE: Compute cos(elongation)-projected systematic bias for each error source
-[19:25:50]     ═══ METHOD: Project each systematic component onto cos(elongation); phase-locked differential
-[19:25:50]     ═══ DATA SUMMARY
-[19:25:50]         Dataset: N = 26,207 observations
-[19:25:50]         Using per-observation weights (1/σ²) from 'sigma_m'
-[19:25:50]     Linear Regression Complete (N=26207, DOF=26205):
-[19:25:50]       RSS=2.617449e+04, MSE=9.988356e-01, χ²_red=0.999
-[19:25:50]       Birge Ratio = 0.999 (Scaling factor applied: 1.000)
-[19:25:50]       Condition Number κ(R) = 2.03e+00
-[19:25:50]       Final η = -3.50423685e-04 ± 6.58754162e-05
-[19:25:50]         Baseline η = -3.504e-04 ± 6.588e-05 (5.32σ)
-[19:25:50]         Ephemeris scatter: N=2, std(η) = 2.732e-04
-[19:25:50] ═══ ═══ SYSTEMATIC PROJECTION RESULTS
-[19:25:50]     Source                          bias_η     r(cos)          p
-[19:25:50]     ------------------------------------------------------------
-[19:25:50]     Cross-ephemeris residual     2.732e-04     0.0000   1.00e+00
-[19:25:50]     Monthly mean variation (    -6.153e-05    -0.0411   2.94e-11
-[19:25:50]     Station-to-station mean      7.519e-06     0.1109   1.62e-72
-[19:25:50]     cos(2*elongation) harmon    -7.014e-06    -0.3581   0.00e+00
-[19:25:50]     Diurnal (24-hr) sinusoid    -4.278e-05    -0.0726   5.42e-32
-[19:25:50]     ------------------------------------------------------------
-[19:25:50]     Combined (quadrature)        7.564e-05
-[19:25:50]     Upper bound (linear sum)     3.921e-04
-[19:25:50] ═══ ═══ PHASE-LOCKED DIFFERENTIAL ANALYSIS
-[19:25:51]         New moon:  N=393,  mean=-1.175e-02 ± 1.540e-03 m
-[19:25:51]         Full moon: N=1506, mean=3.092e-03 ± 1.985e-03 m
-[19:25:51]         Differential η = -5.952e-04 ± 1.008e-04 (5.91σ)
-[19:25:51]         Permutation p = 0.0030 (n=1000)
-[19:25:51] ═══ ═══ COMBINED UNCERTAINTY
-[19:25:51]         Statistical:   ±6.588e-05
-[19:25:51]         Systematic:    ±2.835e-04 (quadrature(ephemeris_scatter + projected_non_ephemeris))
-[19:25:51]         Total:         ±2.911e-04
-[19:25:51]         SNR (total):   1.20σ
-[19:25:51] Results saved to results/outputs/step_044_systematic_projection_analysis.json
-[19:25:51] ✓   Systematic Projection Analysis Complete.
+[12:57:25] ═══ Starting Systematic Projection Analysis...
+[12:57:25] ═══ ═══ Starting Step 044: Systematic Projection Analysis...
+[12:57:25]     ═══ STEP PURPOSE: Compute cos(elongation)-projected systematic bias for each error source
+[12:57:25]     ═══ METHOD: Project each systematic component onto cos(elongation); phase-locked differential
+[12:57:25]     ═══ DATA SUMMARY
+[12:57:25]         Dataset: N = 26,207 observations
+[12:57:25]         Using per-observation weights (1/σ²) from 'sigma_m'
+[12:57:25]     Linear Regression Complete (N=26207, DOF=26205):
+[12:57:25]       RSS=2.617534e+04, MSE=9.988682e-01, χ²_red=0.999
+[12:57:25]       Birge Ratio = 0.999 (Scaling factor applied: 1.000)
+[12:57:25]       Condition Number κ(R) = 2.03e+00
+[12:57:25]       Final η = -3.45417275e-04 ± 6.59380631e-05
+[12:57:25]         Baseline η = -3.454e-04 ± 6.594e-05 (5.24σ)
+[12:57:25]         Ephemeris scatter: N=2, std(η) = 4.111e-04
+[12:57:25] ═══ ═══ SYSTEMATIC PROJECTION RESULTS
+[12:57:25]     Source                          bias_η     r(cos)          p
+[12:57:25]     ------------------------------------------------------------
+[12:57:25]     Cross-ephemeris residual     4.111e-04     0.0000   1.00e+00
+[12:57:25]     Monthly mean variation (    -8.283e-05    -0.0559   1.30e-19
+[12:57:25]     Station-to-station mean      7.379e-06     0.1123   2.31e-74
+[12:57:25]     cos(2*elongation) harmon     1.388e-05     0.3645   0.00e+00
+[12:57:25]     Diurnal (24-hr) sinusoid     6.681e-06     0.0099   1.08e-01
+[12:57:25]     ------------------------------------------------------------
+[12:57:25]     Combined (quadrature)        8.431e-05
+[12:57:25]     Upper bound (linear sum)     5.218e-04
+[12:57:25] ═══ ═══ PHASE-LOCKED DIFFERENTIAL ANALYSIS
+[12:57:25]         New moon:  N=359,  mean=-1.296e-02 ± 1.258e-03 m
+[12:57:25]         Full moon: N=1470, mean=3.259e-03 ± 2.076e-03 m
+[12:57:25]         Differential η = -6.506e-04 ± 9.737e-05 (6.68σ)
+[12:57:25]         Permutation p = 0.0030 (n=1000)
+[12:57:25] ═══ ═══ COMBINED UNCERTAINTY
+[12:57:25]         Statistical:   ±6.594e-05
+[12:57:25]         Systematic:    ±4.196e-04 (quadrature(ephemeris_scatter + projected_non_ephemeris))
+[12:57:25]         Total:         ±4.248e-04
+[12:57:25]         SNR (total):   0.81σ
+[12:57:25] Results saved to results/outputs/step_044_systematic_projection_analysis.json
+[12:57:25] ✓   Systematic Projection Analysis Complete.

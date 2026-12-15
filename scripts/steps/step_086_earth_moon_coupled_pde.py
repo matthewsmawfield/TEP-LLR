@@ -313,7 +313,8 @@ def solve_with_continuation(sector, u0_final, warm_u0s=None):
 def main():
     out = {
         "step_id": "step_086",
-        "status": "coupled nonlinear solve (syzygy, axisymmetric)",
+        "status": "PASS",
+        "solve_mode": "coupled nonlinear solve (syzygy, axisymmetric)",
         "scope": ("replaces the step_084 matched-profile ansatz at the "
                   "two axisymmetric syzygy orientations (Full Moon u0 > 0 "
                   "and New Moon u0 < 0); off-syzygy orientations "

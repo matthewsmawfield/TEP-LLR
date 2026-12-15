@@ -1,30 +1,30 @@
-[19:25:54] ═══ Starting Step 046b: Equal-N Injection Simulation
-[19:25:54]     Purpose: Parametric equal-N simulation at the headline Step 050 precision-weighted η
-[19:25:54]     Loaded eta_true from Step 050 (precision-weighted WLS): -3.909e-04
-[19:25:54]     Loaded observed equal-N |t| from Step 046: 0.0828
-[19:25:54]     Loaded real data: 26,207 observations
-[19:25:54]       APO: N=2,595, RMS=3.2 cm, mean_cosD=-0.231
-[19:25:54]       Grasse: N=19,390, RMS=9.9 cm, mean_cosD=-0.131
-[19:25:54]       Haleakala: N=737, RMS=13.8 cm, mean_cosD=-0.334
-[19:25:54]       Matera: N=346, RMS=6.2 cm, mean_cosD=-0.026
-[19:25:54]       McDonald2: N=3,139, RMS=9.6 cm, mean_cosD=-0.316
-[19:25:54] 
-[19:25:54] >>> >>> Running 2000 equal-N simulations under eta_true = -3.909e-04 (12 worker processes)
-[19:26:02] 
-[19:26:02] ═══ ═══ SIMULATION RESULTS
-[19:26:02]       N_MC = 2000 (successful iterations)
-[19:26:02]       Mean |t| = 1.001
-[19:26:02]       Median |t| = 0.882
-[19:26:02]       Std |t| = 0.710
-[19:26:02]       Fraction with |t| < 0.5: 29.9%
-[19:26:02]       Fraction with |t| < 1.0: 55.4%
-[19:26:02]       Observed Step 046 |t| = 0.083
-[19:26:02]       Fraction below observed: 4.9%
-[19:26:02]       Percentile of observed: 4.9%
-[19:26:02]       25th percentile |t| = 0.414
-[19:26:02]       75th percentile |t| = 1.462
-[19:26:02]       Observed 0.08σ in bulk (25th–75th)? False
-[19:26:02]       Mean SNR = 1.001
-[19:26:02]       Median SNR = 0.882
-[19:26:02] Results saved to results/outputs/step_046b_equal_n_injection_simulation.json
-[19:26:02] ✓   Equal-N Injection Simulation Complete.
+[12:57:29] ═══ Starting Step 046b: Equal-N Injection Simulation
+[12:57:29]     Purpose: Parametric equal-N simulation at the headline Step 050 precision-weighted η
+[12:57:29]     Loaded eta_true from Step 050 (precision-weighted WLS): -3.499e-04
+[12:57:29]     Loaded observed equal-N |t| from Step 046: 0.2102
+[12:57:29]     Loaded real data: 26,207 observations
+[12:57:29]       APO: N=2,595, RMS=3.2 cm, mean_cosD=-0.236
+[12:57:29]       Grasse: N=19,390, RMS=9.9 cm, mean_cosD=-0.128
+[12:57:29]       Haleakala: N=737, RMS=13.8 cm, mean_cosD=-0.325
+[12:57:29]       Matera: N=346, RMS=6.2 cm, mean_cosD=-0.011
+[12:57:29]       McDonald2: N=3,139, RMS=9.6 cm, mean_cosD=-0.319
+[12:57:29] 
+[12:57:29] >>> >>> Running 2000 equal-N simulations under eta_true = -3.499e-04 (12 worker processes)
+[12:57:46] 
+[12:57:46] ═══ ═══ SIMULATION RESULTS
+[12:57:46]       N_MC = 2000 (successful iterations)
+[12:57:46]       Mean |t| = 0.951
+[12:57:46]       Median |t| = 0.819
+[12:57:46]       Std |t| = 0.683
+[12:57:46]       Fraction with |t| < 0.5: 30.9%
+[12:57:46]       Fraction with |t| < 1.0: 58.8%
+[12:57:46]       Observed Step 046 |t| = 0.210
+[12:57:46]       Fraction below observed: 13.6%
+[12:57:46]       Percentile of observed: 13.6%
+[12:57:46]       25th percentile |t| = 0.399
+[12:57:46]       75th percentile |t| = 1.394
+[12:57:46]       Observed 0.21σ in bulk (25th–75th)? False
+[12:57:46]       Mean SNR = 0.951
+[12:57:46]       Median SNR = 0.819
+[12:57:46] Results saved to results/outputs/step_046b_equal_n_injection_simulation.json
+[12:57:46] ✓   Equal-N Injection Simulation Complete.

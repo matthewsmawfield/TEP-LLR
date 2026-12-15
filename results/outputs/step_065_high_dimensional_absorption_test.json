@@ -5,139 +5,139 @@
   "simulation": {
     "n_observations": 25445,
     "n_basis_parameters": 82,
-    "condition_number": 1.4393576324432496e+20,
-    "injected_eta": -0.0003908842592328793,
-    "injected_amplitude_mm": 5.08149537002743
+    "condition_number": 4.168222346310967e+22,
+    "injected_eta": -0.000349861223956453,
+    "injected_amplitude_mm": 4.548195911433889
   },
   "test_a_white_noise_static": {
     "test_surface": "white_noise",
     "n_observations": 25445,
-    "injected_eta": -0.0003908842592328793,
-    "injected_amplitude_mm": 5.08149537002743,
+    "injected_eta": -0.000349861223956453,
+    "injected_amplitude_mm": 4.548195911433889,
     "pre_clean": {
-      "amplitude_m": 0.00019054965397780164,
-      "amplitude_err_m": 0.0007870820335456231,
-      "eta": 1.4657665690600126e-05,
-      "eta_err": 6.054477181120178e-05,
-      "snr": 0.24209630744513297
+      "amplitude_m": 0.0001677900556393806,
+      "amplitude_err_m": 0.000788328793437705,
+      "eta": 1.290692735687543e-05,
+      "eta_err": 6.0640676418285e-05,
+      "snr": 0.21284273394060627
     },
     "pre_fit": {
-      "amplitude_m": -0.004890945716049628,
-      "amplitude_err_m": 0.0007870820335456231,
-      "eta": -0.0003762265935422791,
-      "eta_err": 6.054477181120178e-05,
-      "snr": 6.214022817948271
+      "amplitude_m": -0.004380405855794506,
+      "amplitude_err_m": 0.000788328793437705,
+      "eta": -0.0003369542965995774,
+      "eta_err": 6.0640676418285e-05,
+      "snr": 5.5565721971065525
     },
     "post_fit_without_cosd": {
-      "amplitude_m": -1.4073611425215214e-05,
-      "amplitude_err_m": 0.0007858554135901538,
-      "eta": -1.0825854942473242e-06,
-      "eta_err": 6.045041643001183e-05,
-      "snr": 0.017908652382911505
+      "amplitude_m": -1.1003540331420804e-05,
+      "amplitude_err_m": 0.0007871109867689173,
+      "eta": -8.464261793400619e-07,
+      "eta_err": 6.05469989822244e-05,
+      "snr": 0.013979655368031677
     },
     "post_fit_with_cosd": {
-      "amplitude_m": 5.889566303220941e-16,
-      "amplitude_err_m": 0.0007858549178275234,
-      "eta": 4.530435617862262e-17,
-      "eta_err": 6.045037829442488e-05,
-      "snr": 7.494470250949758e-13
+      "amplitude_m": -2.359295578962848e-14,
+      "amplitude_err_m": 0.0007871106997783994,
+      "eta": -1.8148427530483447e-15,
+      "eta_err": 6.0546976906030726e-05,
+      "snr": 2.997412663335763e-11
     },
-    "joint_fit_eta": -0.00010944176424070856,
-    "eta_survived": -1.574025118484745e-05,
-    "absorption_fraction": 0.9597316831950764,
-    "survival_fraction": 0.0402683168049236
+    "joint_fit_eta": -8.120384244373592e-05,
+    "eta_survived": -1.3753353536215492e-05,
+    "absorption_fraction": 0.960689117300043,
+    "survival_fraction": 0.03931088269995697
   },
   "test_b_modulated_tep": {
     "test_surface": "modulated_tep",
-    "injected_eta": -0.0003908842592328793,
+    "injected_eta": -0.000349861223956453,
     "pre_fit": {
-      "amplitude_m": -0.00507846555511559,
-      "amplitude_err_m": 0.0007867454358884207,
-      "eta": -0.00039065119654735304,
-      "eta_err": 6.0518879683724666e-05,
-      "snr": 6.455030208571604
+      "amplitude_m": -0.004545338175751209,
+      "amplitude_err_m": 0.0007880791288886068,
+      "eta": -0.0003496413981347084,
+      "eta_err": 6.062147145296976e-05,
+      "snr": 5.767616485620294
     },
     "post_fit_without_cosd": {
-      "amplitude_m": -0.00018272672399989224,
-      "amplitude_err_m": 0.0007752382201069498,
-      "eta": -1.4055901846145556e-05,
-      "eta_err": 5.963370923899614e-05,
-      "snr": 0.2357039671943467
+      "amplitude_m": -0.0002459597559509875,
+      "amplitude_err_m": 0.0007763888332875614,
+      "eta": -1.8919981226999036e-05,
+      "eta_err": 5.972221794519703e-05,
+      "snr": 0.3167997083490871
     },
     "post_fit_with_cosd": {
-      "amplitude_m": 7.135105924062059e-15,
-      "amplitude_err_m": 0.0007751534977791982,
-      "eta": 5.488543018509276e-16,
-      "eta_err": 5.96271921368614e-05,
-      "snr": 9.204765178127967e-12
+      "amplitude_m": 1.7186542261293566e-14,
+      "amplitude_err_m": 0.0007762434454574748,
+      "eta": 1.3220417124071974e-15,
+      "eta_err": 5.9711034265959595e-05,
+      "snr": 2.214066007496498e-11
     },
-    "joint_fit_eta": -0.0014209526208522729,
+    "joint_fit_eta": -0.0018151319160538799,
     "sideband_pre_fit": {
-      "power_minus": 0.006377076830746036,
-      "power_centre": 0.0027814089752751622,
-      "power_plus": 0.000656277319090138,
-      "total_sideband_power": 0.009814763125111337,
-      "sideband_fraction": 0.7166096685350609
+      "power_minus": 0.00640522779447918,
+      "power_centre": 0.0023416972083466067,
+      "power_plus": 0.00067880797736717,
+      "total_sideband_power": 0.009425732980192957,
+      "sideband_fraction": 0.7515633836363281
     },
     "sideband_post_fit": {
-      "power_minus": 9.097782614623422e-10,
-      "power_centre": 9.333546698254982e-05,
-      "power_plus": 0.0005761049466888606,
-      "total_sideband_power": 0.0006694413234496719,
-      "sideband_fraction": 0.8605770756702223
+      "power_minus": 8.442287061272978e-10,
+      "power_centre": 0.00011689034112463681,
+      "power_plus": 0.0005978422694455027,
+      "total_sideband_power": 0.0007147334547988457,
+      "sideband_fraction": 0.8364560377860941
     },
-    "sideband_ratio_pre": 2.5287018961820853,
-    "sideband_ratio_post": 6.172421643048423,
-    "sideband_ratio_survival_fraction": 2.4409447599844576
+    "sideband_ratio_pre": 3.0251715493345737,
+    "sideband_ratio_post": 5.114563854653704,
+    "sideband_ratio_survival_fraction": 1.6906690319029078
   },
   "test_c_real_inpop_sidebands": {
     "test_surface": "real_inpop_sidebands",
-    "pre_fit_eta": -0.0003177266644406375,
-    "pre_fit_eta_err": 6.051938437550738e-05,
-    "post_fit_eta": -1.332924135307353e-05,
-    "post_fit_eta_err": 5.9633145161012106e-05,
+    "pre_fit_eta": -0.0002839162589529285,
+    "pre_fit_eta_err": 6.062193120934533e-05,
+    "post_fit_eta": -1.8230180060091095e-05,
+    "post_fit_eta_err": 5.9721495074852065e-05,
     "sideband_pre_fit": {
-      "power_minus": 0.00628200121721645,
-      "power_centre": 0.002165810080777394,
-      "power_plus": 0.000596362165689843,
-      "total_sideband_power": 0.009044173463683688,
-      "sideband_fraction": 0.7605297941847236
+      "power_minus": 0.006305443349004282,
+      "power_centre": 0.0018358546562028573,
+      "power_plus": 0.0006290955509243926,
+      "total_sideband_power": 0.008770393556131531,
+      "sideband_fraction": 0.7906759093017691
     },
     "sideband_post_fit": {
-      "power_minus": 9.105415327735327e-10,
-      "power_centre": 9.175117100296209e-05,
-      "power_plus": 0.0005745362936885295,
-      "total_sideband_power": 0.0006662883752330244,
-      "sideband_fraction": 0.8622951046221188
+      "power_minus": 8.447442344944287e-10,
+      "power_centre": 0.00011521421544379803,
+      "power_plus": 0.0005966543005725828,
+      "total_sideband_power": 0.0007118693607606153,
+      "sideband_fraction": 0.8381525855801767
     },
-    "sideband_ratio_pre": 3.175884831248629,
-    "sideband_ratio_post": 6.2619059566173165,
-    "sideband_ratio_survival_fraction": 1.9717043562172842
+    "sideband_ratio_pre": 3.7772809936226377,
+    "sideband_ratio_post": 5.178659100515841,
+    "sideband_ratio_survival_fraction": 1.3710018156603165
   },
   "basis_projection": {
-    "max_projection": 0.9258296861397776,
-    "n_above_0_01": 69,
+    "max_projection": 0.9258382101613097,
+    "n_above_0_01": 72,
     "n_above_0_001": 81,
     "top_5_projections": [
       {
         "name": "sin_2D",
-        "projection": 0.9258296861397776
+        "projection": 0.9258382101613097
       },
       {
         "name": "cos_3D",
-        "projection": 0.5805124327203737
+        "projection": 0.5872298514369612
       },
       {
         "name": "cos_2D",
-        "projection": 0.3564632111519827
+        "projection": 0.36279539837290664
       },
       {
         "name": "sin_3D",
-        "projection": 0.3108236892747462
+        "projection": 0.3132360653597817
       },
       {
         "name": "t3",
-        "projection": 0.1999584310049603
+        "projection": 0.20216048878581522
       }
     ]
   },
@@ -147,9 +147,9 @@
     "interpretation": "The high-dimensional basis has strong projection onto the central cos(D) carrier. The defensible positive evidence from this step is sideband-structure survival; central-carrier absorption remains a source-level refit question."
   },
   "conclusion": {
-    "white_noise_absorption_pct": 95.97,
-    "modulated_sideband_ratio_survival_pct": 244.09,
-    "real_sideband_ratio_survival_pct": 197.17,
-    "key_finding": "A 82-parameter ephemeris-like basis can strongly absorb or over-absorb a static synodic carrier on the real LLR sampling manifold (absorption 96.0% in the worst-case linear scenario). However, the dynamically modulated TEP signal's sideband-to-carrier ratio survives at 244.1% after fitting. On real INPOP19a residuals, the sideband-to-carrier ratio survives at 197.2%. The persistence of sideband structure under this high-dimensional linear stress test supports the interpretation that the residual signal carries a dynamical signature, not merely leakage from a partially absorbed static component. Moreover, the actual INPOP19a residuals exhibit \u03b7 = -3.18e-04, confirming that INPOP's own 100+ parameter fit did not absorb the signal. This proxy is a linear stress test, not a symplectic N-body integrator, and cannot emulate the iterative dynamic potentials of the actual Fortran/C++ code underlying INPOP or DE430. A source-level INPOP/DE430 refit with \u03b7 free remains the definitive absorption test."
+    "white_noise_absorption_pct": 96.07,
+    "modulated_sideband_ratio_survival_pct": 169.07,
+    "real_sideband_ratio_survival_pct": 137.1,
+    "key_finding": "A 82-parameter ephemeris-like basis can strongly absorb or over-absorb a static synodic carrier on the real LLR sampling manifold (absorption 96.1% in the worst-case linear scenario). However, the dynamically modulated TEP signal's sideband-to-carrier ratio survives at 169.1% after fitting. On real INPOP19a residuals, the sideband-to-carrier ratio survives at 137.1%. The persistence of sideband structure under this high-dimensional linear stress test supports the interpretation that the residual signal carries a dynamical signature, not merely leakage from a partially absorbed static component. Moreover, the actual INPOP19a residuals exhibit \u03b7 = -2.84e-04, confirming that INPOP's own 100+ parameter fit did not absorb the signal. This proxy is a linear stress test, not a symplectic N-body integrator, and cannot emulate the iterative dynamic potentials of the actual Fortran/C++ code underlying INPOP or DE430. A source-level INPOP/DE430 refit with \u03b7 free remains the definitive absorption test."
   }
 }

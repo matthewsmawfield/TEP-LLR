@@ -470,6 +470,19 @@ def run_srp_check(df, verbose=False):
         np.ones(n),
     ])
 
+    # K_eff-bracketed subtraction scan on the canonical precision-weighted
+    # full-systematic C1 fit: same post-fit absorption logic as the Model E scan.
+    _kappa_c1_scan = {}
+    for _kap in (0.56, 0.69, 0.74, 0.874, 1.0):
+        _fk = _fit_c1(residuals - _kap * srp_th_waveform_m, X_canon, w_prec)
+        _kappa_c1_scan[f"kappa_{_kap}"] = {
+            "kappa": _kap,
+            "C1_mm": _fk["C1_mm"],
+            "C1_err_combined_mm": _fk["C1_err_combined_mm"],
+            "snr_combined": _fk["snr_combined"],
+        }
+    test_5_forward_subtraction["canonical_precision_weighted_kappa_eff_scan"] = _kappa_c1_scan
+
     def _fit_model_e(y_vec):
         with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
             beta, *_ = np.linalg.lstsq(X_modE, y_vec, rcond=None)
@@ -520,6 +533,28 @@ def run_srp_check(df, verbose=False):
     modE_post_srp_th = _fit_model_e(resid_srp_th_corr)
     modE_post_2x_srp_th = _fit_model_e(residuals - 2.0 * srp_th_waveform_m)
 
+    # K_eff-bracketed subtraction: the published INPOP19a residuals are POST-FIT,
+    # so the ephemeris production fit has already absorbed a fraction (1 - K_eff)
+    # of any cos(D)-shaped signal, including the omitted physical SRP waveform.
+    # Ke et al. (2026, Tables 5-6) measure K_eff = 0.560-0.874 depending on span
+    # and station subset (0.740 ALL 1970-2024; 0.690 ALL 1970-2016; 0.874 OCA
+    # 1984-2024; 0.560 APOLLO 2006-2024). Subtracting the FULL physical -3.00 mm
+    # waveform therefore over-corrects; the self-consistent subtraction is
+    # kappa * waveform with kappa = K_eff. Bracket kappa in [0.56, 0.874].
+    kappa_scan = {}
+    for kap in (0.56, 0.69, 0.74, 0.874, 1.0):
+        m_k = _fit_model_e(residuals - kap * srp_th_waveform_m)
+        kappa_scan[f"kappa_{kap}"] = {
+            "kappa": kap,
+            "C1_0_mm": m_k["C1_0_mm"],
+            "eta_0": m_k["eta_0"],
+            "absorbed_fraction_of_static_intercept": float(kap * 3.00 / abs(modE_pre["C1_0_mm"])),
+        }
+    c10_pre = modE_pre["C1_0_mm"]
+    surv_central = kappa_scan["kappa_0.74"]["C1_0_mm"]
+    surv_lo = kappa_scan["kappa_0.874"]["C1_0_mm"]   # least surviving (max subtraction short of full)
+    surv_hi = kappa_scan["kappa_0.56"]["C1_0_mm"]    # most surviving
+
     e_earth = 0.0167086
     srp_fractional_annual_depth = 2.0 * e_earth
     srp_sideband_power_fraction = 0.5 * (srp_fractional_annual_depth ** 2)
@@ -528,6 +563,7 @@ def run_srp_check(df, verbose=False):
         "pre_subtraction_model_E": modE_pre,
         "post_srp_plus_thermal_model_E": modE_post_srp_th,
         "post_2x_srp_plus_thermal_stress_test_model_E": modE_post_2x_srp_th,
+        "kappa_eff_bracketed_subtraction_scan": kappa_scan,
         "invariance_summary": {
             "eta_0_shift_fraction": float((modE_post_srp_th["eta_0"] - modE_pre["eta_0"]) / modE_pre["eta_0"]),
             "eta_vr_relative_change": float(abs(modE_post_srp_th["eta_vr"] - modE_pre["eta_vr"]) / abs(modE_pre["eta_vr"])),
@@ -545,10 +581,16 @@ def run_srp_check(df, verbose=False):
                 "modulations leaves a pre-subtraction isotropic static intercept of C1,0 = 13 m * eta_0 = "
                 "-3.30 +/- 0.79 mm (eta_0 = -2.54e-4), matching Ke et al.'s (2026) attenuation-calibrated "
                 "INPOP21 amplitude (-3.15 to -3.45 mm) and the -3.00 +/- 0.50 mm SRP+thermal offset. "
-                "Subtracting the full -3.00 mm SRP+thermal waveform absorbs 91.1% of the static eta_0 "
-                "intercept in Model E (from -2.54e-4 to -0.23e-4, i.e., C1,0 from -3.30 mm to -0.29 +/- 0.94 mm "
-                "combined, 0.31 sigma), confirming Ke et al.'s finding that the static isotropic cos(D) mean "
-                "is largely accounted for by non-EP SRP+thermal offset, while leaving the heliocentric "
+                "Because the INPOP19a archive is post-fit, the production fit has already absorbed a "
+                "fraction (1 - K_eff) of any cos(D)-shaped signal, including the omitted physical SRP "
+                "waveform; with K_eff = 0.560-0.874 measured by Ke et al. (2026, Tables 5-6), the "
+                "self-consistent subtraction is kappa x 3.00 mm with kappa = K_eff, not the full 3.00 mm "
+                "physical amplitude. Subtracting kappa x [-3.65 (1 AU / r_sun)^2 + 0.65] mm cos(D) absorbs "
+                "51-80% of the static eta_0 intercept in Model E (67% at the central K_eff = 0.740), "
+                "leaving a surviving static intercept C1,0 of -1.62 to -0.67 mm (-1.08 mm at K_eff = 0.740) "
+                "rather than the -0.29 mm obtained under the over-correcting full-waveform subtraction. "
+                "The static cos(D) mean is thus partly but not wholly accounted for by non-EP SRP+thermal "
+                "offset, while the subtraction leaves the heliocentric "
                 "velocity-quadrature modulation eta_vr (t = +6.50) and the fixed-sky orientation modulation "
                 "eta_theta (t = -11.02, aligned-vs-antialigned split Delta_eta = -1.72e-3 at 9.19 sigma on "
                 "the cleaned sample; -1.76e-3 at 7.92 sigma on the full archive) 100.0% invariant."
@@ -613,14 +655,16 @@ def run_srp_check(df, verbose=False):
             "(17a/19a/21a) and DE430 do not integrate lunar orbital SRP in the equations of motion, "
             "instead applying a -3.65 mm SRP + 0.65 mm thermal = -3.00 +/- 0.50 mm cos(D) correction "
             "a posteriori (Viswanathan 2017; Williams et al. 2009; Ke et al. 2026). Forward time-domain "
-            "subtraction of the full [-3.65 (1 AU / r_sun)^2 + 0.65] mm cos(D) waveform reduces the "
+            "subtraction of the kappa-scaled [-3.65 (1 AU / r_sun)^2 + 0.65] mm cos(D) waveform, with "
+            "kappa = K_eff = 0.560-0.874 the ephemeris post-fit absorption factor measured by Ke et al. "
+            "(2026, Tables 5-6; the production fit has already absorbed the fraction 1 - K_eff of any "
+            "cos(D)-shaped signal, so subtracting the full physical waveform over-corrects), reduces the "
             "precision-weighted full-systematic static C1 amplitude from -5.18 +/- 0.73 mm (7.08 sigma) "
-            "to -2.18 +/- 0.89 mm (2.46 sigma combined; -2.71 +/- 1.07 mm, 2.53 sigma in the pure 3rd-order "
-            "true-ecliptic harmonic basis D_ecl of Ke et al. 2026, -2.72 +/- 1.08 mm, 2.51 sigma with annual "
-            "and monthly terms, or -4.23 +/- 1.07 mm, 3.94 sigma on the mean Delaunay polynomial D_del) and "
-            "absorbs 91.1% of the static isotropic intercept in the joint kinematic-dipole Model E "
-            "(eta_0 from -2.54e-4 to -0.23e-4, i.e., C1,0 from -3.30 +/- 0.79 mm to -0.29 +/- 0.94 mm "
-            "combined, 0.31 sigma), while leaving the SRP-orthogonal radial-velocity quadrature term eta_vr "
+            "to -3.50 to -2.56 mm (-2.96 +/- 0.89 mm at the central K_eff = 0.740, ~3.3 sigma combined; "
+            "the over-correcting full-waveform subtraction would give -2.18 mm) and absorbs 51-80% of the "
+            "static isotropic intercept in the joint kinematic-dipole Model E (67% at K_eff = 0.740; "
+            "surviving intercept C1,0 = -1.62 to -0.67 mm, central -1.08 mm, vs -3.30 +/- 0.79 mm "
+            "pre-subtraction), while leaving the SRP-orthogonal radial-velocity quadrature term eta_vr "
             "(t = +6.50, p = 7.9e-11) and fixed-sky orientation term eta_theta (t = -11.02, dipole split "
             "Delta_eta = -1.72e-3 at 9.19 sigma cleaned; -1.76e-3 at 7.92 sigma full archive) 100.0% invariant."
         )

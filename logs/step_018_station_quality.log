@@ -1,36 +1,36 @@
-[19:24:15] ═══ ═══ Starting Step 018: Station Quality Diagnostics...
-[19:24:15]     ═══ STEP PURPOSE: Investigate Haleakala and other station anomalies through quality metrics
-[19:24:15]     ═══ METHOD: Quality metrics comparison (RMS, outlier rate, gaps), systematic correlation analysis, quality-cut sensitivity tests
-[19:24:15]     ═══ PARAMETERS: IQR outlier threshold=3×, quality cut max residual=0.5m
-[19:24:15] Step 018: Station Quality Diagnostics
-[19:24:15]     ═══ DATA SUMMARY
-[19:24:15]         Dataset: N = 26,207 observations
-[19:24:15]         Stations: ['APO', 'Grasse', 'Haleakala', 'Matera', 'McDonald2']
-[19:24:15]         Data source: INPOP19a_all_stations_residuals.csv
-[19:24:15]     ═══ ANALYSIS TRACE
-[19:24:15] >>> >>> Analyzing station quality metrics across all stations
-[19:24:15] Analyzing station quality metrics...
-[19:24:15] >>> >>> Detailed analysis of Haleakala anomaly
-[19:24:15] Detailed analysis of Haleakala anomaly...
-[19:24:15] >>> >>> Testing Haleakala quality cuts
-[19:24:15] Testing Haleakala quality cuts...
-[19:24:15] >>> >>> Analyzing McDonald2 era split
-[19:24:15]     ═══ RESULTS SUMMARY
-[19:24:15]         Stations analyzed: 5
-[19:24:15]         Quality outliers identified: 0
-[19:24:15]         Haleakala RMS: 13.8 cm
-[19:24:15]         Haleakala n_obs: 737
-[19:24:15]         Haleakala likely causes: ['small_sample']
-[19:24:15]         Multi-station confidence: HIGH
-[19:24:15]     ═══ INTERPRETATION
-[19:24:15]         Haleakala positive η explained by: small_sample
-[19:24:15]         Station quality analysis tests for systematic biases
-[19:24:15]         Quality-cut sensitivity tests validate signal robustness
-[19:24:15]     ═══ REPRODUCIBILITY
-[19:24:15]         Output file: results/outputs/step_018_station_quality.json
-[19:24:15]         IQR outlier threshold: 3×
-[19:24:15]         Quality cut max residual: 0.5m
-[19:24:15] Haleakala RMS: 13.8 cm
-[19:24:15] Haleakala n_obs: 737
-[19:24:15] Haleakala likely causes: ['small_sample']
-[19:24:15] Results saved to results/outputs/step_018_station_quality.json
+[12:55:59] ═══ ═══ Starting Step 018: Station Quality Diagnostics...
+[12:55:59]     ═══ STEP PURPOSE: Investigate Haleakala and other station anomalies through quality metrics
+[12:55:59]     ═══ METHOD: Quality metrics comparison (RMS, outlier rate, gaps), systematic correlation analysis, quality-cut sensitivity tests
+[12:55:59]     ═══ PARAMETERS: IQR outlier threshold=3×, quality cut max residual=0.5m
+[12:55:59] Step 018: Station Quality Diagnostics
+[12:55:59]     ═══ DATA SUMMARY
+[12:55:59]         Dataset: N = 26,207 observations
+[12:55:59]         Stations: ['APO', 'Grasse', 'Haleakala', 'Matera', 'McDonald2']
+[12:55:59]         Data source: INPOP19a_all_stations_residuals.csv
+[12:55:59]     ═══ ANALYSIS TRACE
+[12:55:59] >>> >>> Analyzing station quality metrics across all stations
+[12:55:59] Analyzing station quality metrics...
+[12:55:59] >>> >>> Detailed analysis of Haleakala anomaly
+[12:55:59] Detailed analysis of Haleakala anomaly...
+[12:55:59] >>> >>> Testing Haleakala quality cuts
+[12:55:59] Testing Haleakala quality cuts...
+[12:55:59] >>> >>> Analyzing McDonald2 era split
+[12:55:59]     ═══ RESULTS SUMMARY
+[12:55:59]         Stations analyzed: 5
+[12:55:59]         Quality outliers identified: 0
+[12:55:59]         Haleakala RMS: 13.8 cm
+[12:55:59]         Haleakala n_obs: 737
+[12:55:59]         Haleakala likely causes: ['small_sample']
+[12:55:59]         Multi-station confidence: HIGH
+[12:55:59]     ═══ INTERPRETATION
+[12:55:59]         Haleakala positive η explained by: small_sample
+[12:55:59]         Station quality analysis tests for systematic biases
+[12:55:59]         Quality-cut sensitivity tests validate signal robustness
+[12:55:59]     ═══ REPRODUCIBILITY
+[12:55:59]         Output file: results/outputs/step_018_station_quality.json
+[12:55:59]         IQR outlier threshold: 3×
+[12:55:59]         Quality cut max residual: 0.5m
+[12:55:59] Haleakala RMS: 13.8 cm
+[12:55:59] Haleakala n_obs: 737
+[12:55:59] Haleakala likely causes: ['small_sample']
+[12:55:59] Results saved to results/outputs/step_018_station_quality.json

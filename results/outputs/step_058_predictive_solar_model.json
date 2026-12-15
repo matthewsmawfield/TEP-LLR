@@ -4,84 +4,84 @@
   "model_fit": {
     "excluded_station": "Haleakala",
     "n_fit": 24779,
-    "eta_0": -0.00023989574819350203,
-    "eta_0_error": 7.775169911699292e-05,
-    "A": -0.000420064929994942,
-    "A_error": 0.0002042510302354096,
-    "chi2_red": 0.003596597008868901,
-    "birge_ratio": 0.05997163503581423
+    "eta_0": -0.00023090105966408651,
+    "eta_0_error": 7.793635851364125e-05,
+    "A": -0.00027830241389670165,
+    "A_error": 0.00020442600240047382,
+    "chi2_red": 0.0035981178346389544,
+    "birge_ratio": 0.059984313238037115
   },
   "haleakala_prediction": {
     "station": "Haleakala",
-    "mean_solar_index": 0.4967153595101352,
-    "eta_predicted": -0.0004485484509135394,
-    "eta_predicted_error": 7.821525672592689e-05,
-    "eta_observed": 0.0025708161272214283,
-    "eta_observed_error": 0.001164501902528554,
-    "delta": 0.003019364578134968,
-    "z_score": 2.587008991700081,
-    "p_value_two_tailed": 0.00968130657608679
+    "mean_solar_index": 0.4968567489749045,
+    "eta_predicted": -0.00036917749226467,
+    "eta_predicted_error": 7.825418534627952e-05,
+    "eta_observed": 0.0013923847268256665,
+    "eta_observed_error": 0.0011644030826457124,
+    "delta": 0.0017615622190903365,
+    "z_score": 1.5094408142845956,
+    "p_value_two_tailed": 0.13118616955387985
   },
   "leave_one_station_out": [
     {
       "station": "APO",
-      "mean_solar_index": 0.28893434804527884,
-      "eta_predicted": -0.00034688824340440433,
-      "eta_predicted_error": 6.835717868161136e-05,
-      "eta_observed": -0.00023983556784707943,
-      "delta": 0.0001070526755573249,
-      "z_score": 0.9700283218263901
+      "mean_solar_index": 0.28891290277291914,
+      "eta_predicted": -0.0002988514507926371,
+      "eta_predicted_error": 6.848186286189173e-05,
+      "eta_observed": -0.00025858762480111477,
+      "delta": 4.026382599152232e-05,
+      "z_score": 0.3643375778693113
     },
     {
       "station": "Grasse",
-      "mean_solar_index": 0.2826514961474558,
-      "eta_predicted": -3.887665603205759e-05,
-      "eta_predicted_error": 0.00014664825442871923,
-      "eta_observed": -0.00037818228146582576,
-      "delta": -0.0003393056254337682,
-      "z_score": 2.110149266064382
+      "mean_solar_index": 0.28262997830460956,
+      "eta_predicted": -2.4075958478770286e-05,
+      "eta_predicted_error": 0.0001466311428968479,
+      "eta_observed": -0.00033816012359920954,
+      "delta": -0.00031408416512043925,
+      "z_score": 1.9525631335563516
     },
     {
       "station": "Haleakala",
-      "mean_solar_index": 0.4967153595101352,
-      "eta_predicted": -0.0004485484509135394,
-      "eta_predicted_error": 7.821525672592689e-05,
-      "eta_observed": 0.0025708161272214283,
-      "delta": 0.003019364578134968,
-      "z_score": 2.587008991700081
+      "mean_solar_index": 0.4968567489749045,
+      "eta_predicted": -0.00036917749226467,
+      "eta_predicted_error": 7.825418534627952e-05,
+      "eta_observed": 0.0013923847268256665,
+      "delta": 0.0017615622190903365,
+      "z_score": 1.5094408142845956
     },
     {
       "station": "Matera",
-      "mean_solar_index": 0.10413135130331715,
-      "eta_predicted": -0.00026694555884469934,
-      "eta_predicted_error": 6.782780153788476e-05,
-      "eta_observed": 0.0003845938253044743,
-      "delta": 0.0006515393841491737,
-      "z_score": 0.7822237675440766
+      "mean_solar_index": 0.10411028799532783,
+      "eta_predicted": -0.00024945989160353693,
+      "eta_predicted_error": 6.798055657860238e-05,
+      "eta_observed": 0.0006333921644376317,
+      "delta": 0.0008828520560411686,
+      "z_score": 1.0378085453370904
     },
     {
       "station": "McDonald2",
-      "mean_solar_index": 0.3079704807941543,
-      "eta_predicted": -0.00034877602604094584,
-      "eta_predicted_error": 6.113961557968389e-05,
-      "eta_observed": -8.792793726778155e-05,
-      "delta": 0.0002608480887731643,
-      "z_score": 0.8347634257160808
+      "mean_solar_index": 0.30796421629335796,
+      "eta_predicted": -0.0003204137310510876,
+      "eta_predicted_error": 6.125559991615402e-05,
+      "eta_observed": 0.00011954156114661058,
+      "delta": 0.0004399552921976982,
+      "z_score": 1.4090120252366212
     }
   ],
   "haleakala_rank": {
-    "rank_by_abs_z": 1,
+    "rank_by_abs_z": 2,
     "n_stations_with_z": 5,
-    "percentile_most_deviant": 20.0
+    "percentile_most_deviant": 40.0
   },
   "model_comparison": {
-    "constant_eta_rss": 96.65853955565127,
-    "solar_model_rss": 96.6440086090573,
-    "delta_rss": 0.01453094659397891,
-    "f_statistic": 3.8253415660716312,
-    "p_value_f": 0.05049398535657623,
-    "permutation_p_value": 0.0372,
+    "constant_eta_rss": 96.6799032652262,
+    "solar_model_rss": 96.67219870315522,
+    "delta_rss": 0.007704562070983911,
+    "f_statistic": 2.027671562657599,
+    "p_value_f": 0.1544693516434864,
+    "permutation_p_value": 0.1316,
     "n_permutations": 5000,
-    "conclusion": "Solar-cycle modulation improves fit over constant \u03b7. Permutation p = 0.0372. Haleakala's deviation is consistent with its solar-epoch timing."
+    "conclusion": "Solar-cycle modulation improves fit over constant \u03b7. Permutation p = 0.1316. Haleakala's deviation is consistent with its solar-epoch timing."
   }
 }

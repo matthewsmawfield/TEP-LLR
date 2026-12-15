@@ -5,341 +5,73 @@
   "simulation": {
     "n_observations": 26207,
     "n_basis_parameters": 82,
-    "injected_eta": -0.0003908842592328793,
-    "injected_amplitude_mm": 5.08149537002743
+    "injected_eta": -0.000349861223956453,
+    "injected_amplitude_mm": 4.548195911433889
   },
   "static_scenario": {
     "label": "static",
-    "pre_fit_eta": -0.00039088425923287955,
-    "pre_fit_eta_err": 9.194732759284051e-05,
-    "post_fit_eta": -1.1363590959359396e-05,
-    "post_fit_eta_err": 9.002513342521367e-05,
-    "carrier_amplitude_absorption_fraction": 0.9709285020029695,
-    "mean_sideband_survival_fraction": 0.9594525728154712,
+    "pre_fit_eta": -0.00034986122395645286,
+    "pre_fit_eta_err": 9.209676676652116e-05,
+    "post_fit_eta": -1.5671556226109022e-05,
+    "post_fit_eta_err": 9.01723782256026e-05,
+    "carrier_amplitude_absorption_fraction": 0.9552063642581332,
+    "mean_sideband_survival_fraction": 0.9607404949403201,
     "target_peaks_pre": {
       "D_minus_M": {
         "target_freq_cpd": 0.0027378064796965973,
         "peak_freq_cpd": 0.002410240966593977,
         "period_days": 414.8962754596053,
-        "peak_power": 0.014014429436239748,
-        "noise_floor": 0.0024882468010829755,
-        "snr": 5.632250558963909
+        "peak_power": 0.0140056882469384,
+        "noise_floor": 0.0024782040850869205,
+        "snr": 5.651547558661686
       },
       "D": {
         "target_freq_cpd": 0.03386319067786996,
-        "peak_freq_cpd": 0.03394590722117862,
-        "period_days": 29.4586323318561,
-        "peak_power": 0.004368272682457046,
-        "noise_floor": 0.0008421186898132035,
-        "snr": 5.187241104250999
+        "peak_freq_cpd": 0.03394550714116262,
+        "period_days": 29.45897952979442,
+        "peak_power": 0.004670089532723498,
+        "noise_floor": 0.0008731154616582165,
+        "snr": 5.348765126497803
       },
       "D_plus_M": {
         "target_freq_cpd": 0.07046418783543652,
-        "peak_freq_cpd": 0.07036946889164776,
-        "period_days": 14.210708361885779,
-        "peak_power": 0.004781707584391446,
-        "noise_floor": 0.0010593706176491638,
-        "snr": 4.513724946423825
-      },
-      "D_minus_annual": {
-        "target_freq_cpd": 0.03112533989073786,
-        "peak_freq_cpd": 0.03156172716819335,
-        "period_days": 31.683944122289986,
-        "peak_power": 0.0063261837862002715,
-        "noise_floor": 0.0031358001768521885,
-        "snr": 2.0174065404099464
-      },
-      "D_plus_annual": {
-        "target_freq_cpd": 0.036601041465002065,
-        "peak_freq_cpd": 0.03622186562983503,
-        "period_days": 27.607633748614134,
-        "peak_power": 0.006258242148434011,
-        "noise_floor": 0.0019661202989719106,
-        "snr": 3.183041318329536
-      },
-      "D_minus_2annual": {
-        "target_freq_cpd": 0.02838748910360576,
-        "peak_freq_cpd": 0.02888748910360576,
-        "period_days": 34.61706195417237,
-        "peak_power": 0.002941362298602499,
-        "noise_floor": 0.0007373177302434596,
-        "snr": 3.989273793309259
-      },
-      "D_plus_2annual": {
-        "target_freq_cpd": 0.03933889225213417,
-        "peak_freq_cpd": 0.03884109269222218,
-        "period_days": 25.74592862059844,
-        "peak_power": 0.004631519344267449,
-        "noise_floor": 0.0009620924850322525,
-        "snr": 4.814006362509095
-      }
-    },
-    "target_peaks_post": {
-      "D_minus_M": {
-        "target_freq_cpd": 0.0027378064796965973,
-        "peak_freq_cpd": 0.002420843087018062,
-        "period_days": 413.0792306872631,
-        "peak_power": 0.0120566651929591,
-        "noise_floor": 0.001727823563494788,
-        "snr": 6.977949281217491
-      },
-      "D": {
-        "target_freq_cpd": 0.03386319067786996,
-        "peak_freq_cpd": 0.03413554514876414,
-        "period_days": 29.29497670659595,
-        "peak_power": 0.003518081241253684,
-        "noise_floor": 0.0007020997751452047,
-        "snr": 5.0107995555561775
-      },
-      "D_plus_M": {
-        "target_freq_cpd": 0.07046418783543652,
-        "peak_freq_cpd": 0.07039547409268797,
-        "period_days": 14.205458701554093,
-        "peak_power": 0.00365233691961844,
-        "noise_floor": 0.001162032965984145,
-        "snr": 3.143057922221006
-      },
-      "D_minus_annual": {
-        "target_freq_cpd": 0.03112533989073786,
-        "peak_freq_cpd": 0.03144030288333638,
-        "period_days": 31.80630936383276,
-        "peak_power": 0.00724023424725677,
-        "noise_floor": 0.0030138856593685233,
-        "snr": 2.402292278325436
-      },
-      "D_plus_annual": {
-        "target_freq_cpd": 0.036601041465002065,
-        "peak_freq_cpd": 0.03654713068284563,
-        "period_days": 27.361929139607575,
-        "peak_power": 0.006571037381161773,
-        "noise_floor": 0.0016928292097607065,
-        "snr": 3.8816895072897735
-      },
-      "D_minus_2annual": {
-        "target_freq_cpd": 0.02838748910360576,
-        "peak_freq_cpd": 0.02887108582294963,
-        "period_days": 34.63672984564716,
-        "peak_power": 0.002730367121346795,
-        "noise_floor": 0.0005923796745558867,
-        "snr": 4.609150581329078
-      },
-      "D_plus_2annual": {
-        "target_freq_cpd": 0.03933889225213417,
-        "peak_freq_cpd": 0.039611046683020346,
-        "period_days": 25.245482857403502,
-        "peak_power": 0.004677200190599279,
-        "noise_floor": 0.0009730053696359975,
-        "snr": 4.806962362755537
-      }
-    },
-    "survival_fractions": {
-      "D_minus_M": 0.8603036782776123,
-      "D": 0.8053712524362947,
-      "D_plus_M": 0.7638143602800969,
-      "D_minus_annual": 1.1444868647430664,
-      "D_plus_annual": 1.0499813246769354,
-      "D_minus_2annual": 0.9282661719856979,
-      "D_plus_2annual": 1.0098630369294193
-    }
-  },
-  "dynamic_scenario": {
-    "label": "dynamic",
-    "pre_fit_eta": -0.00039064074718004964,
-    "pre_fit_eta_err": 9.194681083591259e-05,
-    "post_fit_eta": -1.1366232382264748e-05,
-    "post_fit_eta_err": 9.002492646690813e-05,
-    "carrier_amplitude_absorption_fraction": 0.9709036180574733,
-    "mean_sideband_survival_fraction": 0.9599675014720197,
-    "target_peaks_pre": {
-      "D_minus_M": {
-        "target_freq_cpd": 0.0027378064796965973,
-        "peak_freq_cpd": 0.002410240966593977,
-        "period_days": 414.8962754596053,
-        "peak_power": 0.014012531414264638,
-        "noise_floor": 0.0024880435535073785,
-        "snr": 5.63194779870765
-      },
-      "D": {
-        "target_freq_cpd": 0.03386319067786996,
-        "peak_freq_cpd": 0.03394590722117862,
-        "period_days": 29.4586323318561,
-        "peak_power": 0.004366942110681973,
-        "noise_floor": 0.0008423127745419098,
-        "snr": 5.184466201473587
-      },
-      "D_plus_M": {
-        "target_freq_cpd": 0.07046418783543652,
-        "peak_freq_cpd": 0.07036946889164776,
-        "period_days": 14.210708361885779,
-        "peak_power": 0.004776241840700868,
-        "noise_floor": 0.0010598080573549964,
-        "snr": 4.506704593868741
-      },
-      "D_minus_annual": {
-        "target_freq_cpd": 0.03112533989073786,
-        "peak_freq_cpd": 0.03156172716819335,
-        "period_days": 31.683944122289986,
-        "peak_power": 0.006321471464788777,
-        "noise_floor": 0.003135566451676365,
-        "snr": 2.0160540566471283
-      },
-      "D_plus_annual": {
-        "target_freq_cpd": 0.036601041465002065,
-        "peak_freq_cpd": 0.036155252307170496,
-        "period_days": 27.65849872942734,
-        "peak_power": 0.006254833073421978,
-        "noise_floor": 0.0019684339613415423,
-        "snr": 3.1775681563424847
-      },
-      "D_minus_2annual": {
-        "target_freq_cpd": 0.02838748910360576,
-        "peak_freq_cpd": 0.02888748910360576,
-        "period_days": 34.61706195417237,
-        "peak_power": 0.002942107538070423,
-        "noise_floor": 0.0007368871256367049,
-        "snr": 3.992616285063068
-      },
-      "D_plus_2annual": {
-        "target_freq_cpd": 0.03933889225213417,
-        "peak_freq_cpd": 0.03884109269222218,
-        "period_days": 25.74592862059844,
-        "peak_power": 0.004626194534141815,
-        "noise_floor": 0.0009604708532957628,
-        "snr": 4.816590236202876
-      }
-    },
-    "target_peaks_post": {
-      "D_minus_M": {
-        "target_freq_cpd": 0.0027378064796965973,
-        "peak_freq_cpd": 0.002421043127026063,
-        "period_days": 413.04509979067166,
-        "peak_power": 0.012057419418628992,
-        "noise_floor": 0.0017278572636297636,
-        "snr": 6.978249692511982
-      },
-      "D": {
-        "target_freq_cpd": 0.03386319067786996,
-        "peak_freq_cpd": 0.03413554514876414,
-        "period_days": 29.29497670659595,
-        "peak_power": 0.0035169367247170767,
-        "noise_floor": 0.0007021436388007767,
-        "snr": 5.008856493699514
-      },
-      "D_plus_M": {
-        "target_freq_cpd": 0.07046418783543652,
-        "peak_freq_cpd": 0.07039547409268797,
-        "period_days": 14.205458701554093,
-        "peak_power": 0.0036514016833583953,
-        "noise_floor": 0.0011621434997954043,
-        "snr": 3.14195422854512
-      },
-      "D_minus_annual": {
-        "target_freq_cpd": 0.03112533989073786,
-        "peak_freq_cpd": 0.03144030288333638,
-        "period_days": 31.80630936383276,
-        "peak_power": 0.00724143132551361,
-        "noise_floor": 0.0030141664660901556,
-        "snr": 2.4024656258971913
-      },
-      "D_plus_annual": {
-        "target_freq_cpd": 0.036601041465002065,
-        "peak_freq_cpd": 0.03654713068284563,
-        "period_days": 27.361929139607575,
-        "peak_power": 0.006569972098370117,
-        "noise_floor": 0.001692335111392931,
-        "snr": 3.882193339924555
-      },
-      "D_minus_2annual": {
-        "target_freq_cpd": 0.02838748910360576,
-        "peak_freq_cpd": 0.02887108582294963,
-        "period_days": 34.63672984564716,
-        "peak_power": 0.0027302698535056147,
-        "noise_floor": 0.000592520214579754,
-        "snr": 4.60789317617132
-      },
-      "D_plus_2annual": {
-        "target_freq_cpd": 0.03933889225213417,
-        "peak_freq_cpd": 0.039611046683020346,
-        "period_days": 25.245482857403502,
-        "peak_power": 0.004676748186451686,
-        "noise_floor": 0.0009729741102067368,
-        "snr": 4.806652240169036
-      }
-    },
-    "survival_fractions": {
-      "D_minus_M": 0.8604740330041039,
-      "D": 0.8053545560208598,
-      "D_plus_M": 0.7644926293813018,
-      "D_minus_annual": 1.14552938597431,
-      "D_plus_annual": 1.0503832830147342,
-      "D_minus_2annual": 0.9279979804192535,
-      "D_plus_2annual": 1.0109276970384145
-    }
-  },
-  "null_scenario": {
-    "label": "null",
-    "pre_fit_eta": -2.787449529621933e-19,
-    "pre_fit_eta_err": 9.194732759284051e-05,
-    "post_fit_eta": -7.5357284713925745e-06,
-    "post_fit_eta_err": 9.002358301642542e-05,
-    "carrier_amplitude_absorption_fraction": 0.9162916180528203,
-    "mean_sideband_survival_fraction": 0.9539630358959963,
-    "target_peaks_pre": {
-      "D_minus_M": {
-        "target_freq_cpd": 0.0027378064796965973,
-        "peak_freq_cpd": 0.00241064104660998,
-        "period_days": 414.8274175478233,
-        "peak_power": 0.014248496788927282,
-        "noise_floor": 0.0024010360564143116,
-        "snr": 5.934311877934009
-      },
-      "D": {
-        "target_freq_cpd": 0.03386319067786996,
-        "peak_freq_cpd": 0.033958909821698725,
-        "period_days": 29.447352852329495,
-        "peak_power": 0.0044983184605129145,
-        "noise_floor": 0.0008349891690916896,
-        "snr": 5.387277616314754
-      },
-      "D_plus_M": {
-        "target_freq_cpd": 0.07046418783543652,
-        "peak_freq_cpd": 0.07037507001187181,
-        "period_days": 14.209577337987822,
-        "peak_power": 0.004646552403783302,
-        "noise_floor": 0.001092052111853523,
-        "snr": 4.254881569613726
+        "peak_freq_cpd": 0.07036786857158375,
+        "period_days": 14.211031544642013,
+        "peak_power": 0.004651153068578575,
+        "noise_floor": 0.0011310366249504661,
+        "snr": 4.112292180443116
       },
       "D_minus_annual": {
         "target_freq_cpd": 0.03112533989073786,
         "peak_freq_cpd": 0.03156252732822536,
         "period_days": 31.68314088415005,
-        "peak_power": 0.0063804136294673556,
-        "noise_floor": 0.003105291131756456,
-        "snr": 2.0546909641475004
+        "peak_power": 0.00660042284137,
+        "noise_floor": 0.0031191724422538984,
+        "snr": 2.1160814169673055
       },
       "D_plus_annual": {
         "target_freq_cpd": 0.036601041465002065,
-        "peak_freq_cpd": 0.03617045534777862,
-        "period_days": 27.646873404965696,
-        "peak_power": 0.00618050800737077,
-        "noise_floor": 0.0020118123447166857,
-        "snr": 3.0721095949141035
+        "peak_freq_cpd": 0.036220265309771016,
+        "period_days": 27.608853536758424,
+        "peak_power": 0.006182032550525133,
+        "noise_floor": 0.0019750524339919437,
+        "snr": 3.1300599640436433
       },
       "D_minus_2annual": {
         "target_freq_cpd": 0.02838748910360576,
         "peak_freq_cpd": 0.02888748910360576,
         "period_days": 34.61706195417237,
-        "peak_power": 0.0032585284615841243,
-        "noise_floor": 0.0006331115403140271,
-        "snr": 5.1468473627378115
+        "peak_power": 0.003009660798010539,
+        "noise_floor": 0.000743647803065333,
+        "snr": 4.047158864189001
       },
       "D_plus_2annual": {
         "target_freq_cpd": 0.03933889225213417,
-        "peak_freq_cpd": 0.039188362146112966,
-        "period_days": 25.517779902908966,
-        "peak_power": 0.0044540405375408315,
-        "noise_floor": 0.0008842919789436014,
-        "snr": 5.036843761561364
+        "peak_freq_cpd": 0.03918736194607295,
+        "period_days": 25.51843120688077,
+        "peak_power": 0.00452118354008757,
+        "noise_floor": 0.0009767940618827142,
+        "snr": 4.628594415667566
       }
     },
     "target_peaks_post": {
@@ -347,73 +79,341 @@
         "target_freq_cpd": 0.0027378064796965973,
         "peak_freq_cpd": 0.002421043127026063,
         "period_days": 413.04509979067166,
-        "peak_power": 0.012038144223097662,
-        "noise_floor": 0.0017295237806916816,
-        "snr": 6.960380861767217
+        "peak_power": 0.011947974317385309,
+        "noise_floor": 0.0017245014512626469,
+        "snr": 6.928364315748897
       },
       "D": {
         "target_freq_cpd": 0.03386319067786996,
-        "peak_freq_cpd": 0.03413554514876414,
-        "period_days": 29.29497670659595,
-        "peak_power": 0.0035340389279164383,
-        "noise_floor": 0.000701976766262508,
-        "snr": 5.034410108375105
+        "peak_freq_cpd": 0.03413454494872414,
+        "period_days": 29.295835099081273,
+        "peak_power": 0.003690548523536293,
+        "noise_floor": 0.0006588564147557432,
+        "snr": 5.601445839917161
       },
       "D_plus_M": {
         "target_freq_cpd": 0.07046418783543652,
-        "peak_freq_cpd": 0.07039507401267198,
-        "period_days": 14.205539436182534,
-        "peak_power": 0.003661949361273558,
-        "noise_floor": 0.0011627658213831731,
-        "snr": 3.149343826530324
+        "peak_freq_cpd": 0.07031305760939131,
+        "period_days": 14.222109434570168,
+        "peak_power": 0.003842344021055686,
+        "noise_floor": 0.0010570925403424105,
+        "snr": 3.634822756209295
       },
       "D_minus_annual": {
         "target_freq_cpd": 0.03112533989073786,
-        "peak_freq_cpd": 0.031440702963352385,
-        "period_days": 31.80590463150937,
-        "peak_power": 0.007227244591865152,
-        "noise_floor": 0.003009910563069743,
-        "snr": 2.4011492834837727
+        "peak_freq_cpd": 0.03143970276331238,
+        "period_days": 31.80691648163163,
+        "peak_power": 0.00728555419252888,
+        "noise_floor": 0.0029588416350341635,
+        "snr": 2.462299470936287
       },
       "D_plus_annual": {
         "target_freq_cpd": 0.036601041465002065,
-        "peak_freq_cpd": 0.036649551166942455,
-        "period_days": 27.28546375492834,
-        "peak_power": 0.006583014524099501,
-        "noise_floor": 0.0017010886231700693,
-        "snr": 3.869883340840704
+        "peak_freq_cpd": 0.03654673060282963,
+        "period_days": 27.362228672859043,
+        "peak_power": 0.006575674248859861,
+        "noise_floor": 0.0017500262227515293,
+        "snr": 3.7574718386339763
       },
       "D_minus_2annual": {
         "target_freq_cpd": 0.02838748910360576,
-        "peak_freq_cpd": 0.028871285862957632,
-        "period_days": 34.63648985870136,
-        "peak_power": 0.0027472866226364973,
-        "noise_floor": 0.0005903814605650948,
-        "snr": 4.653409373673218
+        "peak_freq_cpd": 0.028870685742933628,
+        "period_days": 34.63720982951572,
+        "peak_power": 0.0027094630853047724,
+        "noise_floor": 0.0006160720600306807,
+        "snr": 4.397964558187949
       },
       "D_plus_2annual": {
         "target_freq_cpd": 0.03933889225213417,
-        "peak_freq_cpd": 0.03961124672302835,
-        "period_days": 25.245355365667933,
-        "peak_power": 0.004676081295874452,
-        "noise_floor": 0.0009760235920634882,
-        "snr": 4.790951093700902
+        "peak_freq_cpd": 0.039612246923068355,
+        "period_days": 25.244717926304904,
+        "peak_power": 0.0046004199705310545,
+        "noise_floor": 0.0009141007681949128,
+        "snr": 5.032727386954905
       }
     },
     "survival_fractions": {
-      "D_minus_M": 0.8448711749335328,
-      "D": 0.7856355566949954,
-      "D_plus_M": 0.7881003038493521,
-      "D_minus_annual": 1.1327235210091686,
-      "D_plus_annual": 1.0651251509178061,
-      "D_minus_2annual": 0.8431065295347802,
-      "D_plus_2annual": 1.049851535131338
+      "D_minus_M": 0.853080127640075,
+      "D": 0.7902521991658783,
+      "D_plus_M": 0.8261056912990252,
+      "D_minus_annual": 1.1038011302646593,
+      "D_plus_annual": 1.0636751254733026,
+      "D_minus_2annual": 0.900255300230443,
+      "D_plus_2annual": 1.0175255947344155
+    }
+  },
+  "dynamic_scenario": {
+    "label": "dynamic",
+    "pre_fit_eta": -0.00034963192801385715,
+    "pre_fit_eta_err": 9.209632133390147e-05,
+    "post_fit_eta": -1.567362998378939e-05,
+    "post_fit_eta_err": 9.017219963829288e-05,
+    "carrier_amplitude_absorption_fraction": 0.9551710563940025,
+    "mean_sideband_survival_fraction": 0.9612789950084752,
+    "target_peaks_pre": {
+      "D_minus_M": {
+        "target_freq_cpd": 0.0027378064796965973,
+        "peak_freq_cpd": 0.002410240966593977,
+        "period_days": 414.8962754596053,
+        "peak_power": 0.014004011399567242,
+        "noise_floor": 0.0024780820304014673,
+        "snr": 5.651149246781992
+      },
+      "D": {
+        "target_freq_cpd": 0.03386319067786996,
+        "peak_freq_cpd": 0.03394550714116262,
+        "period_days": 29.45897952979442,
+        "peak_power": 0.004668732642851825,
+        "noise_floor": 0.0008725876714676891,
+        "snr": 5.350445342642802
+      },
+      "D_plus_M": {
+        "target_freq_cpd": 0.07046418783543652,
+        "peak_freq_cpd": 0.07036786857158375,
+        "period_days": 14.211031544642013,
+        "peak_power": 0.004646513294024888,
+        "noise_floor": 0.0011302562239629593,
+        "snr": 4.111026504886704
+      },
+      "D_minus_annual": {
+        "target_freq_cpd": 0.03112533989073786,
+        "peak_freq_cpd": 0.03156252732822536,
+        "period_days": 31.68314088415005,
+        "peak_power": 0.0065960790868349085,
+        "noise_floor": 0.0031191218624212784,
+        "snr": 2.114723110470129
+      },
+      "D_plus_annual": {
+        "target_freq_cpd": 0.036601041465002065,
+        "peak_freq_cpd": 0.03622046534977902,
+        "period_days": 27.608701057345776,
+        "peak_power": 0.0061769149614307435,
+        "noise_floor": 0.001976037998751619,
+        "snr": 3.125908998376078
+      },
+      "D_minus_2annual": {
+        "target_freq_cpd": 0.02838748910360576,
+        "peak_freq_cpd": 0.02888748910360576,
+        "period_days": 34.61706195417237,
+        "peak_power": 0.003010274914858934,
+        "noise_floor": 0.0007439627237700737,
+        "snr": 4.046271162087522
+      },
+      "D_plus_2annual": {
+        "target_freq_cpd": 0.03933889225213417,
+        "peak_freq_cpd": 0.03918736194607295,
+        "period_days": 25.51843120688077,
+        "peak_power": 0.004517446325350662,
+        "noise_floor": 0.000975620626556246,
+        "snr": 4.63033089131826
+      }
+    },
+    "target_peaks_post": {
+      "D_minus_M": {
+        "target_freq_cpd": 0.0027378064796965973,
+        "peak_freq_cpd": 0.002421043127026063,
+        "period_days": 413.04509979067166,
+        "peak_power": 0.011948653200337273,
+        "noise_floor": 0.0017245257122636079,
+        "snr": 6.9286605095922305
+      },
+      "D": {
+        "target_freq_cpd": 0.03386319067786996,
+        "peak_freq_cpd": 0.03413454494872414,
+        "period_days": 29.295835099081273,
+        "peak_power": 0.0036894848905742648,
+        "noise_floor": 0.0006588647021821736,
+        "snr": 5.599761041006771
+      },
+      "D_plus_M": {
+        "target_freq_cpd": 0.07046418783543652,
+        "peak_freq_cpd": 0.07031305760939131,
+        "period_days": 14.222109434570168,
+        "peak_power": 0.0038427775200001,
+        "noise_floor": 0.0010571207954658492,
+        "snr": 3.6351356784223277
+      },
+      "D_minus_annual": {
+        "target_freq_cpd": 0.03112533989073786,
+        "peak_freq_cpd": 0.03143970276331238,
+        "period_days": 31.80691648163163,
+        "peak_power": 0.0072866422074935894,
+        "noise_floor": 0.002958702719704061,
+        "snr": 2.4627828132129554
+      },
+      "D_plus_annual": {
+        "target_freq_cpd": 0.036601041465002065,
+        "peak_freq_cpd": 0.03654673060282963,
+        "period_days": 27.362228672859043,
+        "peak_power": 0.006574771235224677,
+        "noise_floor": 0.0017496602217748514,
+        "snr": 3.757741733738019
+      },
+      "D_minus_2annual": {
+        "target_freq_cpd": 0.02838748910360576,
+        "peak_freq_cpd": 0.028870685742933628,
+        "period_days": 34.63720982951572,
+        "peak_power": 0.0027093457550748413,
+        "noise_floor": 0.0006162116814362093,
+        "snr": 4.396777660495089
+      },
+      "D_plus_2annual": {
+        "target_freq_cpd": 0.03933889225213417,
+        "peak_freq_cpd": 0.039612246923068355,
+        "period_days": 25.244717926304904,
+        "peak_power": 0.00460004102714582,
+        "noise_floor": 0.0009139662615506236,
+        "snr": 5.033053429501269
+      }
+    },
+    "survival_fractions": {
+      "D_minus_M": 0.8532307536329565,
+      "D": 0.7902540523975258,
+      "D_plus_M": 0.8270238944418087,
+      "D_minus_annual": 1.1046929716226377,
+      "D_plus_annual": 1.0644101912165194,
+      "D_minus_2annual": 0.9000326653560162,
+      "D_plus_2annual": 1.0182834937809133
+    }
+  },
+  "null_scenario": {
+    "label": "null",
+    "pre_fit_eta": -3.576884863609173e-19,
+    "pre_fit_eta_err": 9.209676676652116e-05,
+    "post_fit_eta": -1.2064318118241322e-05,
+    "post_fit_eta_err": 9.017034608453448e-05,
+    "carrier_amplitude_absorption_fraction": 0.8662052588005922,
+    "mean_sideband_survival_fraction": 0.9536677103666259,
+    "target_peaks_pre": {
+      "D_minus_M": {
+        "target_freq_cpd": 0.0027378064796965973,
+        "peak_freq_cpd": 0.0024108410866179814,
+        "period_days": 414.7929971621803,
+        "peak_power": 0.014227833269187364,
+        "noise_floor": 0.0024055879784228183,
+        "snr": 5.914493004124337
+      },
+      "D": {
+        "target_freq_cpd": 0.03386319067786996,
+        "peak_freq_cpd": 0.03395750954164272,
+        "period_days": 29.448567150476144,
+        "peak_power": 0.004680980065832014,
+        "noise_floor": 0.000848936678934613,
+        "snr": 5.513933114194673
+      },
+      "D_plus_M": {
+        "target_freq_cpd": 0.07046418783543652,
+        "peak_freq_cpd": 0.07037266953177579,
+        "period_days": 14.210062040469618,
+        "peak_power": 0.0044973440839166145,
+        "noise_floor": 0.0011241678713274825,
+        "snr": 4.000598307978585
+      },
+      "D_minus_annual": {
+        "target_freq_cpd": 0.03112533989073786,
+        "peak_freq_cpd": 0.03156332748825737,
+        "period_days": 31.68233768673579,
+        "peak_power": 0.006645312715915305,
+        "noise_floor": 0.003089828099982695,
+        "snr": 2.150706285554372
+      },
+      "D_plus_annual": {
+        "target_freq_cpd": 0.036601041465002065,
+        "peak_freq_cpd": 0.036169855227754615,
+        "period_days": 27.647332114082086,
+        "peak_power": 0.006093189834824559,
+        "noise_floor": 0.002054457985778956,
+        "snr": 2.9658381320045843
+      },
+      "D_minus_2annual": {
+        "target_freq_cpd": 0.02838748910360576,
+        "peak_freq_cpd": 0.02888748910360576,
+        "period_days": 34.61706195417237,
+        "peak_power": 0.00329163466296544,
+        "noise_floor": 0.0006514790579873816,
+        "snr": 5.052556367865926
+      },
+      "D_plus_2annual": {
+        "target_freq_cpd": 0.03933889225213417,
+        "peak_freq_cpd": 0.03918856218612096,
+        "period_days": 25.51764964610415,
+        "peak_power": 0.004472466615542695,
+        "noise_floor": 0.0009162809926023713,
+        "snr": 4.8811081443916455
+      }
+    },
+    "target_peaks_post": {
+      "D_minus_M": {
+        "target_freq_cpd": 0.0027378064796965973,
+        "peak_freq_cpd": 0.002421043127026063,
+        "period_days": 413.04509979067166,
+        "peak_power": 0.011931843205914295,
+        "noise_floor": 0.0017274635895161167,
+        "snr": 6.907145990415085
+      },
+      "D": {
+        "target_freq_cpd": 0.03386319067786996,
+        "peak_freq_cpd": 0.03413454494872414,
+        "period_days": 29.295835099081273,
+        "peak_power": 0.0037055324769835704,
+        "noise_floor": 0.0006626414305888611,
+        "snr": 5.592062774720594
+      },
+      "D_plus_M": {
+        "target_freq_cpd": 0.07046418783543652,
+        "peak_freq_cpd": 0.07031285756938331,
+        "period_days": 14.22214989645699,
+        "peak_power": 0.0038419770614778106,
+        "noise_floor": 0.0010568722970237011,
+        "snr": 3.635233009983657
+      },
+      "D_minus_annual": {
+        "target_freq_cpd": 0.03112533989073786,
+        "peak_freq_cpd": 0.031439902803320374,
+        "period_days": 31.806714106456774,
+        "peak_power": 0.007271557654449907,
+        "noise_floor": 0.0029555626320355976,
+        "snr": 2.4602955713517516
+      },
+      "D_plus_annual": {
+        "target_freq_cpd": 0.036601041465002065,
+        "peak_freq_cpd": 0.03654673060282963,
+        "period_days": 27.362228672859043,
+        "peak_power": 0.006573177672879555,
+        "noise_floor": 0.0017601607898855187,
+        "snr": 3.734418872782115
+      },
+      "D_minus_2annual": {
+        "target_freq_cpd": 0.02838748910360576,
+        "peak_freq_cpd": 0.028870685742933628,
+        "period_days": 34.63720982951572,
+        "peak_power": 0.002724763367699072,
+        "noise_floor": 0.0006133818027442876,
+        "snr": 4.442197918993363
+      },
+      "D_plus_2annual": {
+        "target_freq_cpd": 0.03933889225213417,
+        "peak_freq_cpd": 0.03961244696307636,
+        "period_days": 25.244590442295127,
+        "peak_power": 0.004599060618052871,
+        "noise_floor": 0.0009166488640670366,
+        "snr": 5.0172544780642765
+      }
+    },
+    "survival_fractions": {
+      "D_minus_M": 0.838626864693066,
+      "D": 0.791614667200027,
+      "D_plus_M": 0.8542768775948175,
+      "D_minus_annual": 1.0942385957300047,
+      "D_plus_annual": 1.078774476270493,
+      "D_minus_2annual": 0.8277842612230628,
+      "D_plus_2annual": 1.0283051866883113
     }
   },
   "conclusion": {
     "static_carrier_absorbed": true,
     "dynamic_sidebands_survive": true,
     "null_no_false_positive": true,
-    "key_finding": "On real INPOP19a residuals, a static Nordtvedt injection (\u03b7=-3.91e-04) is absorbed at 97.1% efficiency by an 82-parameter ephemeris-like basis. A dynamically modulated TEP injection of the same amplitude leaves sidebands surviving at 96.0% after identical fitting. The null case shows no spurious carrier extraction. This controlled-injection test confirms that spectral orthogonality of cross-frequency sidebands\u2014not merely parameter-count inadequacy\u2014prevents standard ephemeris-like fitting from absorbing the TEP signal."
+    "key_finding": "On real INPOP19a residuals, a static Nordtvedt injection (\u03b7=-3.50e-04) is absorbed at 95.5% efficiency by an 82-parameter ephemeris-like basis. A dynamically modulated TEP injection of the same amplitude leaves sidebands surviving at 96.1% after identical fitting. The null case shows no spurious carrier extraction. This controlled-injection test confirms that spectral orthogonality of cross-frequency sidebands\u2014not merely parameter-count inadequacy\u2014prevents standard ephemeris-like fitting from absorbing the TEP signal."
   }
 }

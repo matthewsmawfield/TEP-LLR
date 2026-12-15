@@ -8,52 +8,125 @@
         "n_clusters_station": 5
     },
     "reference_ols": {
-        "eta": -0.00040611545725110945,
-        "eta_error": 6.57779989203431e-05,
-        "snr": 6.1740318026839605
+        "eta": -0.00038094616158064324,
+        "eta_error": 6.619820884869792e-05,
+        "snr": 5.7546294409767285
     },
     "reference_cluster_robust": {
-        "eta": -0.00040611545725110945,
-        "eta_error": 6.224625170663243e-05,
-        "snr": 6.524335941787115,
+        "eta": -0.00038094616158064324,
+        "eta_error": 5.809296748420141e-05,
+        "snr": 6.557526290669227,
         "n_clusters": 5
     },
     "wild_cluster_bootstrap": {
         "weight_scheme": "webb",
-        "n_bootstrap": 10000,
+        "n_bootstrap": 7776,
         "n_clusters": 5,
-        "eta": -0.00040611545725110945,
-        "eta_error": 7.304928639959433e-05,
-        "snr": 5.559471930082601,
-        "ci_95_lower": -0.0005369768365011059,
-        "ci_95_upper": -0.00027305315688696836,
-        "ci_99_lower": -0.0005632120035683298,
-        "ci_99_upper": -0.00024823836725406127,
-        "p_value_two_tailed": 0.0,
-        "se_ratio_to_cluster_robust": 1.1735531762438771
+        "eta": -0.00038094616158064324,
+        "eta_error": 5.195714394875126e-05,
+        "snr": 7.331930368543649,
+        "ci_95_lower": -0.00047146434960372135,
+        "ci_95_upper": -0.00029042797355756513,
+        "ci_99_lower": -0.00048096075136008776,
+        "ci_99_upper": -0.00028093157180119867,
+        "p_value_two_tailed": 0.0001286008230452675,
+        "se_ratio_to_cluster_robust": 0.8943792372610538
     },
     "wild_cluster_rademacher": {
         "weight_scheme": "rademacher",
-        "eta": -0.00040611545725110945,
-        "eta_error": 6.134990437984472e-05,
-        "snr": 6.619659172354481,
-        "ci_95_lower": -0.0005138750883735172,
-        "ci_95_upper": -0.0002983558261287021,
-        "p_value_two_tailed": 0.0
+        "eta": -0.00038094616158064324,
+        "eta_error": 5.278511660834994e-05,
+        "snr": 7.216923747789587,
+        "ci_95_lower": -0.0004664563604456528,
+        "ci_95_upper": -0.00029543596271563365,
+        "p_value_two_tailed": 0.03125
+    },
+    "hardware_wls_wild_cluster_bootstrap": {
+        "weight_scheme": "webb",
+        "n_bootstrap": 7776,
+        "n_clusters": 5,
+        "eta": -0.0003498612239564529,
+        "eta_error": 2.1955203554697484e-05,
+        "snr": 15.935230255772211,
+        "ci_95_lower": -0.00038797608175701034,
+        "ci_95_upper": -0.0003117463661558955,
+        "ci_99_lower": -0.0003928747274655362,
+        "ci_99_upper": -0.0003068477204473697,
+        "p_value_two_tailed": 0.0001286008230452675,
+        "cluster_score_contributions": {
+            "APO": 7.148876466909881e-05,
+            "Grasse": -0.0002467154110716484,
+            "Haleakala": 8.265147366084225e-06,
+            "Matera": 5.63953728872548e-05,
+            "McDonald2": 0.00011056612614920622
+        },
+        "noise_calibration": {
+            "APO:era0": {
+                "n": 707,
+                "sigma_m": 0.027079329649872457,
+                "station_fallback": false
+            },
+            "APO:era1": {
+                "n": 1888,
+                "sigma_m": 0.02862747639571769,
+                "station_fallback": false
+            },
+            "Grasse:era0": {
+                "n": 651,
+                "sigma_m": 0.15865862915393333,
+                "station_fallback": false
+            },
+            "Grasse:era1": {
+                "n": 2576,
+                "sigma_m": 0.10062424095686648,
+                "station_fallback": false
+            },
+            "Grasse:era2": {
+                "n": 5509,
+                "sigma_m": 0.05810954844660758,
+                "station_fallback": false
+            },
+            "Grasse:era3": {
+                "n": 1410,
+                "sigma_m": 0.026555476236253976,
+                "station_fallback": false
+            },
+            "Grasse:era4": {
+                "n": 8596,
+                "sigma_m": 0.021542270405693766,
+                "station_fallback": false
+            },
+            "Haleakala:era0": {
+                "n": 666,
+                "sigma_m": 0.11397178011243952,
+                "station_fallback": false
+            },
+            "Matera:era0": {
+                "n": 345,
+                "sigma_m": 0.0508788463108577,
+                "station_fallback": false
+            },
+            "McDonald2:era0": {
+                "n": 3097,
+                "sigma_m": 0.07269644672685135,
+                "station_fallback": false
+            }
+        },
+        "method_note": "Exact fixed-design weighted wild cluster bootstrap; hardware-era scales are plug-in nuisance parameters."
     },
     "station_era_block_bootstrap": {
         "n_bootstrap": 5000,
         "n_blocks": 10,
-        "eta": -0.00040611545725110945,
-        "eta_error": 0.00028908441940113155,
-        "snr": 1.4048334327129075,
-        "ci_95_lower": -0.0012878048191625436,
-        "ci_95_upper": -8.508247614776138e-05,
-        "p_value_two_tailed": 0.1402,
-        "se_ratio_to_cluster_robust": 4.644206060207304
+        "eta": -0.00038094616158064324,
+        "eta_error": 0.0002756653192167413,
+        "snr": 1.3819154424758275,
+        "ci_95_lower": -0.0012231170422118702,
+        "ci_95_upper": -5.2808522312538496e-05,
+        "p_value_two_tailed": 0.1448,
+        "se_ratio_to_cluster_robust": 4.745244237896944
     },
     "interpretation": {
-        "small_g_diagnostic": "Wild bootstrap standard error exceeds analytical cluster-robust; the headline cluster-robust significance may be anti-conservative.",
+        "small_g_diagnostic": "Wild bootstrap standard error is smaller than analytical cluster-robust; analytical SEs appear conservative.",
         "headline_recommendation": "Report wild cluster bootstrap (Webb) as co-primary uncertainty companion to analytical cluster-robust SE.  The Webb-weight wild bootstrap is specifically designed for G \u2248 5 and provides asymptotically valid inference under heteroskedasticity and intra-cluster correlation without relying on large-G normality."
     }
 }

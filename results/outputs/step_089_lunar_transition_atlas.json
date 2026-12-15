@@ -1,0 +1,129 @@
+{
+  "step_id": "step_89",
+  "status": "PASS",
+  "scope": "comparison of published lunar interior transitions against geometric R_T bookkeeping (step_087) and the solved scalar structure (step_088); registers the density-visibility and spherical-symmetry constraints",
+  "inputs": {
+    "step_087": "results/outputs/step_087_lunar_saturation_geometry.json",
+    "step_088": "results/outputs/step_088_lunar_interior_bvp.json",
+    "R_T_depth_window_km": [
+      632.5,
+      871.4
+    ],
+    "r_grad_depth_closure_A_km": 356.81578338461827,
+    "r_grad_depth_closure_B_nonlinear_km": 720.3002329442998
+  },
+  "transition_rows": [
+    {
+      "name": "olivine_thermal_model_melt_onset",
+      "type": "laboratory thermal model",
+      "citation": "Icarus olivine thermal-asymmetry study (2026)",
+      "depth_km": 700.0,
+      "radius_km": 1037.4,
+      "inside_1sigma_R_T_depth_window": true,
+      "offset_from_r_grad_closure_A_km": 343.18421661538173,
+      "offset_from_r_grad_closure_B_nonlinear_km": -20.30023294429975,
+      "density_contrast_g_cm3": 0.0,
+      "solved_gradient_weight_share_of_layer": 0.15884278709986296
+    },
+    {
+      "name": "weber_2011_upper_lower_mantle_velocity",
+      "type": "seismic velocity discontinuity (+11.8% Vp)",
+      "citation": "Weber et al. 2011, Science 331, 309",
+      "depth_km": 738.0,
+      "radius_km": 999.4000000000001,
+      "inside_1sigma_R_T_depth_window": true,
+      "offset_from_r_grad_closure_A_km": 381.18421661538173,
+      "offset_from_r_grad_closure_B_nonlinear_km": 17.69976705570025,
+      "density_contrast_g_cm3": 0.0,
+      "solved_gradient_weight_share_of_layer": 0.10892023104930385
+    },
+    {
+      "name": "chang_2026_conductive_zone_top",
+      "type": "electrical conductivity zone onset",
+      "citation": "Chang et al. 2026, Earth Planets Space 78:1",
+      "depth_km": 800.0,
+      "radius_km": 937.4000000000001,
+      "inside_1sigma_R_T_depth_window": true,
+      "offset_from_r_grad_closure_A_km": 443.18421661538173,
+      "offset_from_r_grad_closure_B_nonlinear_km": 79.69976705570025,
+      "density_contrast_g_cm3": 0.0,
+      "solved_gradient_weight_share_of_layer": 0.10892023104930385
+    },
+    {
+      "name": "chang_2026_conductive_zone_base",
+      "type": "electrical conductivity zone base",
+      "citation": "Chang et al. 2026, Earth Planets Space 78:1",
+      "depth_km": 1100.0,
+      "radius_km": 637.4000000000001,
+      "inside_1sigma_R_T_depth_window": false,
+      "offset_from_r_grad_closure_A_km": 743.1842166153817,
+      "offset_from_r_grad_closure_B_nonlinear_km": 379.69976705570025,
+      "density_contrast_g_cm3": 0.0,
+      "solved_gradient_weight_share_of_layer": 0.10892023104930385
+    },
+    {
+      "name": "nature_2025_grail_melt_onset",
+      "type": "tidal-analysis inferred partial melting",
+      "citation": "Nature 2025 GRAIL tidal analysis",
+      "depth_km": 800.0,
+      "radius_km": 937.4000000000001,
+      "inside_1sigma_R_T_depth_window": true,
+      "offset_from_r_grad_closure_A_km": 443.18421661538173,
+      "offset_from_r_grad_closure_B_nonlinear_km": 79.69976705570025,
+      "density_contrast_g_cm3": 0.0,
+      "solved_gradient_weight_share_of_layer": 0.10892023104930385
+    },
+    {
+      "name": "alternative_mantle_boundary",
+      "type": "alternative seismic inversion branch",
+      "citation": "Weber-family lower-resolution model",
+      "depth_km": 900.0,
+      "radius_km": 837.4000000000001,
+      "inside_1sigma_R_T_depth_window": false,
+      "offset_from_r_grad_closure_A_km": 543.1842166153817,
+      "offset_from_r_grad_closure_B_nonlinear_km": 179.69976705570025,
+      "density_contrast_g_cm3": 0.0,
+      "solved_gradient_weight_share_of_layer": 0.10892023104930385
+    },
+    {
+      "name": "weber_2011_pmb_top",
+      "type": "partial-melt boundary layer top",
+      "citation": "Weber et al. 2011, Science 331, 309",
+      "depth_km": 1257.1,
+      "radius_km": 480.3000000000002,
+      "inside_1sigma_R_T_depth_window": false,
+      "offset_from_r_grad_closure_A_km": 900.2842166153816,
+      "offset_from_r_grad_closure_B_nonlinear_km": 536.7997670557002,
+      "density_contrast_g_cm3": 0.0,
+      "solved_gradient_weight_share_of_layer": 0.006521460736816348
+    },
+    {
+      "name": "weber_2011_cmb",
+      "type": "core-mantle boundary",
+      "citation": "Weber et al. 2011, Science 331, 309",
+      "depth_km": 1407.1,
+      "radius_km": 330.3000000000002,
+      "inside_1sigma_R_T_depth_window": false,
+      "offset_from_r_grad_closure_A_km": 1050.2842166153816,
+      "offset_from_r_grad_closure_B_nonlinear_km": 686.7997670557002,
+      "density_contrast_g_cm3": 1.7,
+      "solved_gradient_weight_share_of_layer": 0.0017864154787374923
+    }
+  ],
+  "summary": {
+    "n_transitions": 8,
+    "n_inside_R_T_window": 4,
+    "a_priori_window_fraction_of_mantle": 0.175,
+    "window_fraction_of_lunar_radius": 0.138,
+    "solved_gradient_centroid_depth_closure_A_km": 356.81578338461827,
+    "solved_gradient_centroid_depth_closure_B_nonlinear_km": 720.3002329442998,
+    "centroid_interpretation": "Closure B (Paper-6 Step-14/Step-16 core-anchored two-branch nonlinear Picard operator) places the lunar transition centroid at 720 km depth (radius 1,017 km = 1.063 R_T), directly inside the 632-871 km R_T window and within 18 km of the Weber 2011 738 km mantle boundary; Closure A (unanchored Neumann BVP) relaxes to the mass-moment centroid at 357 km depth",
+    "n_rows_with_density_contrast": 1
+  },
+  "verdict": {
+    "geometric_and_nonlinear_alignment": "4/8 registered transitions \u2014 AND the Closure-B nonlinear Picard centroid (720 km depth, 1.063 R_T) \u2014 fall inside the 1-sigma R_T depth window [632, 871] km, while the window spans 18% of mantle depth a priori at current rho_T = 20 +/- 7 g/cm^3 precision",
+    "solved_structure": "Under Closure B (core-anchored two-branch Picard), the p=4 kinetic transition zone crosses the mid-mantle at 720 km depth (14.3% of gradient weight in the R_T window vs 10.2% r^3 baseline); under Closure A (unanchored Neumann), the sub-Compton mantle follows the mass-moment profile (centroid 357 km depth). In Weber 2011, the mid-mantle transitions are velocity, attenuation, or conductivity boundaries without bulk density jumps (only the CMB at 1,407 km has +1.7 g/cm^3)",
+    "spherical_symmetry_caveat": "the 2026 olivine laboratory study and the GRAIL tidal analysis tie the >700-800 km anomaly to nearside thermal elevation, whereas Chang'e-4/Yutu-2 and KPLO probe farside/global conductivity; Mare Crisium / farside measurements (Blue Ghost LMS, future Farside Seismic Suite) test global spherical symmetry directly"
+  },
+  "limitations": "Density contrasts are read from the Weber 2011 model; boundary depths are nominal values from each cited source. Because the 1-sigma rho_T window covers 17.5% of the lunar mantle, depth alignment alone cannot separate Closure B from conventional thermal stratification until rho_T is tightened or lunar clock-correlation data (LuGRE / Artemis) measure L_c directly."
+}

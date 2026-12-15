@@ -1,22 +1,22 @@
-[19:24:26]     Computing Earth-Sun distances via Skyfield...
-[19:24:26]     Using ephemeris: data/raw/de440.bsp
-[19:24:26]     Computed distances for 25,445 cleaned observations.
-[19:24:26]     Distance range: 0.9832 AU to 1.0168 AU
-[19:24:26]     Removed 762 outliers (6σ threshold)
-[19:24:26] 
-[19:24:26] >>> --- DIFFERENTIAL SUPPRESSION ANALYSIS ---
-[19:24:26]     Hypothesis: Eta magnitude should scale with solar scalar gradient (varies with solar distance)
-[19:24:26]     Perihelion threshold: r <= 15th percentile
-[19:24:26]     Aphelion threshold: r >= 85th percentile
-[19:24:26] 
-[19:24:26]     DEEP PERIHELION (High Shear, r <= 15th percentile):
-[19:24:26]       N = 3,817
-[19:24:26]       η = -2.8082e-04 ± 1.9181e-04
-[19:24:26]       SNR = 1.46σ
-[19:24:26] 
-[19:24:26]     DEEP APHELION (Low Shear, r >= 85th percentile):
-[19:24:26]       N = 3,818
-[19:24:26]       η = 7.1236e-05 ± 1.5734e-04
-[19:24:26]       SNR = 0.45σ
-[19:24:26] Results saved to results/outputs/step_022_environmental_modulation.json
-[19:24:26] ✓   Environmental Modulation Tests Complete.
+[12:56:10]     Computing Earth-Sun distances via Skyfield...
+[12:56:10]     Using ephemeris: data/raw/de440.bsp
+[12:56:10]     Computed distances for 25,445 cleaned observations.
+[12:56:10]     Distance range: 0.9832 AU to 1.0168 AU
+[12:56:10]     Removed 762 outliers (6σ threshold)
+[12:56:10] 
+[12:56:10] >>> --- DIFFERENTIAL SUPPRESSION ANALYSIS ---
+[12:56:10]     Hypothesis: Eta magnitude should scale with solar scalar gradient (varies with solar distance)
+[12:56:10]     Perihelion threshold: r <= 15th percentile
+[12:56:10]     Aphelion threshold: r >= 85th percentile
+[12:56:10] 
+[12:56:10]     DEEP PERIHELION (High Shear, r <= 15th percentile):
+[12:56:10]       N = 3,819
+[12:56:10]       η = -1.9194e-04 ± 1.9372e-04
+[12:56:10]       SNR = 0.99σ
+[12:56:10] 
+[12:56:10]     DEEP APHELION (Low Shear, r >= 85th percentile):
+[12:56:10]       N = 3,817
+[12:56:10]       η = 3.6696e-05 ± 1.5769e-04
+[12:56:10]       SNR = 0.23σ
+[12:56:10] Results saved to results/outputs/step_022_environmental_modulation.json
+[12:56:10] ✓   Environmental Modulation Tests Complete.

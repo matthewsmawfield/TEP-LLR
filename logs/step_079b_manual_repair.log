@@ -1,0 +1,32 @@
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:140: RuntimeWarning: divide by zero encountered in matmul
+  r_post[m] = signal[m] - H_norm @ c_norm
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:140: RuntimeWarning: overflow encountered in matmul
+  r_post[m] = signal[m] - H_norm @ c_norm
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:140: RuntimeWarning: invalid value encountered in matmul
+  r_post[m] = signal[m] - H_norm @ c_norm
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:154: RuntimeWarning: divide by zero encountered in matmul
+  cov_a = np.linalg.inv(Xa.T @ Xa)
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:154: RuntimeWarning: overflow encountered in matmul
+  cov_a = np.linalg.inv(Xa.T @ Xa)
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:154: RuntimeWarning: invalid value encountered in matmul
+  cov_a = np.linalg.inv(Xa.T @ Xa)
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:155: RuntimeWarning: divide by zero encountered in matmul
+  s2 = float(np.sum((rw - Xa @ ca) ** 2)) / dof
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:155: RuntimeWarning: overflow encountered in matmul
+  s2 = float(np.sum((rw - Xa @ ca) ** 2)) / dof
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:155: RuntimeWarning: invalid value encountered in matmul
+  s2 = float(np.sum((rw - Xa @ ca) ** 2)) / dof
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:161: RuntimeWarning: divide by zero encountered in matmul
+  cov_b = np.linalg.inv(Xb.T @ Xb)
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:161: RuntimeWarning: overflow encountered in matmul
+  cov_b = np.linalg.inv(Xb.T @ Xb)
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:161: RuntimeWarning: invalid value encountered in matmul
+  cov_b = np.linalg.inv(Xb.T @ Xb)
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:162: RuntimeWarning: divide by zero encountered in matmul
+  s2b = float(np.sum((rw - Xb @ cb) ** 2)) / dof
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:162: RuntimeWarning: overflow encountered in matmul
+  s2b = float(np.sum((rw - Xb @ cb) ** 2)) / dof
+/Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/scripts/steps/step_079b_dynamical_transfer_closure.py:162: RuntimeWarning: invalid value encountered in matmul
+  s2b = float(np.sum((rw - Xb @ cb) ** 2)) / dof
+    -> /Users/matthewsmawfield/www/Temporal Equivalence Principle/TEP-LLR/results/outputs/step_079b_dynamical_transfer_closure.json
+    status=PASS  C1 amp=12.946 m/eta  C2 null_snr=0.33  C3 corr=0.993  F=0.899±0.000

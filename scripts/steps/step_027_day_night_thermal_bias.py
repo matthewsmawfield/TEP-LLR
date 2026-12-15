@@ -124,25 +124,37 @@ def main():
         mean_night = d_sta[d_sta['is_day'] == 0]['residual_m'].mean()
         day_night_diff = mean_day - mean_night
 
-        # Simple regression of residual ~ day_night
-        reg_dn = linear_regression(d_sta['residual_m'].values, d_sta['is_day'].values)
-        dn_coeff = reg_dn['amplitude']
-        dn_p = 2 * (1 - stats.t.cdf(abs(dn_coeff) / reg_dn['amplitude_error'], len(d_sta) - 2)) if reg_dn['amplitude_error'] > 0 else 1.0
+        # Simple regression of residual ~ day_night. Some stations have only
+        # nighttime observations in the corrected archive; a constant binary
+        # regressor is then unidentified and must not be passed to the fitter.
+        if d_sta['is_day'].nunique() > 1:
+            reg_dn = linear_regression(d_sta['residual_m'].values, d_sta['is_day'].values)
+            dn_coeff = reg_dn['amplitude']
+            dn_p = 2 * (1 - stats.t.cdf(abs(dn_coeff) / reg_dn['amplitude_error'], len(d_sta) - 2)) if reg_dn['amplitude_error'] > 0 else 1.0
+        else:
+            dn_coeff = np.nan
+            dn_p = 1.0
 
         # Standard regression: residual ~ cos(elongation)
         reg_cos = linear_regression(d_sta['residual_m'].values, d_sta['cos_elong'].values)
         eta_calc = reg_cos['eta']
         eta_p = 2 * (1 - stats.t.cdf(abs(reg_cos['amplitude']) / reg_cos['amplitude_error'], len(d_sta) - 2)) if reg_cos['amplitude_error'] > 0 else 1.0
 
-        # Partial regression: residual ~ cos(elongation) + is_day + solar_alt
-        X_partial = np.column_stack([
+        # Partial regression: residual ~ cos(elongation) + is_day + solar_alt.
+        # Omit is_day when it is constant within a station because the column is
+        # then exactly collinear with the intercept.
+        partial_cols = [
             np.ones(len(d_sta)),
             d_sta['cos_elong'].values,
             d_sta['solar_alt'].values,
-            d_sta['is_day'].values
-        ])
+        ]
+        partial_names = ['intercept', 'cos_elong', 'solar_alt']
+        if d_sta['is_day'].nunique() > 1:
+            partial_cols.append(d_sta['is_day'].values)
+            partial_names.append('is_day')
+        X_partial = np.column_stack(partial_cols)
         part_res = _multiple_regression(d_sta['residual_m'].values, X_partial,
-                                        ['intercept', 'cos_elong', 'solar_alt', 'is_day'])
+                                        partial_names)
         partial_eta = part_res['cos_elong']['coeff'] / ETA_SCALE_FACTOR
         partial_eta_p = part_res['cos_elong']['p']
 

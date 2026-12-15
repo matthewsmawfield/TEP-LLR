@@ -1,0 +1,187 @@
+{
+  "manifest": "llr_ephemeris_provenance_manifest",
+  "version": 1,
+  "status": "PASS",
+  "purpose": "single hash-locked numerical source for manuscript claims about the INPOP19a/DE430 template comparison and restricted-model injection recovery",
+  "evidence_classification": {
+    "template_channel": "correlation of published post-fit LLR residual archives with a common, prescribed DE421-geometry Nordtvedt response template",
+    "template_channel_is_not": "not a physical refit of the INPOP or DE430 production ephemerides; solar/planetary states, lunar initial conditions, mass parameters, station coordinates, and empirical model parameters are not re-estimated",
+    "injection_channel": "injection/recovery transfer fraction for a known dynamically generated lunar-range Nordtvedt perturbation through a restricted-model multi-arc state fit and template extraction",
+    "production_ephemeris_refit": "not performed locally; remains an external source-level closure test"
+  },
+  "canonical_outputs": {
+    "step_056b_integrated_dynamical_eta.json": {
+      "path": "results/outputs/step_056b_integrated_dynamical_eta.json",
+      "sha256": "c010a0ed0085829620fbc8106c0b63f29cdd13044effe7ed7513d8ea59a1179c",
+      "bytes": 12610,
+      "role": "canonical Step 056b output"
+    },
+    "step_079b_dynamical_transfer_closure.json": {
+      "path": "results/outputs/step_079b_dynamical_transfer_closure.json",
+      "sha256": "8df860559a3223d14103d17d1137aa42c770c49dd194781e99d5a14c1a61036a",
+      "bytes": 4696,
+      "role": "canonical Step 079b output"
+    }
+  },
+  "locked_inputs": {
+    "step_056b": [
+      {
+        "path": "scripts/steps/step_056b_integrated_dynamical_eta_refit.py",
+        "sha256": "6cf5db2ca8f243cf18f9abda1e2a7ca06086a48fe4a54032495f1a00886b16f1",
+        "bytes": 21794,
+        "role": "analysis script"
+      },
+      {
+        "path": "data/ephemeris/de421.bsp",
+        "sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc",
+        "bytes": 16788480,
+        "role": "prescribed DE421 solar/lunar geometry kernel"
+      },
+      {
+        "path": "data/processed/INPOP19a_all_stations_residuals.csv",
+        "sha256": "3c081ee8caa34e0317a20727889027c8e4ccab7a925abb50134c4e909be02773",
+        "bytes": 3097603,
+        "role": "processed INPOP19a post-fit residual archive"
+      },
+      {
+        "path": "data/processed/DE430_all_residuals.csv",
+        "sha256": "0f7f6b6831a790f9c43a33423e8969081c8039ae200e16bfdc19c0540c73b98d",
+        "bytes": 579815,
+        "role": "processed DE430 post-fit residual archive"
+      }
+    ],
+    "step_079b": [
+      {
+        "path": "scripts/steps/step_079b_dynamical_transfer_closure.py",
+        "sha256": "c3ccd521fe0fffa200c4df0dd45ff91399e0c1d4e792eb9517be99b511c2e63c",
+        "bytes": 18430,
+        "role": "analysis script"
+      },
+      {
+        "path": "data/ephemeris/de421.bsp",
+        "sha256": "a20a7139da04cbc462454634918e9a9ca69127044e2cc9d4f9c16e238d2deedc",
+        "bytes": 16788480,
+        "role": "prescribed DE421 solar/lunar geometry kernel"
+      },
+      {
+        "path": "data/processed/INPOP19a_all_stations_residuals.csv",
+        "sha256": "3c081ee8caa34e0317a20727889027c8e4ccab7a925abb50134c4e909be02773",
+        "bytes": 3097603,
+        "role": "processed INPOP19a post-fit residual archive used for epochs and sigma_m"
+      }
+    ]
+  },
+  "quoted_values": {
+    "template": {
+      "A_mean_m": 12.945911452761033,
+      "A_std_m": 0.02497721539981423,
+      "n_blocks": 11
+    },
+    "full_archive": {
+      "INPOP19a": {
+        "n_obs": 25445,
+        "eta_integrated": -0.0004804327761000346,
+        "eta_integrated_error": 6.603650065570192e-05,
+        "snr_integrated": 7.27526097430409,
+        "eta_linearized": -0.0004734744433110517,
+        "eta_linearized_error": 6.76021784527511e-05,
+        "snr_linearized": 7.003834109310177,
+        "template_corr_cosD_epochs": 0.9924246100041993,
+        "rss_reduction_integrated_percent": 0.015206139146471521
+      },
+      "DE430": {
+        "n_obs": 4560,
+        "eta_integrated": -0.0007593784285164972,
+        "eta_integrated_error": 0.00011657063167475907,
+        "snr_integrated": 6.514320267520046,
+        "eta_linearized": -0.0005890907559820199,
+        "eta_linearized_error": 0.00011887474659212554,
+        "snr_linearized": 4.955558458545158,
+        "template_corr_cosD_epochs": 0.9915191636496995,
+        "rss_reduction_integrated_percent": 0.3893098886292688
+      },
+      "cross_ephemeris": {
+        "integrated": {
+          "delta_eta_inpop19a_minus_de430": 0.00027894565241646266,
+          "delta_eta_error_nominal_independent": 0.00013397586195991747,
+          "delta_sigma_nominal_independent": 2.0820590241839,
+          "same_sign": true,
+          "both_negative": true,
+          "consistent_within_2sigma_nominal": false,
+          "consistent_within_3sigma_nominal": true
+        },
+        "linearized": {
+          "delta_eta_inpop19a_minus_de430": 0.00011561631267096824,
+          "delta_eta_error_nominal_independent": 0.00013675254991735863,
+          "delta_sigma_nominal_independent": 0.8454417320981342,
+          "same_sign": true,
+          "both_negative": true,
+          "consistent_within_2sigma_nominal": true,
+          "consistent_within_3sigma_nominal": true
+        },
+        "comparison_note": "Quadrature propagation is the nominal zero-covariance calculation. INPOP19a and DE430 are fitted to overlapping LLR normal-point archives, so their residual channels are not statistically independent and this sigma is a template-comparison diagnostic, not an independent replication.",
+        "window": "full_archives_nominal"
+      }
+    },
+    "matched_window": {
+      "jd_min": 2456723.2426273148,
+      "jd_max": 2458373.219050926,
+      "INPOP19a": {
+        "n_obs": 8888,
+        "eta_integrated": -0.00024193427485921922,
+        "eta_integrated_error": 3.87604613303939e-05,
+        "snr_integrated": 6.241780065437642,
+        "eta_linearized": -0.0002016274711787023,
+        "eta_linearized_error": 3.940969987206912e-05,
+        "snr_linearized": 5.116188954323957,
+        "template_corr_cosD_epochs": 0.9915707613102371,
+        "rss_reduction_integrated_percent": 0.1433720598649342
+      },
+      "DE430": {
+        "n_obs": 4560,
+        "eta_integrated": -0.0007593784285164972,
+        "eta_integrated_error": 0.00011657063167475907,
+        "snr_integrated": 6.514320267520046,
+        "eta_linearized": -0.0005890907559820199,
+        "eta_linearized_error": 0.00011887474659212554,
+        "snr_linearized": 4.955558458545158,
+        "template_corr_cosD_epochs": 0.9915191636496995,
+        "rss_reduction_integrated_percent": 0.3893098886292688
+      },
+      "cross_ephemeris": {
+        "integrated": {
+          "delta_eta_inpop19a_minus_de430": 0.000517444153657278,
+          "delta_eta_error_nominal_independent": 0.00012284577946188182,
+          "delta_sigma_nominal_independent": 4.212144331892471,
+          "same_sign": true,
+          "both_negative": true,
+          "consistent_within_2sigma_nominal": false,
+          "consistent_within_3sigma_nominal": false
+        },
+        "linearized": {
+          "delta_eta_inpop19a_minus_de430": 0.00038746328480331765,
+          "delta_eta_error_nominal_independent": 0.00012523709443031895,
+          "delta_sigma_nominal_independent": 3.0938380243155477,
+          "same_sign": true,
+          "both_negative": true,
+          "consistent_within_2sigma_nominal": false,
+          "consistent_within_3sigma_nominal": false
+        },
+        "comparison_note": "Quadrature propagation is the nominal zero-covariance calculation. INPOP19a and DE430 are fitted to overlapping LLR normal-point archives, so their residual channels are not statistically independent and this sigma is a template-comparison diagnostic, not an independent replication.",
+        "window": "de430_matched_window"
+      }
+    },
+    "injection_recovery": {
+      "F_template_mean": 0.8993811220415754,
+      "F_template_mc_std": 6.775380610085793e-05,
+      "eta_resid_template_err_median": 0.0024054139003503216,
+      "forced_response_mean_m": 12.945911452761033,
+      "forced_response_std_m": 0.02497721539981423,
+      "null_snr": 0.32700712471339277,
+      "template_cosD_correlation": 0.9927819306722746,
+      "eta_sweep_F_weighted_mean": 0.8994666536784178,
+      "noise_seed": 20261208
+    }
+  },
+  "hash_lock_rule": "verification must recompute the SHA-256 of every canonical output, script, and declared input and must recompute cross-ephemeris arithmetic from the locked output values; any mismatch is a provenance failure"
+}

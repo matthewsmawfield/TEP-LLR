@@ -17,7 +17,7 @@
     "peaks": [
         {
             "rank": 1,
-            "power_norm": 0.011547019699748267,
+            "power_norm": 0.011761740376509506,
             "period_days": 26.826748943591117,
             "freq_cycles_day": 0.03727622762276228,
             "nu_ratio": 1.1007889201220125,
@@ -37,7 +37,7 @@
         },
         {
             "rank": 2,
-            "power_norm": 0.009216042224443093,
+            "power_norm": 0.009314952485808095,
             "period_days": 30.907376783147612,
             "freq_cycles_day": 0.03235473547354736,
             "nu_ratio": 0.9554543631183119,
@@ -57,7 +57,7 @@
         },
         {
             "rank": 3,
-            "power_norm": 0.007980143690292034,
+            "power_norm": 0.008204345413680347,
             "period_days": 30.84397556912826,
             "freq_cycles_day": 0.03242124212421242,
             "nu_ratio": 0.9574183436183619,
@@ -77,7 +77,7 @@
         },
         {
             "rank": 4,
-            "power_norm": 0.007884131003363748,
+            "power_norm": 0.007596040856343283,
             "period_days": 30.678366520418493,
             "freq_cycles_day": 0.0325962596259626,
             "nu_ratio": 0.9625867133553356,
@@ -97,7 +97,7 @@
         },
         {
             "rank": 5,
-            "power_norm": 0.006928323774292783,
+            "power_norm": 0.0069508665736248655,
             "period_days": 26.761411537998313,
             "freq_cycles_day": 0.03736723672367237,
             "nu_ratio": 1.1034764723852386,
@@ -117,7 +117,27 @@
         },
         {
             "rank": 6,
-            "power_norm": 0.0067520335079761734,
+            "power_norm": 0.006439538382291759,
+            "period_days": 31.685521437398993,
+            "freq_cycles_day": 0.03156015601560156,
+            "nu_ratio": 0.9319899645124513,
+            "harmonic_mapping": {
+                "formula": "1D + -1l + -1l' + 1F",
+                "coefficients": [
+                    1,
+                    -1,
+                    -1,
+                    1
+                ],
+                "exact_freq": 0.03158196342392179,
+                "exact_period": 31.663642522065267,
+                "error_cyc_day": 2.180740832023048e-05,
+                "name": "Complex Harmonic"
+            }
+        },
+        {
+            "rank": 7,
+            "power_norm": 0.006409794839721968,
             "period_days": 28.298923118287178,
             "freq_cycles_day": 0.03533703370337034,
             "nu_ratio": 1.0435233834363438,
@@ -136,48 +156,8 @@
             }
         },
         {
-            "rank": 7,
-            "power_norm": 0.006317084287991675,
-            "period_days": 27.657838323767372,
-            "freq_cycles_day": 0.03615611561156116,
-            "nu_ratio": 1.0677113538053806,
-            "harmonic_mapping": {
-                "formula": "1D + 1l + 1l' + -1F",
-                "coefficients": [
-                    1,
-                    1,
-                    1,
-                    -1
-                ],
-                "exact_freq": 0.036144422518681184,
-                "exact_period": 27.666785919270165,
-                "error_cyc_day": 1.1693092879974665e-05,
-                "name": "Complex Harmonic"
-            }
-        },
-        {
             "rank": 8,
-            "power_norm": 0.006290491409284221,
-            "period_days": 27.609725117698225,
-            "freq_cycles_day": 0.03621912191219122,
-            "nu_ratio": 1.0695719669106911,
-            "harmonic_mapping": {
-                "formula": "0D + 1l + 0l' + 0F",
-                "coefficients": [
-                    0,
-                    1,
-                    0,
-                    0
-                ],
-                "exact_freq": 0.03629164693308365,
-                "exact_period": 27.55455,
-                "error_cyc_day": 7.252502089243051e-05,
-                "name": "Complex Harmonic"
-            }
-        },
-        {
-            "rank": 9,
-            "power_norm": 0.006193562771040437,
+            "power_norm": 0.006347885108516362,
             "period_days": 31.830264058446208,
             "freq_cycles_day": 0.03141664166416642,
             "nu_ratio": 0.9277519013281329,
@@ -196,22 +176,42 @@
             }
         },
         {
-            "rank": 10,
-            "power_norm": 0.006178407417438927,
-            "period_days": 31.685521437398993,
-            "freq_cycles_day": 0.03156015601560156,
-            "nu_ratio": 0.9319899645124513,
+            "rank": 9,
+            "power_norm": 0.006237339095521506,
+            "period_days": 27.66051619685192,
+            "freq_cycles_day": 0.036152615261526154,
+            "nu_ratio": 1.0676079864106411,
             "harmonic_mapping": {
-                "formula": "1D + -1l + -1l' + 1F",
+                "formula": "1D + 1l + 1l' + -1F",
                 "coefficients": [
                     1,
-                    -1,
-                    -1,
-                    1
+                    1,
+                    1,
+                    -1
                 ],
-                "exact_freq": 0.03158196342392179,
-                "exact_period": 31.663642522065267,
-                "error_cyc_day": 2.180740832023048e-05,
+                "exact_freq": 0.036144422518681184,
+                "exact_period": 27.666785919270165,
+                "error_cyc_day": 8.19274284497018e-06,
+                "name": "Complex Harmonic"
+            }
+        },
+        {
+            "rank": 10,
+            "power_norm": 0.006235032927970515,
+            "period_days": 27.609725117698225,
+            "freq_cycles_day": 0.03621912191219122,
+            "nu_ratio": 1.0695719669106911,
+            "harmonic_mapping": {
+                "formula": "0D + 1l + 0l' + 0F",
+                "coefficients": [
+                    0,
+                    1,
+                    0,
+                    0
+                ],
+                "exact_freq": 0.03629164693308365,
+                "exact_period": 27.55455,
+                "error_cyc_day": 7.252502089243051e-05,
                 "name": "Complex Harmonic"
             }
         }

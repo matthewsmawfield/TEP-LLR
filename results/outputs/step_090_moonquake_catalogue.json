@@ -1,0 +1,112 @@
+{
+  "step_id": "step_90",
+  "status": "PASS",
+  "scope": "catalogue statistics on measured-depth nests only; detection bias, unlocated nests, and arrival-time model dependence are registered limitations, not modelled",
+  "inputs": {
+    "catalogue": "data/lunar/nakamura_2005_dm_locations.csv (Nakamura 2005, JGR 110, E01001; NASA PDS)",
+    "n_total_nests": 106,
+    "n_measured_depth": 65,
+    "n_assumed_depth": 41,
+    "R_T_depth_km": 780.2647739903888,
+    "R_T_depth_window_km": [
+      632.5,
+      871.4
+    ],
+    "r_grad_depth_km": 356.81578338461827
+  },
+  "depth_census_km": {
+    "n": 65,
+    "mean": 958.0461538461539,
+    "median": 946.0,
+    "min": 559.0,
+    "max": 1419.0,
+    "bins": {
+      "0-730_km": 1,
+      "730-830_km": 7,
+      "830-930_km": 21,
+      "930-1030_km": 20,
+      "1030-1130_km": 11,
+      "1130-deep_km": 5
+    },
+    "radius_mean_km": 779.3538461538462,
+    "radius_median_km": 791.4000000000001,
+    "modal_band_note": "41/65 nests (63%) occupy depths 830-1030 km, i.e. radii ~707-907 km"
+  },
+  "window_tests": {
+    "observed_fraction_in_R_T_window": 0.24615384615384617,
+    "uniform_mantle_base_rate": 0.17474946968034524,
+    "observed_support_base_rate": 0.27779069767441855,
+    "mc_fraction_mean": 0.24378307692307694,
+    "mc_fraction_std": 0.03561913318036685,
+    "null_uniform_support_mean": 0.27782153846153845,
+    "null_uniform_support_std": 0.0556744328305724,
+    "enrichment_z_vs_null": -0.6113840735844918
+  },
+  "proximity_to_scales": {
+    "R_T_geometric_radius_km": {
+      "scale_km": 957.1352260096113,
+      "median_abs_offset_km": 171.7352260096112,
+      "modal_band_830_1030_depth_radius_range_km": [
+        707.4000000000001,
+        907.4000000000001
+      ]
+    },
+    "r_grad_closure_B_nonlinear_radius_km": {
+      "scale_km": 1017.0997670557003,
+      "median_abs_offset_km": 225.69976705570025,
+      "modal_band_830_1030_depth_radius_range_km": [
+        707.4000000000001,
+        907.4000000000001
+      ]
+    },
+    "r_grad_closure_A_canonical_radius_km": {
+      "scale_km": 1380.5842166153818,
+      "median_abs_offset_km": 589.1842166153817,
+      "modal_band_830_1030_depth_radius_range_km": [
+        707.4000000000001,
+        907.4000000000001
+      ]
+    },
+    "L_c_shell_closure_A_km": {
+      "scale_km": 1099.7147114067022,
+      "median_abs_offset_km": 308.31471140670214,
+      "modal_band_830_1030_depth_radius_range_km": [
+        707.4000000000001,
+        907.4000000000001
+      ],
+      "category_warning": "projected lateral surface correlation length, not a radial coordinate; radius-space offset not physically meaningful"
+    },
+    "L_c_shell_closure_B_nonlinear_km": {
+      "scale_km": 1324.9733471515067,
+      "median_abs_offset_km": 533.5733471515066,
+      "modal_band_830_1030_depth_radius_range_km": [
+        707.4000000000001,
+        907.4000000000001
+      ],
+      "category_warning": "projected lateral surface correlation length, not a radial coordinate; radius-space offset not physically meaningful"
+    },
+    "L_c_vol_closure_A_km": {
+      "scale_km": 927.0841454551806,
+      "median_abs_offset_km": 141.68414545518056,
+      "modal_band_830_1030_depth_radius_range_km": [
+        707.4000000000001,
+        907.4000000000001
+      ],
+      "category_warning": "projected lateral surface correlation length, not a radial coordinate; radius-space offset not physically meaningful"
+    },
+    "L_c_vol_closure_B_nonlinear_anchored_km": {
+      "scale_km": 1105.4044789191043,
+      "median_abs_offset_km": 314.00447891910426,
+      "modal_band_830_1030_depth_radius_range_km": [
+        707.4000000000001,
+        907.4000000000001
+      ],
+      "category_warning": "projected lateral surface correlation length, not a radial coordinate; radius-space offset not physically meaningful"
+    }
+  },
+  "verdict": {
+    "concentration_at_R_T": false,
+    "finding": "in depth space, 16/65 measured nests (24.6%) lie inside the 632-871 km R_T depth window (z = -0.61 vs uniform support over [559, 1,359] km) because the deep moonquake zone peaks immediately beneath the R_T / r_grad^NL transition boundary (41/65 nests = 63.1% in 830-1,030 km depth, i.e. radii 707-907 km, mean radius 779 km, median 791 km). No spatial coincidence with the correlation scales is claimed: L_c^NL,shell and L_c^NL,vol are projected LATERAL surface correlation lengths of the clock-correlation field, not radial positions inside the Moon, so their numerical proximity to the nest radii (~780-810 km) is a category-mismatched coincidence rather than evidence. The radius-space tests themselves are null-to-marginal: median absolute nest offset is ~170 km from the geometric R_T radius and ~230 km from the Closure-B nonlinear centroid (see proximity_to_scales), and the nominal agreement between mean depth (958 km) and geometric R_T radius (957 km) is a depth-vs-radius coordinate reflection"
+  },
+  "limitations": "Depth errors are treated as independent Gaussian; detection bias against farside/deep events (Nakamura 2005 antipodal-shadow discussion), nest-to-event population weighting, and assumed-depth nesting structure are not modelled. 41 assumed-depth nests are excluded from all statistics."
+}

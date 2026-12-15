@@ -2,37 +2,37 @@
     "step_id": "step_007",
     "individual_results": {
         "INPOP19a": {
-            "eta": -0.00031772666444063755,
-            "eta_error": 6.0519384375507376e-05,
-            "snr": 5.249998289295616,
+            "eta": -0.0002839162589529285,
+            "eta_error": 6.062193120934533e-05,
+            "snr": 4.683391856529319,
             "n_obs": 25445,
-            "baseline_years": 35.50749417999987,
-            "r": -0.03289575768860865,
-            "p_value": 1.533212365632588e-07
+            "baseline_years": 35.50789643304665,
+            "r": -0.029348723564232224,
+            "p_value": 2.8362277206318063e-06
         },
         "DE430": {
-            "eta": -0.0007041204853598174,
-            "eta_error": 0.0001182367999086916,
-            "snr": 5.955172043759427,
+            "eta": -0.0008652297657682275,
+            "eta_error": 0.00011784253188695919,
+            "snr": 7.34225370003253,
             "n_obs": 4560,
-            "baseline_years": 4.517808219177596,
-            "r": -0.00014558354242604626,
-            "p_value": 0.9921265617226875
+            "baseline_years": 4.517743626332049,
+            "r": -0.006752705508494973,
+            "p_value": 0.6471521018595938
         }
     },
     "meta_analysis": {
         "sign_consistent": true,
         "sign_consistent_note": "Qualitative check only; not used for quantitative weighting (identical weights after renormalisation)",
-        "eta_combined_statistical": -0.0003301913337211672,
-        "eta_error_statistical": 5.8691159909997933e-05,
-        "snr_statistical": 5.625912560384068,
-        "systematic_uncertainty": 0.0003863938209191798,
-        "eta_combined_total": -0.0003301913337211672,
-        "eta_error_total": 0.0003908258398521062,
-        "snr_total": 0.84485543188781,
+        "eta_combined_statistical": -0.00030285191051711795,
+        "eta_error_statistical": 5.877272602083222e-05,
+        "snr_statistical": 5.1529328486443005,
+        "systematic_uncertainty": 0.000581313506815299,
+        "eta_combined_total": -0.00030285191051711795,
+        "eta_error_total": 0.0005842770118101691,
+        "snr_total": 0.5183361734168556,
         "weights": {
-            "INPOP19a": 0.9677410232625412,
-            "DE430": 0.032258976737458894
+            "INPOP19a": 0.9674260939369401,
+            "DE430": 0.03257390606305988
         },
         "interpretation_notes": {
             "headline_estimands": "Primary inference is anchored in Step 040 (unified table) and Step 050 (corrected full-systematic / cluster-robust models), not in snr_total from this ephemeris-combination bookkeeping step.",
@@ -40,7 +40,7 @@
         }
     },
     "interpretation": {
-        "primary_result": "\u03b7 = -3.302e-04 \u00b1 3.908e-04 (0.84\u03c3)",
+        "primary_result": "\u03b7 = -3.029e-04 \u00b1 5.843e-04 (0.52\u03c3)",
         "conclusion": "Sign-consistent ephemerides strengthen evidence"
     },
     "status": "PASS"

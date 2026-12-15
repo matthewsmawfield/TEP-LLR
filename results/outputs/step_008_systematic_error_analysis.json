@@ -30,68 +30,68 @@
     "error_budget": {
         "ephemeris_modeling": {
             "source": "Ephemeris modeling (cross-ephemeris scatter)",
-            "raw_amplitude_cm": 0.25,
-            "magnitude_cm": 0.25,
-            "projected_bias_cm": 0.25,
+            "raw_amplitude_cm": 0.38,
+            "magnitude_cm": 0.38,
+            "projected_bias_cm": 0.38,
             "projection_ratio": 1.0,
             "description": "Uncertainty in lunar and planetary ephemeris fitting, derived from scatter of eta across INPOP19a and DE430. For ephemeris, raw amplitude equals projected bias because ephemeris differences directly affect the cos(D) slope.",
             "reference": "Data-driven from 2 ephemerides (step_006_multi_ephemeris_comparison)",
             "method": "std(eta_ephem) * 13.0 * 100",
             "data_driven": true,
-            "percentage": 61.0,
-            "variance_contribution": 6.25e-06
+            "percentage": 71.7,
+            "variance_contribution": 1.444e-05
         },
         "atmospheric_delay": {
             "source": "Atmospheric delay modeling",
-            "raw_amplitude_cm": 0.95,
-            "magnitude_cm": 0.08,
-            "projected_bias_cm": 0.08,
-            "projection_ratio": 0.0838,
+            "raw_amplitude_cm": 0.94,
+            "magnitude_cm": 0.11,
+            "projected_bias_cm": 0.11,
+            "projection_ratio": 0.1144,
             "description": "Tropospheric delay correction uncertainties: seasonal model projected onto cos(elongation). Only correlated component counts.",
             "reference": "Data-driven from monthly mean residual variation, elongation-correlated projection",
             "method": "correlated_systematic_amplitude(monthly_model, cos_elong) * 100",
             "data_driven": true,
-            "percentage": 19.5,
-            "variance_contribution": 6.4e-07
+            "percentage": 20.8,
+            "variance_contribution": 1.21e-06
         },
         "instrumental": {
             "source": "Instrumental systematic",
             "raw_amplitude_cm": 0.03,
             "magnitude_cm": 0.01,
             "projected_bias_cm": 0.01,
-            "projection_ratio": 0.2385,
+            "projection_ratio": 0.2527,
             "description": "Detector calibration and timing electronics: station-bias model projected onto cos(elongation).",
             "reference": "Data-driven from powered-station mean residual variation, elongation-correlated projection",
             "method": "correlated_systematic_amplitude(station_bias_model, cos_elong) * 100",
             "data_driven": true,
-            "percentage": 2.4,
+            "percentage": 1.9,
             "variance_contribution": 1e-08
         },
         "tidal_modeling": {
             "source": "Tidal modeling",
-            "raw_amplitude_cm": 0.01,
-            "magnitude_cm": 0.01,
-            "projected_bias_cm": 0.01,
-            "projection_ratio": 0.7312,
+            "raw_amplitude_cm": 0.02,
+            "magnitude_cm": 0.02,
+            "projected_bias_cm": 0.02,
+            "projection_ratio": 0.7455,
             "description": "Solid Earth and ocean tide model uncertainties: cos(2*elongation) harmonic projected onto cos(elongation). Orthogonal component excluded.",
             "reference": "Data-driven from 2nd-synodic-harmonic residual amplitude, elongation-correlated projection",
             "method": "correlated_systematic_amplitude(tidal_model, cos_elong) * 100",
             "data_driven": true,
-            "percentage": 2.4,
-            "variance_contribution": 1e-08
+            "percentage": 3.8,
+            "variance_contribution": 4e-08
         },
         "thermal_expansion": {
             "source": "Thermal expansion",
-            "raw_amplitude_cm": 0.38,
-            "magnitude_cm": 0.06,
-            "projected_bias_cm": 0.06,
-            "projection_ratio": 0.1483,
+            "raw_amplitude_cm": 0.43,
+            "magnitude_cm": 0.01,
+            "projected_bias_cm": 0.01,
+            "projection_ratio": 0.0203,
             "description": "Telescope and retroreflector thermal expansion: diurnal model projected onto cos(elongation). Orthogonal component excluded.",
             "reference": "Data-driven from diurnal residual variation, elongation-correlated projection",
             "method": "correlated_systematic_amplitude(diurnal_model, cos_elong) * 100",
             "data_driven": true,
-            "percentage": 14.6,
-            "variance_contribution": 3.5999999999999994e-07
+            "percentage": 1.9,
+            "variance_contribution": 1e-08
         },
         "unexplained": {
             "source": "Unexplained residual variance",
@@ -105,8 +105,8 @@
             "data_driven": true
         }
     },
-    "total_systematic_cm": 0.2696293752542553,
-    "eta_fit": -0.00045329831715336437,
+    "total_systematic_cm": 0.39635842365212826,
+    "eta_fit": -0.00043180433345184436,
     "n_observations": 26207,
     "data_driven": true,
     "status": "PASS"

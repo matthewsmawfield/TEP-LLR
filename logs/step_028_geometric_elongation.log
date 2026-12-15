@@ -1,18 +1,18 @@
-[19:24:39] Computing True Geometric Vectors from Astropy (J2000 Ephemeris)... (Vectorized for M4 Pro)
-[19:24:41] ================================================================================
-[19:24:41] GEOMETRIC VS MEAN PHASE VULNERABILITY INVESTIGATION
-[19:24:41] ================================================================================
-[19:24:41] Mean Approximation Eta:  -0.00045330 (p-val: 8.2741e-07)
-[19:24:41] True Geometric Eta:      -0.00045342 (p-val: 8.2179e-07)
-[19:24:41] 
+[12:56:24] Computing True Geometric Vectors from Astropy (J2000 Ephemeris)... (Vectorized for M4 Pro)
+[12:56:27] ================================================================================
+[12:56:27] GEOMETRIC VS MEAN PHASE VULNERABILITY INVESTIGATION
+[12:56:27] ================================================================================
+[12:56:27] Mean Approximation Eta:  -0.00043180 (p-val: 2.7647e-06)
+[12:56:27] True Geometric Eta:      -0.00043192 (p-val: 2.7476e-06)
+[12:56:27] 
 Partial Regression (Competing predictors):
-[19:24:41]    Coefficient for Mean: 21.312200378542418
-[19:24:41]    Coefficient for True: -21.31801797527511
-[19:24:41]    P-val for Mean: 1.1026603717857632e-06
-[19:24:41]    P-val for True: 1.0951659377228142e-06
-[19:24:41]    Corr(cos_mean, cos_true): 1.000000
-[19:24:41]    VIF (two-predictor): 1.34e+07
-[19:24:41]    Condition number (design): 1.11e+04
-[19:24:41] 
+[12:56:27]    Coefficient for Mean: 20.297633446722216
+[12:56:27]    Coefficient for True: -20.303034565212716
+[12:56:27]    P-val for Mean: 3.5016574640379222e-06
+[12:56:27]    P-val for True: 3.479993616389436e-06
+[12:56:27]    Corr(cos_mean, cos_true): 1.000000
+[12:56:27]    VIF (two-predictor): 1.34e+07
+[12:56:27]    Condition number (design): 1.11e+04
+[12:56:27] 
 CONCLUSION: After geometric recomputation, cos(D_mean) and cos(D_true) are nearly collinear. The two-predictor partial regression is ill-conditioned and cannot adjudicate dominance. The defensible result is that both single-predictor fits yield the same negative η at essentially identical significance, rejecting the hypothesis that the detection is an artefact of a mean-phase proxy.
-[19:24:41] Results saved to results/outputs/step_028_geometric_elongation.json
+[12:56:27] Results saved to results/outputs/step_028_geometric_elongation.json

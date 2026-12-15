@@ -1,0 +1,60 @@
+{
+  "step_id": "step_91",
+  "status": "PASS",
+  "scope": "external literature constraint registry and unit conversion only; no refit of LLR data",
+  "external_ep_results": {
+    "citation": "Ke et al. 2026, Phys. Rev. D 114, 084008 (doi:10.1103/94kl-p7dd) \u2014 independent LLR residual EP tests on three ephemerides; pipeline reconciliation already performed in step_081",
+    "estimates": [
+      {
+        "ephemeris": "EPM21",
+        "eta": 9e-15,
+        "sigma": 3.183e-14,
+        "span": "1970-2024"
+      },
+      {
+        "ephemeris": "INPOP21",
+        "eta": 4.96e-15,
+        "sigma": 3.624e-14,
+        "span": "1970-2024"
+      },
+      {
+        "ephemeris": "DE430",
+        "eta": 2.669e-14,
+        "sigma": 7.048e-14,
+        "span": "1970-2016"
+      }
+    ],
+    "all_consistent_with_zero": true
+  },
+  "coupling_conversion": {
+    "delta_S": 0.09992307497902708,
+    "S_earth": 0.6508239763313992,
+    "S_moon": 0.5509009013523721,
+    "model": "eta = alpha_S * delta_S",
+    "tightest_bound": "EPM21",
+    "alpha_S_1sigma_bound": 4.0861432665647884e-13,
+    "alpha_S_2sigma_bound": 7.271593674959528e-13,
+    "interpretation": "any solar-field force coupling proportional to the screening ratio S is bounded at alpha_S <~ 7.3e-13 (2-sigma); a screened-scalar channel must demonstrate its solar coupling falls below this scale"
+  },
+  "two_branch_k_essence_compliance": {
+    "statement": "In the two-branch TEP action (Paper 0 Section 7; Paper 6 Section 6 and Appendix C), screening has no Chameleon thin-shell boundaries: by Gauss's law on the divergence-form operator div(P_,X grad u) = (beta_A/M_Pl^2) rho_b, compact bodies sit on the leaking (flux-following) branch where ambient excursions transmit with T ~ 1 (step_083), and differential acceleration toward the Sun is suppressed by the kinetic screening halo r_*(M_Earth) = 7.24 AU >> a_EM (steps 085/086)",
+    "T_earth_leaking_branch": 0.99554,
+    "T_moon_leaking_branch": 0.99685,
+    "delta_T_earth_moon": 0.0013100000000000334,
+    "y_twobranch_solar_1AU": 1.4656717767723085e-05,
+    "predicted_delta_a_over_aN_step085": 1.9883541877930106e-15,
+    "epm21_2sigma_bound": 7.266e-14,
+    "compliance_margin_factor": 36.54278520702066,
+    "passes_ke_2026_bound": true
+  },
+  "residual_channel_context": {
+    "eta_resid": -0.0003909,
+    "eta_resid_err": 5.628e-05,
+    "source": "step_040/050 unified results (evidence ledger); post-fit O-C modulation amplitude \u2014 NOT a raw differential acceleration"
+  },
+  "verdict": {
+    "external_constraint": "the 2026 independent analyses place raw EP violation below ~1e-13 in eta; expressed per unit Delta_S = 0.100 this bounds any S-proportional solar coupling at the ~1e-12 level",
+    "coexistence_requirement": "TEP's residual-channel claim must therefore be carried by a mechanism that does not produce a S-proportional differential solar acceleration \u2014 e.g., the volumetric/self-energy suppression already quantified in steps 083/085 \u2014 and this registry makes that requirement an explicit, cited quantity"
+  },
+  "limitations": "The alpha_S conversion assumes linear proportionality to S; alternative coupling functions (e.g., dependent on enclosed-mass fraction or self-energy) require their own conversion. External eta values are taken from the published abstract-level results; per-solution systematics tables were not re-ingested."
+}

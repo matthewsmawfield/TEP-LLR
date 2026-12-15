@@ -1,41 +1,41 @@
-[19:24:12] ═══ ═══ Starting Step 017: Leverage Diagnostics Investigation...
-[19:24:12]     ═══ STEP PURPOSE: Investigate OLS/Theil-Sen factor-of-2 discrepancy and leverage influence on TEP detection
-[19:24:12]     ═══ METHOD: High-leverage point phase mapping, phased leverage removal, Cook's D excision, bootstrap influence analysis
-[19:24:12]     ═══ PARAMETERS: Cook's D threshold=4/n, Theil-Sen sample size=10000, bootstrap samples=500
-[19:24:12] Step 017: Leverage Diagnostics Investigation
-[19:24:12]     ═══ DATA SUMMARY
-[19:24:12]         Dataset: N = 26,207 observations
-[19:24:12]         Data source: INPOP19a_all_stations_residuals.csv
-[19:24:12]         Mean leverage: 7.631549e-05
-[19:24:12]         High-leverage threshold: 1.526310e-04
-[19:24:12]         High-leverage points: 1,432 (5.5%)
-[19:24:12]     ═══ ANALYSIS TRACE
-[19:24:12] >>> >>> Analyzing high-leverage point distribution across elongation phases
-[19:24:12]         Distribution pattern: distributed
-[19:24:12] High-leverage distribution: distributed
-[19:24:12] >>> >>> Testing signal persistence with phased leverage removal
-[19:24:12] >>> >>> Running bootstrap leverage influence analysis
-[19:24:12] Running bootstrap leverage analysis...
-[19:24:15] >>> >>> Executing formal Cook's D leverage excision
-[19:24:15] Executing Formal Cook's D Leverage Excision...
-[19:24:15]         Excised η (OLS): -3.305e-04 ± 5.847e-05 (SNR: 5.65σ)
-[19:24:15] Excised ETA (OLS): -3.305e-04 ± 5.847e-05 (SNR: 5.65σ)
-[19:24:15]     ═══ RESULTS SUMMARY
-[19:24:15]         Full sample η (OLS): -4.533e-04
-[19:24:15]         Full sample η (Theil-Sen): -2.938e-04
-[19:24:15]         OLS/Theil-Sen ratio: 1.54x
-[19:24:15]         Excised η (Cook's D): -3.305e-04 ± 5.847e-05
-[19:24:15]         Excised SNR: 5.65σ
-[19:24:15]         Points removed: 1,031 (3.9%)
-[19:24:15]     ═══ INTERPRETATION
-[19:24:15]         Leverage influence assessment: high
-[19:24:15]         Cook's D excision provides robust η estimate while maintaining high SNR
-[19:24:15]         Recommended for manuscript: CosD-only Cook's-D leverage excision (Step 017): η = -3.31e-04 ± 5.85e-05 (5.65σ). Headline inference uses precision-weighted full-systematic regression (Step 050); treat this cosD-only excision as a secondary leverage diagnostic, not the primary headline.
-[19:24:15]     ═══ REPRODUCIBILITY
-[19:24:15]         Output file: results/outputs/step_017_leverage_diagnostics.json
-[19:24:15]         Cook's D threshold: 4/n
-[19:24:15]         Theil-Sen sample size: 10000
-[19:24:15]         Bootstrap samples: 1000
-[19:24:15] Results saved to results/outputs/step_017_leverage_diagnostics.json
-[19:24:15] Recommended reporting: CosD-only Cook's-D leverage excision (Step 017): η = -3.31e-04 ± 5.85e-05 (5.65σ). Headline inference uses precision-weighted full-systematic regression (Step 050); treat this cosD-only excision as a secondary leverage diagnostic, not the primary headline.
-[19:24:15] ✓   Recommended reporting: CosD-only Cook's-D leverage excision (Step 017): η = -3.31e-04 ± 5.85e-05 (5.65σ). Headline inference uses precision-weighted full-systematic regression (Step 050); treat this cosD-only excision as a secondary leverage diagnostic, not the primary headline.
+[12:55:57] ═══ ═══ Starting Step 017: Leverage Diagnostics Investigation...
+[12:55:57]     ═══ STEP PURPOSE: Investigate OLS/Theil-Sen factor-of-2 discrepancy and leverage influence on TEP detection
+[12:55:57]     ═══ METHOD: High-leverage point phase mapping, phased leverage removal, Cook's D excision, bootstrap influence analysis
+[12:55:57]     ═══ PARAMETERS: Cook's D threshold=4/n, Theil-Sen sample size=10000, bootstrap samples=500
+[12:55:57] Step 017: Leverage Diagnostics Investigation
+[12:55:57]     ═══ DATA SUMMARY
+[12:55:57]         Dataset: N = 26,207 observations
+[12:55:57]         Data source: INPOP19a_all_stations_residuals.csv
+[12:55:57]         Mean leverage: 7.631549e-05
+[12:55:57]         High-leverage threshold: 1.526310e-04
+[12:55:57]         High-leverage points: 1,463 (5.6%)
+[12:55:57]     ═══ ANALYSIS TRACE
+[12:55:57] >>> >>> Analyzing high-leverage point distribution across elongation phases
+[12:55:57]         Distribution pattern: distributed
+[12:55:57] High-leverage distribution: distributed
+[12:55:57] >>> >>> Testing signal persistence with phased leverage removal
+[12:55:57] >>> >>> Running bootstrap leverage influence analysis
+[12:55:57] Running bootstrap leverage analysis...
+[12:55:59] >>> >>> Executing formal Cook's D leverage excision
+[12:55:59] Executing Formal Cook's D Leverage Excision...
+[12:55:59]         Excised η (OLS): -3.070e-04 ± 5.845e-05 (SNR: 5.25σ)
+[12:55:59] Excised ETA (OLS): -3.070e-04 ± 5.845e-05 (SNR: 5.25σ)
+[12:55:59]     ═══ RESULTS SUMMARY
+[12:55:59]         Full sample η (OLS): -4.318e-04
+[12:55:59]         Full sample η (Theil-Sen): -2.931e-04
+[12:55:59]         OLS/Theil-Sen ratio: 1.47x
+[12:55:59]         Excised η (Cook's D): -3.070e-04 ± 5.845e-05
+[12:55:59]         Excised SNR: 5.25σ
+[12:55:59]         Points removed: 1,041 (4.0%)
+[12:55:59]     ═══ INTERPRETATION
+[12:55:59]         Leverage influence assessment: high
+[12:55:59]         Cook's D excision provides robust η estimate while maintaining high SNR
+[12:55:59]         Recommended for manuscript: CosD-only Cook's-D leverage excision (Step 017): η = -3.07e-04 ± 5.85e-05 (5.25σ). Headline inference uses precision-weighted full-systematic regression (Step 050); treat this cosD-only excision as a secondary leverage diagnostic, not the primary headline.
+[12:55:59]     ═══ REPRODUCIBILITY
+[12:55:59]         Output file: results/outputs/step_017_leverage_diagnostics.json
+[12:55:59]         Cook's D threshold: 4/n
+[12:55:59]         Theil-Sen sample size: 10000
+[12:55:59]         Bootstrap samples: 1000
+[12:55:59] Results saved to results/outputs/step_017_leverage_diagnostics.json
+[12:55:59] Recommended reporting: CosD-only Cook's-D leverage excision (Step 017): η = -3.07e-04 ± 5.85e-05 (5.25σ). Headline inference uses precision-weighted full-systematic regression (Step 050); treat this cosD-only excision as a secondary leverage diagnostic, not the primary headline.
+[12:55:59] ✓   Recommended reporting: CosD-only Cook's-D leverage excision (Step 017): η = -3.07e-04 ± 5.85e-05 (5.25σ). Headline inference uses precision-weighted full-systematic regression (Step 050); treat this cosD-only excision as a secondary leverage diagnostic, not the primary headline.

@@ -1,23 +1,23 @@
-[19:29:56] ═══ ═══ Step 070: DE430 Full Environmental Model (Raw) ═══
-[19:29:56]     DE430 raw: N=4,597
-[19:29:56]     Computing environmental projections...
-[19:29:56]     --- Model 1: cosD only (raw, no outlier removal) ---
-[19:29:56]       η = -5.5325e-06 ± 5.6061e-04 (0.01σ)
-[19:29:56]     --- Model 2: cosD + 1/r_⊙ + v_r + cos(θ_CMB) ---
-[19:29:56]       η = 1.5861e-04 ± 5.6307e-04 (0.28σ)
-[19:29:56]         inv_r     : coeff=+1.097e+00 ± 3.603e-01  t=3.04, p=0.0024
-[19:29:56]         v_r       : coeff=-6.740e-03 ± 1.074e-02  t=-0.63, p=0.5304
-[19:29:56]         cos_cmb   : coeff=-1.092e-02 ± 5.839e-03  t=-1.87, p=0.0614
-[19:29:56]         const     : coeff=-1.084e+00 ± 3.601e-01  t=-3.01, p=0.0026
-[19:29:56]     --- Model 3: full systematic + environmental ---
-[19:29:56]       η = 3.2866e-04 ± 5.8595e-04 (0.56σ)
-[19:29:56]     --- Model 4: cosD after partialing environmental ---
-[19:29:56]       η (after partialing env) = 1.5691e-04 ± 5.5988e-04 (0.28σ)
-[19:29:56]     --- Sideband phase diagnostic ---
-[19:29:56]       Corr(residual, cos(D-l')) = +0.0529 (p=3.2878e-04)
-[19:29:56]       Corr(residual, cos(D+l')) = +0.0090 (p=5.4376e-01)
-[19:29:56]       6σ outliers: 37 (0.80%)
-[19:29:56]       Outlier correlation with |cos(D-l')|: +0.0246
-[19:29:56]       Outlier correlation with |cos(D+l')|: +0.0095
-[19:29:56] Results saved to results/outputs/step_070_de430_full_environmental.json
-[19:29:56] ✓   Step 070 complete.
+[15:25:14] ═══ ═══ Step 070: DE430 Full Environmental Model (Raw) ═══
+[15:25:14]     DE430 raw: N=4,597
+[15:25:14]     Computing environmental projections...
+[15:25:14]     --- Model 1: cosD only (raw, no outlier removal) ---
+[15:25:14]       η = -2.5637e-04 ± 5.6006e-04 (0.46σ)
+[15:25:14]     --- Model 2: cosD + 1/r_⊙ + v_r + cos(θ_CMB) ---
+[15:25:14]       η = -7.4123e-05 ± 5.6497e-04 (0.13σ)
+[15:25:14]         inv_r     : coeff=+1.100e+00 ± 3.615e-01  t=3.04, p=0.0024
+[15:25:14]         v_r       : coeff=-5.951e-03 ± 1.079e-02  t=-0.55, p=0.5814
+[15:25:14]         cos_cmb   : coeff=-1.080e-02 ± 5.869e-03  t=-1.84, p=0.0659
+[15:25:14]         const     : coeff=-1.087e+00 ± 3.613e-01  t=-3.01, p=0.0026
+[15:25:14]     --- Model 3: full systematic + environmental ---
+[15:25:14]       η = -1.1140e-04 ± 5.9788e-04 (0.19σ)
+[15:25:14]     --- Model 4: cosD after partialing environmental ---
+[15:25:14]       η (after partialing env) = -7.2700e-05 ± 5.5934e-04 (0.13σ)
+[15:25:14]     --- Sideband phase diagnostic ---
+[15:25:14]       Corr(residual, cos(D-l')) = +0.0508 (p=5.6723e-04)
+[15:25:14]       Corr(residual, cos(D+l')) = +0.0121 (p=4.1276e-01)
+[15:25:14]       6σ outliers: 37 (0.80%)
+[15:25:14]       Outlier correlation with |cos(D-l')|: +0.0263
+[15:25:14]       Outlier correlation with |cos(D+l')|: +0.0312
+[15:25:14] Results saved to results/outputs/step_070_de430_full_environmental.json
+[15:25:14] ✓   Step 070 complete.

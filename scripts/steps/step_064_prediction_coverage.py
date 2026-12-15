@@ -337,11 +337,12 @@ def run_prediction_coverage(verbose=False):
     for s in np.unique(st):
         mask = st == s
         station_rms_map[s] = float(np.sqrt(np.mean(y[mask] ** 2)))
-    rms_vals = np.array([station_rms_map[s] for s in st], dtype=float)
+    from scripts.utils.hardware_weights import hardware_noise_scales
+    rms_vals, _, hardware_calibration = hardware_noise_scales(y, X, st, df['date_julian'].to_numpy())
     weights = 1.0 / (rms_vals**2)
 
     pw = precision_weighted_full_model(
-        y, X, FULL_NAMES, station_ids=st, station_rms_map=station_rms_map
+        y, X, FULL_NAMES, station_ids=st, station_rms_map=station_rms_map, observation_sigma=rms_vals
     )
     bootstrap = station_block_bootstrap_wls(
         y,
@@ -396,22 +397,13 @@ def run_prediction_coverage(verbose=False):
         - cov_wls["coverage"]["68pct"]["nominal_coverage"]
     )
     errors_conservative = wls_68_excess > 0.05
-    if errors_conservative:
-        interp = (
-            "Prediction intervals are conservative (observed coverage exceeds nominal at "
-            "68–95%). Published σ and/or the pooled regression variance scale are larger "
-            "than residual scatter after the full-systematic fit (χ²_red < 1). Headline "
-            "formal σ-based significance is therefore not inflated by underestimated errors; "
-            "station-block bootstrap and LOSO conformal intervals provide σ-free significance "
-            "brackets alongside WLS and cluster-robust paths."
-        )
-        abstract_recommendation = "significance_exceeds_nominal_because_errors_are_conservative"
-    else:
-        interp = (
-            "Prediction-interval coverage is close to nominal or under-covering; formal "
-            "σ paths should be interpreted alongside bootstrap/conformal intervals."
-        )
-        abstract_recommendation = "report_bootstrap_and_conformal_alongside_formal_sigma"
+    interp = (
+        "Prediction coverage uses archived sigma values and is a separate diagnostic "
+        "from the hardware-era-weighted coefficient uncertainty. It cannot calibrate "
+        "a discovery significance. Report the nominal WLS result together with the "
+        "station-resampling interval; only five stations are available."
+    )
+    abstract_recommendation = "report_hardware_wls_and_station_resampling_separately"
 
     print_status(f"\nInterpretation: {interp}", "INFO")
 
@@ -450,16 +442,11 @@ def run_prediction_coverage(verbose=False):
             "headline_snr_bootstrap": bootstrap["snr_bootstrap"],
             "headline_snr_conformal_95": conformal["intervals"]["95pct"]["snr_conformal"],
             "abstract_sentence": (
-                "Step 064-PI shows prediction-interval coverage of "
-                f"{cov_wls['coverage']['68pct']['observed_coverage']:.0%} at 68% nominal and "
-                f"{cov_wls['coverage']['95pct']['observed_coverage']:.0%} at 95% nominal "
-                f"($\\chi^2_{{\\rm red}} = {cov_wls['chi2_reduced']:.2f}$), so published "
-                "uncertainties are conservative; the headline "
-                f"${headline['snr_wls']:.2f}\\sigma$ WLS significance is not inflated by "
-                "under-estimated errors (σ scaled to nominal coverage would yield "
-                f"${headline['snr_if_sigma_calibrated']:.1f}\\sigma$). Station-block "
-                "bootstrap and LOSO conformal bands on η provide σ-free brackets; LOSO "
-                "95% CI excludes η = 0."
+                f"Hardware-era WLS has nominal SNR {headline['snr_wls']:.2f}, conditional on "
+                "the fitted noise scales. Station-block resampling gives a 95% interval "
+                f"[{bootstrap['eta_ci95_lower']:.4e}, {bootstrap['eta_ci95_upper']:.4e}]. "
+                "Prediction-interval coverage under archived sigma values is not a "
+                "calibration of that coefficient's far-tail significance."
             ),
         },
         # Legacy top-level fields (WLS track) for downstream readers

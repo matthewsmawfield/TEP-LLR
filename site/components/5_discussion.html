@@ -18,17 +18,17 @@
  <p>
  The precision-weighted full-systematic headline fit to INPOP19a LLR residuals,
  after controlling for annual, monthly, and thermal $\cos(2D)$ aliases,
- yields $\eta_{\rm resid} = -3.91 \times 10^{-4} \pm 5.63 \times 10^{-5}$
- ($6.94\sigma$; $N = 25{,}445$).
+ yields $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$
+ ($11.27\sigma$; $N = 25{,}445$).
  Because only $G=5$ stations contribute, the co-primary uncertainty
  companion is a wild cluster bootstrap with Webb 6-point weights on the
  unweighted full-systematic OLS design, giving a $95\%$ percentile
- interval $[-5.37, -2.73] \times 10^{-4}$ ($|t|=5.56$, $5.56\sigma$ nominal).
+ interval $[-4.71, -2.90] \times 10^{-4}$ ($|t|=7.33$, $7.33\sigma$; exact enumeration of all 7776 Webb-weight combinations).
  The unweighted full-systematic OLS on the same design, reported as a sensitivity
- upper bound, gives $\eta_{\rm resid} = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5}$
- ($6.17\sigma$; $6.52\sigma$ cluster-robust for comparison). Cook's-Distance excision on that
- unweighted row ($N = 23{,}837$) returns $\eta_{\rm resid} = -3.87 \times 10^{-4} \pm 4.95 \times 10^{-5}$
- ($7.82\sigma$; $8.65\sigma$ cluster-robust) as a secondary leverage diagnostic.
+ upper bound, gives $\eta_{\rm resid} = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5}$
+ ($5.75\sigma$; $6.56\sigma$ cluster-robust for comparison). Cook's-Distance excision on that
+ unweighted row ($N = 23{,}833$) returns $\eta_{\rm resid} = -3.73 \times 10^{-4} \pm 4.98 \times 10^{-5}$
+ ($7.49\sigma$; $8.27\sigma$ cluster-robust) as a secondary leverage diagnostic.
  Numerical consolidation of the synodic spine, station pooling, and
  extended diagnostics appears in Section 4 (read order in Section 4.1).
  </p>
@@ -42,7 +42,7 @@
  heliocentric model by $\Delta\text{AIC} = -119.2$. Falsification testing excludes aliasing, multicollinearity, and permutation
  artifacts for the orientation term, while the joint-model directional
  anatomy battery passes. The uniform sky-scramble strand remains marginal
- ($p_F \approx 0.096$ on 100,000 uniform directions; Jeffreys 95% interval on
+ ($p_F \approx 0.089$ on 100,000 uniform directions; Jeffreys 95% interval on
  $p_F$ about $[0.094, 0.097]$) and is therefore reported as conservative
  directional specificity rather than as an independent strict-threshold pass.
  </p>
@@ -102,7 +102,7 @@
 
  <p>
  Precision-weighted full-systematic regression
- ($\eta_{\rm resid} = -3.91 \times 10^{-4} \pm 5.63 \times 10^{-5}$, $6.94\sigma$)
+ ($\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$, $11.27\sigma$)
  is the headline cross-station estimator: every observation is retained while
  low-precision hardware is objectively down-weighted. The cosD-only
  precision-weighted diagnostic ($\eta_{\rm WLS} = -3.21 \times 10^{-4} \pm 5.12 \times 10^{-5}$, $6.27\sigma$)
@@ -117,9 +117,9 @@
  <h3>5.2 Consistency with Prior TEP Constraints</h3>
 
  <p>
- The headline measurement $\eta_{\rm resid} = -3.91 \times 10^{-4} \pm 5.63 \times 10^{-5}$
- ($6.94\sigma$), supported by a wild cluster bootstrap $95\%$ interval
- $[-5.37, -2.73] \times 10^{-4}$ ($|t|=5.56$, $5.56\sigma$ nominal), with Cook's leverage
+ The headline measurement $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$
+ ($11.27\sigma$), supported by a wild cluster bootstrap $95\%$ interval
+ $[-4.71, -2.90] \times 10^{-4}$ ($|t|=7.33$, $7.33\sigma$), with Cook's leverage
  diagnostics and unweighted OLS bounds consistent in sign and magnitude,
  resolves previous theoretical suppression ambiguities.
  Screening of Temporal Shear operates via the continuous spatial
@@ -170,12 +170,12 @@
  <p>
  The residual-channel signal of a non-zero $\eta_{\rm resid}$ has significant implications for gravity
  theories. In General Relativity (GR), the physical Nordtvedt parameter $\eta = 0$ exactly. The residual
- data extract a statistically robust synodic modulation at $6.94\sigma$
+ data extract a statistically robust synodic modulation at $11.27\sigma$
  from the precision-weighted full-systematic INPOP19a headline fit,
- with a wild cluster bootstrap $95\%$ interval $[-5.37, -2.73] \times 10^{-4}$
- ($|t|=5.56$, $5.56\sigma$ nominal) confirming the detection is not an artifact of unreliable
+ with a wild cluster bootstrap $95\%$ interval $[-4.71, -2.90] \times 10^{-4}$
+ ($|t|=7.33$, $7.33\sigma$; exact enumeration) confirming the detection is not an artifact of unreliable
  small-$G$ asymptotics. Cook's-Distance leverage diagnostics reach
- $7.82\sigma$ ($8.65\sigma$ cluster-robust) on the unweighted excised row.
+ $7.49\sigma$ ($8.27\sigma$ cluster-robust) on the unweighted excised row.
  This is strong residual-channel evidence consistent with TEP because the
  effect has the predicted synodic functional form, the predicted negative
  sign, and a stable amplitude across the canonical estimator hierarchy. The modelled known-systematic-only explanations
@@ -184,8 +184,8 @@
  simulations per systematic, all fractions $0.0\%$). Adversarial
  PCA on an 82-term basis leaves $\eta_{\rm resid} = -2.93 \times 10^{-4}$
  ($2.95\sigma$) with 20 residual-ranked components; blind 5-fold calendar-year
- cross-validation yields an out-of-sample $\eta_{\rm resid} = -3.68 \times 10^{-4}$ ($6.03\sigma$;
- nominal $8.02\sigma$ fold combination) with nuisances fit only on training years. A 2D elongation$\times$time GP
+ cross-validation yields an out-of-sample $\eta_{\rm resid} = -3.47 \times 10^{-4}$ ($5.67\sigma$;
+ nominal $8.18\sigma$ fold combination) with nuisances fit only on training years. A 2D elongation$\times$time GP
  partially overlaps $\cos(D)$ on the sampling manifold ($\approx 83\%$
  amplitude reduction after subtraction), but cross-validated GP
  generalisation tests show this absorption is overfitting: the CV-GP
@@ -228,7 +228,7 @@
 
  <p>
  The proposition suggests that if a genuine fundamental Nordtvedt effect
- of this magnitude ($13|\eta_{\rm resid}| \approx 5.3$ mm at the primary extraction) existed, direct-fit ephemerides analyses
+ of this magnitude ($13|\eta_{\rm resid}| \approx 4.55$ mm at the primary extraction) existed, direct-fit ephemerides analyses
  would absorb it into baseline global parameters like the lunar initial
  state vectors or eccentricity, leaving the residuals flat with respect
  to synodic phase.
@@ -268,7 +268,7 @@
  mean sideband survival is 90.9% on real INPOP residuals and 90.7% on
  synthetic dynamically modulated TEP signals.
  the synthetic absorption test performs controlled injections onto cleaned real residuals:
- a static Nordtvedt injection ($\eta_{\rm resid} = -4.06 \times 10^{-4}$) is
+ a static Nordtvedt injection ($\eta_{\rm resid} = -3.81 \times 10^{-4}$) is
  absorbed at 97.2% amplitude efficiency, while a dynamically modulated
  injection of identical amplitude is equally absorbed in its mean
  carrier (97.2%) but leaves sidebands surviving at 96.0%.
@@ -384,13 +384,17 @@
  fitting, providing a superior explanation.
  </li>
  <li>
- Ephemeris errors: A common ephemeris error would affect all
- stations similarly and would not produce the observed sign-consistent
- synodic modulation across separate observatories with different
- hardware and geographies. The cross-ephemeris replication on DE430
- and the phase-locked differential cancellation
- exclude a common ephemeris artifact as the source of
- the extracted signal.
+ Ephemeris errors: a purely station-local artifact would not produce the
+ observed sign-consistent synodic modulation across separate observatories
+ with different hardware and geographies. DE430 supplies cross-ephemeris
+ sign consistency rather than exact amplitude replication: the hash-locked
+ common-template comparison is significant and negative in both archives,
+ with a nominal full-archive difference of $2.08\sigma$ but a larger
+ matched-window amplitude spread (Section 5.19). Step 056b is not a physical
+ production-ephemeris refit; the discriminating dynamical evidence is the
+ Step 079b injection/recovery test, which shows order-unity survival of a
+ known lunar-range perturbation after state-fit absorption, together with the
+ phase-locked differential cancellation.
  </li>
  <li>
  Local Terrestrial Systematics: It is necessary to consider whether
@@ -424,7 +428,7 @@
  systematic ($\pm 2.73 \times 10^{-4}$) is addressed independently by
  the phase-locked differential analysis, which cancels all
  common-mode systematics by construction and confirms the signal
- at $5.91\sigma$.
+ at $6.68\sigma$.
  </li>
  <li>
  <strong>Tide/Libration Forward Model:</strong> The leading
@@ -459,7 +463,7 @@
  frequency-separate is a dynamical error at exactly the synodic
  argument; that hypothesis is a deterministic model-family term
  common to both ephemerides, while the matched-window amplitudes
- differ at $2.77\sigma$ &mdash; the direction expected of a
+ differ at $3.95\sigma$ &mdash; the direction expected of a
  reduction-chain term whose projection is pipeline-dependent rather
  than of a shared dynamical model error.
  </li>
@@ -469,20 +473,23 @@
  comparing mismatched time spans (INPOP19a: 35.5 years vs DE430:
  4.6 years) is addressed by restricting INPOP19a to the DE430
  window (2014–2018). On the matched window, cosD-only fits give
- INPOP19a $\eta_{\rm resid} = -3.62 \times 10^{-4} \pm 3.60 \times 10^{-5}$
- ($10.0\sigma$; matched-window robustness check) and DE430
- $\eta_{\rm resid} = -7.04 \times 10^{-4} \pm 1.18 \times 10^{-4}$
- ($5.96\sigma$). The difference is
- $\Delta\eta_{\rm resid} = +3.42 \times 10^{-4} \pm 1.23 \times 10^{-4}$
- ($2.77\sigma$), so the two ephemerides remain statistically
- consistent on the shared calendar span while both retain
+ INPOP19a $\eta_{\rm resid} = -3.78 \times 10^{-4} \pm 3.57 \times 10^{-5}$
+ ($10.59\sigma$; matched-window robustness check) and DE430
+ $\eta_{\rm resid} = -8.65 \times 10^{-4} \pm 1.18 \times 10^{-4}$
+ ($7.34\sigma$). The difference is
+ $\Delta\eta_{\rm resid} = +4.87 \times 10^{-4} \pm 1.23 \times 10^{-4}$
+ ($3.95\sigma$): the two ephemerides do not replicate in amplitude on the
+ shared calendar span — a residual-channel composition diagnostic rather
+ than independent amplitude replication — while both retain
  sign-consistent negative amplitudes. The canonical
  full-systematic model on the same window gives INPOP19a
- $\eta_{\rm resid} = -2.88 \times 10^{-4} \pm 3.72 \times 10^{-5}$
- ($7.73\sigma$) and DE430 $\eta_{\rm resid} = -5.98 \times 10^{-4} \pm 1.19
- \times 10^{-4}$ ($5.04\sigma$), with
- $\Delta\eta_{\rm resid} = +3.10 \times 10^{-4}$ ($2.49\sigma$). The
- matched-window comparison reinforces cross-ephemeris coherence.
+ $\eta_{\rm resid} = -2.87 \times 10^{-4} \pm 3.68 \times 10^{-5}$
+ ($7.80\sigma$) and DE430 $\eta_{\rm resid} = -8.56 \times 10^{-4} \pm 1.20
+ \times 10^{-4}$ ($7.10\sigma$), with
+ $\Delta\eta_{\rm resid} = +5.69 \times 10^{-4}$ ($4.52\sigma$). The
+ matched-window comparison therefore reinforces cross-ephemeris sign
+ consistency while locating the amplitude gap in the composition- and
+ absorber-dependent residual channel (Step 081).
  </li>
  <li>
  <em>Heliocentric Velocity and Dipole Modulation vs Terrestrial Season:</em>
@@ -610,8 +617,9 @@
  $\mathrm{VIF}_{\cos D} = 1.98$–$2.11$ on INPOP19a and $1.55$–$1.63$ on DE430.
  As summarized in Table 4a, including the second and third harmonics does not
  reduce the negative $\cos D$ amplitude: on precision-weighted INPOP19a (which
- weights APOLLO heavily and is evaluated on the published archive without a
- secondary WLS re-projection, $K_{\rm eff} = 1$), $C_1$ shifts from
+ weights APOLLO heavily and is evaluated on the published archive, for which
+ the production-fit absorption factor $K_{\rm eff}$ is not directly measurable
+ but is bounded by Ke et al.'s fitted range $0.560$–$0.874$), $C_1$ shifts from
  $-5.18 \pm 0.73$ mm ($7.08\sigma$) in the canonical full-systematic model to
  $-5.69 \pm 0.95$ mm ($6.01\sigma$) in Ke et al.'s pure third-order
  true-ecliptic ($D_{\rm ecl}$) harmonic model and $-5.71 \pm 0.96$ mm
@@ -639,12 +647,12 @@
  and survival of SRP-orthogonal dynamical/anisotropic channels:</em> Within
  the canonical TEP master-action closure (Section 2.1), both the nested
  pairwise Earth–Moon differential free-fall acceleration
- ($\Delta_{\rm EM} \simeq 2.0 \times 10^{-15}$, Step 085) and the direct
+ ($\Delta_{\rm EM} \simeq 2.0 \times 10^{-15}$) and the direct
  scalar optical path excursion across the Earth–Moon link on the
- Cassini-compatible two-branch solar profile
- ($\delta r_{\rm path}^{\rm tb} = -1.43 \times 10^{-4}$ mm,
- $\eta_{\rm tb} = -1.10 \times 10^{-8}$, Step 083; zero unscreened volume
- fraction in the coupled syzygy PDE solve of Step 086) lie four to five
+ Cassini-compatible two-branch solar profile under canonical $\sigma=1$ Causal Area Reciprocity
+ ($\delta r_{\rm path}^{\rm tb} = -2.86 \times 10^{-4}$ mm,
+ $\eta_{\rm tb} = -2.20 \times 10^{-8}$; zero unscreened volume
+ fraction in the coupled syzygy PDE solve) lie four to five
  orders of magnitude below the millimeter threshold. Consequently, TEP
  independently predicts that the static equivalence-principle violation
  parameter $\Delta(m_g/m_i)_{\rm EM}$ must be indistinguishable from zero
@@ -656,10 +664,13 @@
  ($\eta_0 = -2.54 \times 10^{-4}$), matching Ke et al.'s attenuation-calibrated
  INPOP21 amplitude ($-3.15$ to $-3.45$ mm) and the $-3.00 \pm 0.50$ mm
  SRP+thermal offset within $0.30$ mm; point-by-point subtraction of
- $\Delta r_{\rm SRP+th}(t)$ absorbs $91.1\%$ of $\eta_0$, reducing the static
- intercept to $C_{1,0}^{\rm corr} = -0.29 \pm 0.94$ mm combined
- ($\eta_0^{\rm corr} = -0.23 \times 10^{-4}$, $0.31\sigma$ combined;
- $0.12\sigma$ under $3\times\sigma_{\rm formal}$). By contrast, the observables
+ $\kappa\,\Delta r_{\rm SRP+th}(t)$, with $\kappa = K_{\rm eff} = 0.560$–$0.874$
+ (the post-fit absorption factor: the production fit has already absorbed
+ the fraction $1 - K_{\rm eff}$ of any $\cos D$-shaped signal, so subtracting
+ the full physical waveform would over-correct), absorbs $51$–$80\%$ of
+ $\eta_0$ ($67\%$ at the central $K_{\rm eff} = 0.740$), reducing the static
+ intercept to $C_{1,0}^{\rm corr} = -1.62$ to $-0.67$ mm (central $-1.08$ mm).
+ By contrast, the observables
  that are mathematically orthogonal to $\Delta r_{\rm SRP+th}(t)$ — the
  heliocentric radial-velocity quadrature modulation
  ($\eta_{v_r} = +1.103 \times 10^{-3}$, $t = +6.50$,
@@ -788,10 +799,10 @@
  <td>Model E static isotropic intercept $\eta_0$ ($\cos D$)</td>
  <td>INPOP19a (1984–2019)</td>
  <td>$-3.30 \pm 0.79$ ($4.16\sigma$)</td>
- <td>$-0.29 \pm 0.94$</td>
- <td>$-0.23 \pm 0.73$</td>
- <td>$0.31\sigma$ ($91.1\%$ absorbed)</td>
- <td>$0.12\sigma$</td>
+ <td>$-1.62$ to $-0.67$</td>
+ <td>$-1.25$ to $-0.52$</td>
+ <td>$51$–$80\%$ absorbed</td>
+ <td>central $-1.08$ mm</td>
  </tr>
  <tr>
  <td>Model E velocity quadrature $\eta_{v_r}$ ($v_r \cos D$)</td>
@@ -812,11 +823,11 @@
  <td>$3.67\sigma$</td>
  </tr>
  <tr>
- <td>TEP forward-modelled screened force &amp; optical path (Steps 083, 085)</td>
+ <td>TEP forward-modelled screened force &amp; $\sigma=1$ optical path</td>
  <td>Earth–Moon (1 AU)</td>
- <td>$-1.43 \times 10^{-4}$ mm (optical)</td>
+ <td>$-2.86 \times 10^{-4}$ mm (optical)</td>
  <td>$\Delta_{\rm EM} = 2.0 \times 10^{-15}$ (force)</td>
- <td>$-1.10 \times 10^{-4}$ ($\eta_{\rm tb} = -1.10 \times 10^{-8}$)</td>
+ <td>$-2.20 \times 10^{-4}$ ($\eta_{\rm tb} = -2.20 \times 10^{-8}$)</td>
  <td>Screened null (matches Ke et al. EP bound)</td>
  <td>—</td>
  </tr>
@@ -832,12 +843,16 @@
  integrates orbital SRP), uncertainties are reported using
  $\sigma_{\rm final} = \sqrt{(3\sigma_{\rm formal})^2 + (0.50\text{ mm})^2}$ (their
  Eq. 39), and $\eta$ is scaled using $13.1$ m ($S = -2.943\times 10^{10}$ m; vs.
- $13.0$ m here). On the unprojected INPOP19a and DE430 archives ($K_{\rm eff} = 1$),
- forward time-domain subtraction of $\Delta r_{\rm SRP+th}(t)$ reduces the
- unconditioned static $\cos D$ amplitude into the $2.5\sigma$–$4.5\sigma$ range
- ($0.9\sigma$–$1.5\sigma$ under $3\times\sigma_{\rm formal}$) and absorbs $91.1\%$ of
- the Model E static isotropic intercept $\eta_0$ ($-3.30\text{ mm} \to -0.29\text{ mm}$,
- $0.31\sigma$), while leaving the SRP-orthogonal velocity-quadrature ($\eta_{v_r}$)
+ $13.0$ m here). On the published INPOP19a and DE430 archives, which are already
+ post-fit and therefore carry the production-fit absorption (so that the
+ self-consistent subtraction is $\kappa\,\Delta r_{\rm SRP+th}(t)$ with
+ $\kappa = K_{\rm eff} = 0.560$–$0.874$ rather than the full physical waveform),
+ forward time-domain subtraction absorbs $51$–$80\%$ of the Model E static
+ isotropic intercept $\eta_0$ ($67\%$ at the central $K_{\rm eff} = 0.740$;
+ $-3.30\text{ mm} \to -1.62$ to $-0.67\text{ mm}$, central $-1.08\text{ mm}$)
+ and reduces the unconditioned static $\cos D$ amplitude to $-3.50$ to $-2.56$ mm
+ (central $-2.96 \pm 0.89$ mm, $\sim 3.3\sigma$ combined), while leaving the
+ SRP-orthogonal velocity-quadrature ($\eta_{v_r}$)
  and dipole-orientation ($\eta_\theta$) modulations strictly invariant.
  </small>
  </p>
@@ -854,7 +869,7 @@
  that depend on each station's temporal sampling pattern. Controlled pooling with a common residual-channel amplitude and station-specific
  systematics yields $\eta_{\rm resid} = -4.32 \times 10^{-4}$ at $6.40\sigma$, with no evidence for
  station-specific deviations ($F = 1.19$, $p = 0.31$). The precision-weighted
- headline remains $\eta_{\rm resid} = -3.91 \times 10^{-4}$ ($6.94\sigma$).
+ headline remains $\eta_{\rm resid} = -3.50 \times 10^{-4}$ ($11.27\sigma$).
  Monte Carlo simulations of the Haleakala fluctuation (20,000 realizations)
  show Haleakala's positive deviation is a 2.0σ event under TEP
  (two-tailed $p = 0.039$; family-wise rate 4.2%, vs 8.0% under the GR
@@ -929,7 +944,7 @@ $0.27\sigma$, below the $3.0\sigma$ powered-detection threshold.
  the historically broad $\sim 9.5$ cm variance typical of 20th-century PMT
  noise floors, cosD-only regressions were partitioned by detector era.
  Within the mature Grasse-C-SPAD block (2009–2015),
- $\eta_{\rm resid} = -3.87 \times 10^{-4} \pm 1.63 \times 10^{-4}$ at
+ $\eta_{\rm resid} = -3.73 \times 10^{-4} \pm 1.63 \times 10^{-4}$ at
  $2.37\sigma$; the 2015–2019 Grasse block reaches
  $\eta_{\rm resid} = -2.81 \times 10^{-4} \pm 3.18 \times 10^{-5}$ at
  $8.83\sigma$. APO on the full sample validates the negative sign at
@@ -983,10 +998,10 @@ The clean-subset and toy Keplerian analyses address the two most serious residua
  to the input amplitude, and the recovered $\eta_{\rm resid}$ matches the input to
  within $0.0001\%$. The precision-weighted regression applies the same Keplerian basis to the
  cleaned INPOP19a residuals and recovers
- $\eta_{\rm resid} = -4.09 \times 10^{-4} \pm 6.58 \times 10^{-5}$ ($6.22\sigma$)
+ $\eta_{\rm resid} = -3.84 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($6.22\sigma$)
  after partialing $\{1,\cos M,\sin M\}$; the joint full model with
  Keplerian terms gives $\eta_{\rm resid} = -4.54 \times 10^{-4} \pm 6.65 \times
- 10^{-5}$ ($6.81\sigma$). The synthetic absorption and toy Keplerian analyses provide
+ 10^{-5}$ ($6.46\sigma$). The synthetic absorption and toy Keplerian analyses provide
  orbital orthogonality checks. A full INPOP or DE430 dynamical
  refit with $\eta_{\rm resid}$ free in the orbital integrator remains the definitive
  external confirmation.
@@ -1211,12 +1226,12 @@ The clean-subset and toy Keplerian analyses address the two most serious residua
  <p>
  <em>Directional specificity in the joint model.</em> As detailed in
  the analysis, a sky-scrambling Monte Carlo test on 100,000 uniform
- directions yields $p_F \approx 0.096$ for the Planck axis (Jeffreys
+ directions yields $p_F \approx 0.089$ for the Planck axis (Jeffreys
  interval about $[0.094, 0.097]$), while a composite specificity score
  across independent test geometries gives $Z = 1.45$ ($p = 0.074$).
  Independent $90^\circ$ rotations and the $180^\circ$ antipode rule out
  arbitrary directional alignment relative to that axis.
- Correlation-matched scrambling gives $p_F \approx 0.266$. Refined nulls
+ Correlation-matched scrambling gives $p_F \approx 0.268$. Refined nulls
  in the same step separate strands of the directional claim: synodic phase
  scrambling is rejected ($p_{F,{\rm eff}} = 6 \times 10^{-4}$),
  whereas uniform-direction, Gram–Schmidt-orthogonalized, and local
@@ -1306,7 +1321,7 @@ The clean-subset and toy Keplerian analyses address the two most serious residua
  The Observable Response Coefficient framework exhibits consistent environmental ordering
  across the TEP corpus: $\kappa_{\rm Cep} = (0.665 \pm 0.362) \times 10^6$ mag
  from Cepheid stellar dynamics (Paper 11) and $\kappa_{\rm MSP} \sim 10^6$–$10^7$ from globular
- cluster pulsars (Paper 10). The LLR residual-channel parameter $\eta_{\rm resid} \approx -3.91 \times 10^{-4}$
+ cluster pulsars (Paper 10). The LLR residual-channel parameter $\eta_{\rm resid} \approx -3.50 \times 10^{-4}$
  from the headline precision-weighted model serves as the Solar System observable response coefficient, exhibiting a substantially
  smaller magnitude consistent with the screening mechanism: Solar System environments
  experience stronger Temporal Shear suppression than galactic disks or globular clusters.
@@ -1358,14 +1373,14 @@ The clean-subset and toy Keplerian analyses address the two most serious residua
  OLS is not the headline estimator. Its sensitivity to early-generation
  heavy-tailed variance is well understood. While applying a formal Cook's
  Distance excision pipeline on the cosD-only design repairs the linear
- model ($\eta_{\rm resid} \approx -3.31 \times 10^{-4}$, $5.65\sigma$; Cook's-Distance excision), the headline inference does not depend on
+ model ($\eta_{\rm resid} \approx -3.07 \times 10^{-4}$, $5.25\sigma$; Cook's-Distance excision), the headline inference does not depend on
  row deletion: precision-weighted full-systematic regression
- gives $\eta_{\rm resid} = -3.91 \times 10^{-4}$ ($6.94\sigma$) on all
+ gives $\eta_{\rm resid} = -3.50 \times 10^{-4}$ ($11.27\sigma$) on all
  $N = 25{,}445$ cleaned shots. CosD-only precision weighting ($\eta_{\rm WLS} = -3.21 \times 10^{-4}$, $6.27\sigma$) and Student-t
 MCMC provide complementary robustness checks, together with
  hardware-controlled epoch partitions and the full-systematic Cook's
  leverage diagnostic on the unweighted row
- ($\eta_{\rm resid} = -3.87 \times 10^{-4} \pm 4.95 \times 10^{-5}$, $7.82\sigma$;
+ ($\eta_{\rm resid} = -3.73 \times 10^{-4} \pm 4.98 \times 10^{-5}$, $7.49\sigma$;
 bracketing the headline).
  </p>
 
@@ -1373,7 +1388,7 @@ bracketing the headline).
 
  <p>
  In their 1998 paper "Lunar laser ranging and the equivalence principle
- signal," Müller & Nordtvedt (1998; <em>Phys. Rev. D</em> 58, 062001) —
+ signal," Müller &amp; Nordtvedt (1998; <em>Phys. Rev. D</em> 58, 062001) —
  the latter being the originator of the Nordtvedt effect itself — noted
  a synodic residual pattern of characteristic size ~1 cm in 28 years of
  LLR data (1969–1997). Their analysis, using synodic phase bin-averaging
@@ -1396,7 +1411,7 @@ bracketing the headline).
  </p>
 
  <p>
- Müller & Nordtvedt (1998) lacked both the theoretical framework and the
+ Müller &amp; Nordtvedt (1998) lacked both the theoretical framework and the
  measurement precision required to characterize this residual. PMT-era
  electronics (pre-SPAD) imposed noise floors of ~10 cm RMS, making
  sub-cm signal extraction statistically challenging. No theoretical
@@ -1408,16 +1423,16 @@ bracketing the headline).
  <p>
  The modern extraction, using low-noise Grasse and APO epochs that achieve
  $\sim 2$–$3$ cm RMS precision, refines this historical observation. For the
- headline precision-weighted $\eta_{\rm resid} = -3.91 \times 10^{-4}$, TEP predicts
- $\delta r = 13|\eta_{\rm resid}| \approx 5.3$ mm; the cosD-only robustness check
- ($\eta_{\rm resid} = -3.17 \times 10^{-4}$) yields $\approx 4.7$ mm
- — both within the ~1 cm upper bound implied by Müller & Nordtvedt's
+ headline precision-weighted $\eta_{\rm resid} = -3.50 \times 10^{-4}$, TEP predicts
+ $\delta r = 13|\eta_{\rm resid}| \approx 4.55$ mm; the cosD-only robustness check
+ ($\eta_{\rm resid} = -2.84 \times 10^{-4}$) yields $\approx 3.69$ mm
+ — both within the ~1 cm upper bound implied by Müller &amp; Nordtvedt's
  residual given the heavy-tailed PMT-era noise floors that dominated the
  1969–1997 dataset.
  </p>
 
  <p>
- The historical continuity is that what Müller & Nordtvedt documented as
+ The historical continuity is that what Müller &amp; Nordtvedt documented as
  an unexplained "modeling inadequacy" in 1998 is now recoverable as a
  coherent physical signal with consistent functional form and phase
  dependence — consistent with TEP predictions. This contextualizes the
@@ -1428,7 +1443,7 @@ bracketing the headline).
  <h4>5.9.1 Additional Historical Anomalies: Dust, Thermal, and Full-Moon Deficits</h4>
 
  <p>
- Beyond the Müller & Nordtvedt (1998) synodic residual, several other
+ Beyond the Müller &amp; Nordtvedt (1998) synodic residual, several other
  well-documented LLR anomalies exhibit phase-dependent structure
  consistent with TEP predictions. Murphy et al. 2010, 2014 and Sabhlok
  et al. 2024 documented severe additional signal loss near full moon
@@ -1505,7 +1520,7 @@ bracketing the headline).
  dataset, the signal strengthens to
  $\eta_{\rm resid} = -4.79 \times 10^{-4}$ ($6.81\sigma$), demonstrating that the signal persists and strengthens with proper systematic
  control. The aggregate full-model signal strengthens from
- $5.25\sigma$ ($\cos D$-only) to $6.17\sigma$ (full model) —
+ $4.68\sigma$ ($\cos D$-only) to $5.75\sigma$ (full model) —
  the signature of a genuine signal being diluted by unmodelled
  systematic aliases, not of a systematic artifact.
  </p>
@@ -1563,7 +1578,7 @@ bracketing the headline).
 
  <p>
  Absence of Dynamic-Coupling Frameworks: No historical paper explored TEP-suppressed
- scalar-tensor theories (Khoury & Weltman 2004 postdates most LLR
+ scalar-tensor theories (Khoury &amp; Weltman 2004 postdates most LLR
  infrastructure). The 1998 finding was abandoned because it lacked
  interpretational context within GR or standard PPN frameworks. TEP
  Contribution: First application of Temporal Shear screening ($\rho_T
@@ -1673,7 +1688,7 @@ bracketing the headline).
  <tr>
  <td>1998 ~1 cm residual</td>
  <td>Unexplained ($3.4\sigma$)</td>
- <td>Empirical residual-channel refinement ($-5.08\pm0.73$ mm, $6.94\sigma$; screened solar metric/force channels at $-1.1\times10^{-8}$ and $2.0\times10^{-15}$, unscreened ceiling $-4.85$ mm excluded by Cassini)</td>
+ <td>Empirical residual-channel refinement ($-4.55\pm0.40$ mm, $11.27\sigma$; screened solar metric/force channels at $-2.2\times10^{-8}$ and $2.0\times10^{-15}$, unscreened ceiling $-9.70$ mm excluded by Cassini)</td>
  </tr>
  <tr>
  <td>Full-moon deficit</td>
@@ -1683,8 +1698,8 @@ bracketing the headline).
  </table>
 
  <p>
- The headline precision-weighted extraction at $6.94\sigma$, together with
- secondary Pearson ($4.92\sigma$) and cosD-only OLS ($5.25\sigma$)
+ The headline precision-weighted extraction at $11.27\sigma$, together with
+ secondary Pearson ($4.92\sigma$) and cosD-only OLS ($4.68\sigma$)
  diagnostics, its heliocentric scaling and spectral orthogonality
  properties, motivates a unified TEP reading of these historical
  anomalies. The sections that follow are not additional signal claims.
@@ -1694,7 +1709,7 @@ bracketing the headline).
 
  <p>
  A particularly robust challenge to standard lunar ephemerides is the
- unexplained secular increase in orbital eccentricity. Williams & Boggs
+ unexplained secular increase in orbital eccentricity. Williams &amp; Boggs
  (2009) reported a residual rate of $(1.2 \pm 0.15) \times 10^{-11}
  \text{ yr}^{-1}$ after accounting for known tidal dissipation in the
  Earth and Moon. Standard geophysical models, which rely on the tidal
@@ -1901,7 +1916,7 @@ bracketing the headline).
 
  <ol>
  <li>
- The Orbital Channel: The residual-channel parameter $\eta_{\rm resid} \approx -3.9 \times 10^{-4}$ from the headline precision-weighted model ($6.94\sigma$), with unweighted OLS and leverage-excised checks at $6.17\sigma$ and $7.82\sigma$.
+ The Orbital Channel: The residual-channel parameter $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$ from the headline precision-weighted model ($11.27\sigma$), with unweighted OLS and leverage-excised checks at $5.75\sigma$ and $7.49\sigma$.
  </li>
  <li>
  The Galactic Channel: Preliminary Observable Response Coefficients $\kappa_{\rm Cep} \sim 10^6$ mag (Cepheids, Paper 11) and $\kappa_{\rm MSP} \sim 10^6$–$10^7$ (pulsars, Paper 10) from related work in the same framework reflect the unscreened regime response.
@@ -1925,17 +1940,64 @@ bracketing the headline).
  Bayesian model comparison on the synodic-only channel is documented but
  not elevated above the frequentist hierarchy. The Bayesian MCMC analysis tabulates
  Savage–Dickey ratios under four uniform $\eta_{\rm resid}$ priors and four KDE
- bandwidths (Table 4.18.1); the reference-prior Scott estimate is
+ bandwidths (Table 4.21.1); the reference-prior Scott estimate is
  $\mathcal{B}_{\rm SD} \sim 10^{5}$, but the same posterior spans
  $0.12$–$2.9 \times 10^{5}$ in $\mathcal{B}_{\rm SD}$ depending on
- bandwidth alone. The wild cluster bootstrap supplies bandwidth-free cross-checks:
- grid quadrature ${\rm BF}_{10} \approx 70$ and corrected Laplace
- $\approx 94$, versus BIC $\approx 71$. Bridge sampling is unstable for
- this nested model ($M_0 \subset M_1$), producing ${\rm BF}_{10} \approx 263468$ ($\approx 2.6 \times 10^{5}$); the Savage–Dickey ratio in Step 016 is the
+ bandwidth alone. Bandwidth-free synodic cross-checks on the same uniform priors give
+ grid quadrature ${\rm BF}_{10} \approx 39.4$ and corrected Laplace
+ $\approx 52.9$, versus BIC $\approx 39.9$. Bridge sampling is unstable for
+ this nested model ($M_0 \subset M_1$), producing ${\rm BF}_{10} \approx 115188$ ($\approx 1.2 \times 10^{5}$); the Savage–Dickey ratio in Step 016 is the
  recommended bridge estimator. The stable Bayesian statements are $P(\eta_{\rm resid} &lt; 0 \mid
  {\rm data}) = 1$ and these moderate grid/Laplace factors; the headline signal statistic remains the precision-weighted
- estimand at $6.94\sigma$ (cluster-robust $6.78\sigma$), with the linearized post-fit extraction integrator extraction as the
+ estimand at $11.27\sigma$ (station-clustered coefficient-to-SE ratio $14.25\sigma$), with the linearized post-fit extraction integrator extraction as the
  pre-registered dynamical cross-check.
+ </p>
+
+ <p>
+ <em>Integrated-template extraction and injection/recovery validation (Steps 56b and 079b).</em>
+ Step 56b (<code>step_056b_integrated_dynamical_eta_refit.py</code>) computes the
+ $\eta$-response template numerically: the restricted Sun–Earth–Moon geocentric problem is integrated
+ from de421 initial conditions at $\eta=0$ and $\eta=1$ under identical numerics (DOP853,
+ $\mathrm{rtol}=10^{-11}$), and the 6-parameter homogeneous initial-state transient $(\delta\mathbf{r}_0, \delta\mathbf{v}_0)$ —
+ which in a production ephemeris fit is absorbed by the initial-state adjustment — is projected out
+ via the numerical state-transition matrix $\Phi(t, t_0)$ on each four-year block to isolate the
+ steady-state forced Nordtvedt particular response. This is a common prescribed DE421-geometry response
+ template, not a physical INPOP or DE430 production-ephemeris refit: solar and planetary states, lunar
+ mass parameters, station coordinates, and the production empirical parameter set are not re-estimated.
+ Across the 11 de421-anchored four-year blocks,
+ the demodulated particular response $s_\eta(t) = A(t)\cos(D - \phi(t))$ recovers a mean synodic
+ amplitude of $12.95 \pm 0.02\text{ m}$ per unit $\eta$, reproducing the canonical $12.9\text{–}13\text{ m}$
+ Nordtvedt scaling with a correlation of $0.992$ against $\cos D$ across the residual epochs.
+ </p>
+
+ <p>
+ Fitting this integrated particular template in place of $A\cos D$ on the full archives gives
+ $\eta_{\rm int} = -4.80 \pm 0.66 \times 10^{-4}$ ($7.28\sigma$;
+ linearized: $-4.73 \pm 0.68 \times 10^{-4}$) for INPOP19a and
+ $\eta_{\rm int} = -7.59 \pm 1.17 \times 10^{-4}$ ($6.51\sigma$;
+ linearized: $-5.89 \pm 1.19 \times 10^{-4}$) for DE430. The integrated template reduces the residual
+ RSS on both archives (by $0.015\%$ and $0.389\%$, respectively). The arithmetic is now generated inside
+ the locked output rather than transcribed: the nominal zero-covariance difference is
+ $\Delta\eta_{\rm int} = 2.79 \pm 1.34 \times 10^{-4}$ ($2.08\sigma$) on the full archives. Because the
+ two ephemeris products are fitted to overlapping normal-point archives, that sigma is a template-comparison
+ diagnostic, not independent replication. Restricting INPOP19a to the exact DE430 time span gives
+ $\eta_{\rm int} = -2.42 \pm 0.39 \times 10^{-4}$ ($6.24\sigma$) versus the DE430 value above, so the
+ matched-window difference is $5.17 \pm 1.23 \times 10^{-4}$ ($4.21\sigma$). The robust inference is therefore
+ sign consistency, not amplitude equality. Step 081 independently shows that residual-channel amplitude varies
+ by a factor of about $1.6$ across stations within INPOP19a itself and by about $40\%$ under precision weighting,
+ so the differently composed DE430 product cannot be interpreted as a like-for-like physical ephemeris correction.
+ </p>
+
+ <p>
+ The local dynamical validation is instead the Step 079b injection/recovery experiment. A known lunar-range
+ Nordtvedt perturbation generated by the same restricted dynamics is injected at the real INPOP19a epochs,
+ absorbed by a weighted multi-arc six-parameter initial-state fit, and re-extracted with the production nuisance
+ basis. All controls pass: forced amplitude $12.946 \pm 0.025\text{ m}$ per unit $\eta$, null injection
+ $0.33\sigma$, template–$\cos D$ correlation $0.993$, and linear response over $\eta_{\rm inj}=0.25$–$2.0$.
+ The recovered transfer fraction is $F = 0.899 \pm 0.002$, demonstrating order-unity survival of the physical
+ coupling after state-fit absorption in the restricted model. Mass-parameter and empirical-parameter absorption,
+ full observatory-to-reflector range geometry, and source-level INPOP/DE430 integrator refits remain outside
+ this local closure test.
  </p>
 
  <h3>5.20 Synthesis with Coordinated Lunar Time (LTC)</h3>
@@ -1969,6 +2031,58 @@ bracketing the headline).
  clock comparisons—can test whether small periodic or non-exact residual timing
  departures ($\delta u_{\rm TEP}$, $H_{\rm resid} \neq 0$) exist beyond the
  standard $+58.7\text{ }\mu\text{s/day}$ GR baseline.
+ </p>
+
+ <p>
+ <em>Blue Ghost Mission 1 multi-payload synthesis in Mare Crisium (Step 093).</em>
+ The first operational realization of this cislunar metrological and geophysical testbed was
+ delivered by Firefly Aerospace's Blue Ghost Mission 1 (BGM1), which landed in Mare Crisium
+ ($18.5623^\circ\text{N}, 61.8103^\circ\text{E}$, $r = 1{,}733.750\text{ km}$, outside the
+ Procellarum KREEP Terrane) on 2 March 2025 and operated through lunar sunset on 16 March 2025.
+ Step 093 (<code>results/outputs/step_093_blue_ghost_mission1_audit.json</code>) synthesizes the
+ public mission archives and 2025–2026 analyses across the three TEP-relevant BGM1 payloads:
+ (i) the NASA/ASI Lunar GNSS Receiver Experiment (LuGRE; Parker, Dovis et al. 2025, 2026;
+ <code>data/lunar/lugre_bgm1_optable.csv</code> and
+ <code>data/lunar/lugre_bgm1_clock_telemetry_summary.csv</code>) acquired $352{,}105$ valid $1\text{ Hz}$
+ real-time clock-telemetry epochs across 21 operations from $15.03\,R_\oplus$ (commissioning) and
+ $29.91\text{–}52.92\,R_\oplus$ (cislunar transit) to $56.44\text{–}62.18\,R_\oplus$ (low lunar orbit)
+ and $55.85\text{–}62.45\,R_\oplus$ on the lunar surface ($318{,}775$ surface epochs with $1\text{ s}$
+ VCTCXO fractional frequency stability $\sigma_y(1\text{ s}) = 7.77\times 10^{-11}\text{–}1.27\times 10^{-10}$).
+ Across seven surface operations ($400{,}821$ GPS L5 and Galileo E5a satellite observations;
+ Han, Park &amp; Rhee 2026), receiver elevation angles are compressed to $24.2^\circ\text{–}31.5^\circ$
+ whereas satellite nadir angles span $\theta_{\rm nad} \in [12.1^\circ,\,66.6^\circ]$; the empirical
+ nadir-angle noise exponential ($s_\theta = 1.2^\circ$ around $\theta_{\rm ref} = 11^\circ$) maps
+ onto Earth-limb ray paths ($r_{\min} = r_{\rm sat}\sin\theta_{\rm nad}$; for $\theta_{\rm nad} \lesssim 13^\circ$
+ the rays are occulted by the Earth surface, at $13^\circ$-$18^\circ$ they become low-altitude
+ grazing rays with $h_{\rm tan} \lesssim 1{,}800\text{ km}$, and above $18^\circ$ they pass through the
+ plasmasphere) where $263$ dispersive ionospheric/plasmaspheric occultation arcs ($219$ on the lunar surface across
+ $h_{\rm tan} \in [0,\,18{,}000]\text{ km}$; Fiorina et al. 2026) dominate code-phase variance.
+ Combining satellite nadir angle with $C/N_0$ reduces the surface receiver clock-bias RMSE to
+ $5.78\text{ m}$ ($19.28\text{ ns}$) pooled and $1.06\text{ m}$ ($3.54\text{ ns}$) on pass
+ <code>OP78_1</code> (with a $\sim 2.5\text{ m}$ GPS–Galileo inter-system offset) — sufficient to
+ track the $+58.7\text{ }\mu\text{s/day}$ ($+17.6\text{ km/day}$) relativistic drift, while
+ establishing that resolving the $-9.70\text{ mm}\cos D$ ($32.4\text{ ps}$) synodic clock-frame
+ ceiling or the $1{,}080\text{–}1{,}330\text{ km}$ lunar correlation length $L_c(\text{Moon})$ requires a
+ $\sim 200\times$ precision improvement via carrier-phase integer ambiguity resolution paired with
+ atomic/optical clocks across multi-node Artemis and Moonlight receivers;
+ (ii) the Lunar Magnetotelluric Sounder (LMS; Grimm et al. 2026; Johnson et al. 2026; Stillman et al.
+ 2026) referenced to ARTEMIS THEMIS-B demonstrates that the mantle electrical conductivity profile
+ beneath non-PKT Mare Crisium agrees with the re-inverted Apollo 12 profile inside the PKT across an
+ $86.45^\circ$ ($2{,}621.4\text{ km}$ arc, $2{,}379.7\text{ km}$ chord) selenocentric baseline down to
+ the $500\text{–}600\text{ km}$ single-lunar-day induction horizon ($\Delta T &lt; 230\text{ K}$ at
+ $1\sigma$ at $200\text{ km}$ depth), refuting localized PKT-only upper-mantle thermal-plume models
+ while terminating $32.5\text{ km}$ above the $[632.5,\,871.4]\text{ km}$ $1\sigma$ $R_T$ window and
+ $109\text{–}120\text{ km}$ above the reduced Picard $708.7\text{–}720.3\text{ km}$ comparison centroid. The two-branch centroid at $405.7$ km depth lies within the sounding range, although conductivity and scalar gradients are different quantities.
+ (iii) the Next Generation Lunar Retroreflector (NGLR-1; Currie et al. 2025, 2026) at
+ $61.807^\circ\text{E}, 18.560^\circ\text{N}$ replaces the multi-corner Apollo arrays with a single
+ solid cube-corner retroreflector, demonstrating a $17\times$ reduction in pulse dispersion
+ ($&lt;24\text{ ps}$, Wettzell normal-point precision $0.79\text{–}1.14\text{ mm}$ across $3{,}385$
+ initial range measurements and $55$ normal points at Grasse, Wettzell, and APOLLO), extending the
+ active LLR network $+30.88^\circ$ eastward beyond Lunokhod 2 ($+46.8\%$ increase in total
+ longitudinal span from $65.93^\circ$ to $96.82^\circ$), and eliminating the multi-corner libration
+ and array-thermal phase skew ($1.8\text{–}2.5\text{ mm}\cos D$; Steps 064-SRP and 081) while
+ providing a single-normal-point SNR of $4.0\text{–}5.8$ on the $-4.55\text{ mm}\cos D$ synodic
+ residual channel.
  </p>
 
  <h3>5.21 Causal Safety and the GW170817 Constraint</h3>
@@ -2043,7 +2157,7 @@ bracketing the headline).
  <td>LLR (This Work)</td>
  <td>Synodic Nordtvedt Modulation</td>
  <td>$\eta_{\rm resid} \approx -4 \times 10^{-4}$ (Solar System screened regime)</td>
- <td>$6.17\sigma$ (full-systematic primary)</td>
+ <td>$5.75\sigma$ (full-systematic primary)</td>
  </tr>
  <tr>
  <td>Cepheids (Paper 11)</td>
@@ -2101,7 +2215,7 @@ bracketing the headline).
  are scaled upward by $\max(1.0, R_B)$; when $R_B &lt; 1$, no downward
  rescaling is applied. For the headline precision-weighted model,
  $\chi^2_{\rm red} = 0.0038$ and $R_B = 0.062$, so the headline
- $6.94\sigma$ detection is not Birge-inflated. The conservative
+ $11.27\sigma$ detection is not Birge-inflated. The conservative
  over-dispersion policy remains available for regressions with
  $R_B > 1$.
  </p>
@@ -2115,6 +2229,6 @@ bracketing the headline).
  headline is not inflated by too-small errors. Station-block bootstrap
  and LOSO conformal intervals on the headline $\eta_{\rm resid}$ encode
  five-station sampling; the LOSO conformal 95% band
- $[-7.3, -0.05] \times 10^{-4}$ remains strictly negative.
+ $[-6.58, -0.42] \times 10^{-4}$ remains strictly negative.
  </p>
 </div>

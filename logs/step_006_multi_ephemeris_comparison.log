@@ -1,25 +1,25 @@
-[19:23:50] ═══ Starting Multi-Ephemeris Comparison...
-[19:23:50]     Sigma Outlier Detection: median=-0.000, MAD=0.027, sigma=0.040
-[19:23:50]       Threshold=0.239 (6.0σ), Count=762
-[19:23:50]     Linear Regression Complete (N=25445, DOF=25443):
-[19:23:50]       RSS=9.665854e+01, MSE=3.799023e-03, χ²_red=0.004
-[19:23:50]       Birge Ratio = 0.062 (Scaling factor applied: 1.000)
-[19:23:50]       Condition Number κ(R) = 2.11e+00
-[19:23:50]       Final η = -3.17726664e-04 ± 6.05193844e-05
-[19:23:50]       Ephemeris INPOP19a summary:
-[19:23:50]         η   = -3.1773e-04 ± 6.0519e-05
-[19:23:50]         SNR = 5.25σ
-[19:23:50]         N   = 26207 (used=25445, outliers_removed=762)
-[19:23:50]     Sigma Outlier Detection: median=0.022, MAD=0.033, sigma=0.050
-[19:23:50]       Threshold=0.297 (6.0σ), Count=37
-[19:23:50]     Linear Regression Complete (N=4560, DOF=4558):
-[19:23:50]       RSS=1.416414e+01, MSE=3.107534e-03, χ²_red=0.003
-[19:23:50]       Birge Ratio = 0.056 (Scaling factor applied: 1.000)
-[19:23:50]       Condition Number κ(R) = 1.87e+00
-[19:23:50]       Final η = -7.04120485e-04 ± 1.18236800e-04
-[19:23:50]       Ephemeris DE430 summary:
-[19:23:50]         η   = -7.0412e-04 ± 1.1824e-04
-[19:23:50]         SNR = 5.96σ
-[19:23:50]         N   = 4597 (used=4560, outliers_removed=37)
-[19:23:50] Results saved to results/outputs/step_006_multi_ephemeris_comparison.json
-[19:23:50] ✓   Multi-Ephemeris Comparison Complete.
+[12:55:31] ═══ Starting Multi-Ephemeris Comparison...
+[12:55:31]     Sigma Outlier Detection: median=-0.000, MAD=0.027, sigma=0.040
+[12:55:31]       Threshold=0.239 (6.0σ), Count=762
+[12:55:31]     Linear Regression Complete (N=25445, DOF=25443):
+[12:55:31]       RSS=9.667990e+01, MSE=3.799863e-03, χ²_red=0.004
+[12:55:31]       Birge Ratio = 0.062 (Scaling factor applied: 1.000)
+[12:55:31]       Condition Number κ(R) = 2.11e+00
+[12:55:31]       Final η = -2.83916259e-04 ± 6.06219312e-05
+[12:55:31]       Ephemeris INPOP19a summary:
+[12:55:31]         η   = -2.8392e-04 ± 6.0622e-05
+[12:55:31]         SNR = 4.68σ
+[12:55:31]         N   = 26207 (used=25445, outliers_removed=762)
+[12:55:31]     Sigma Outlier Detection: median=0.022, MAD=0.033, sigma=0.050
+[12:55:31]       Threshold=0.297 (6.0σ), Count=37
+[12:55:31]     Linear Regression Complete (N=4560, DOF=4558):
+[12:55:31]       RSS=1.410749e+01, MSE=3.095106e-03, χ²_red=0.003
+[12:55:31]       Birge Ratio = 0.056 (Scaling factor applied: 1.000)
+[12:55:31]       Condition Number κ(R) = 1.88e+00
+[12:55:31]       Final η = -8.65229766e-04 ± 1.17842532e-04
+[12:55:31]       Ephemeris DE430 summary:
+[12:55:31]         η   = -8.6523e-04 ± 1.1784e-04
+[12:55:31]         SNR = 7.34σ
+[12:55:31]         N   = 4597 (used=4560, outliers_removed=37)
+[12:55:31] Results saved to results/outputs/step_006_multi_ephemeris_comparison.json
+[12:55:31] ✓   Multi-Ephemeris Comparison Complete.

@@ -7,18 +7,18 @@
         predicted sign and high-significance persistence under full-systematic
         control. The primary headline estimand is precision-weighted
         full-systematic regression on the cleaned sample ($N = 25{,}445$):
-        $\eta_{\rm resid} = -3.91 \times 10^{-4} \pm 5.63 \times 10^{-5}$ ($6.94\sigma$).
+        $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$ ($11.27\sigma$).
         Because only $G=5$ stations contribute, the co-primary uncertainty
         companion is a wild cluster bootstrap with Webb 6-point weights on the
         unweighted full-systematic OLS design, giving a $95\%$ percentile
-        interval $[-5.37, -2.73] \times 10^{-4}$ ($|t|=5.56$, $5.56\sigma$ nominal; wild cluster bootstrap).
+        interval $[-4.71, -2.90] \times 10^{-4}$ ($|t|=7.33$, $7.33\sigma$; wild cluster bootstrap with exact enumeration of all 7776 Webb-weight combinations). The exact fixed-design hardware-weighted wild bootstrap gives $[-3.88, -3.12] \times 10^{-4}$.
         The unweighted full-systematic OLS, reported as a sensitivity upper
-        bound, gives $\eta_{\rm resid} = -4.06 \times 10^{-4} \pm 6.58 \times 10^{-5}$
-        ($6.17\sigma$; $6.52\sigma$ cluster-robust for comparison).
-        Cook's-Distance excision ($N = 23{,}837$) yields a consistent
-        $\eta_{\rm resid} = -3.87 \times 10^{-4} \pm 4.95 \times 10^{-5}$ ($7.82\sigma$;
-        $8.65\sigma$ cluster-robust). The signal strengthens from $5.25\sigma$
-        (cosD-only) to $6.17\sigma$ (full unweighted OLS) and $6.94\sigma$
+        bound, gives $\eta_{\rm resid} = -3.81 \times 10^{-4} \pm 6.62 \times 10^{-5}$
+        ($5.75\sigma$; $6.56\sigma$ cluster-robust for comparison).
+        Cook's-Distance excision ($N = 23{,}833$) yields a consistent
+        $\eta_{\rm resid} = -3.73 \times 10^{-4} \pm 4.98 \times 10^{-5}$ ($7.49\sigma$;
+        $8.27\sigma$ cluster-robust). The signal strengthens from $4.68\sigma$
+        (cosD-only) to $5.75\sigma$ (full unweighted OLS) and $11.27\sigma$
         (precision-weighted). Section 4.1 consolidates the independent synodic
         spine; subsequent sections develop station pooling, systematics, and
         orthogonality without re-opening the headline claim.
@@ -33,36 +33,37 @@
         refits with $\eta_{\rm resid}$ free, together with independent range-level reductions
         on archived CRD normal points, are required to reproduce or refute the
         synodic amplitude extracted here. The linearized post-fit extraction on published INPOP19a and DE430 archives recovers the same negative $\eta_{\rm resid}$
-        ($6.17\sigma$ and $5.04\sigma$), but the 82-parameter ephemeris-like
+        ($5.75\sigma$ and $5.04\sigma$), but the 82-parameter ephemeris-like
         proxy and toy Keplerian bases are
         linear stress tests, not symplectic N-body integrators. Only a
         source-level numerical refit with dynamic $\eta_{\rm resid}$ inside the IMCCE or JPL
         integrator can definitively close the absorption loop; collaboration with IMCCE and JPL is invited
-        to perform such a refit. On the theoretical side, Step 083 evaluates
+        to perform such a refit. On the theoretical side, evaluating
         both Cassini and LLR on the single solved two-branch solar profile
-        $(k/\sqrt{2})q y^2+q^2 y^3=1$ ($k=16.03$): the profile that passes Cassini
-        ($y_{\rm tb}(1.6\,R_\odot)=2.16\times10^{-8}$, $\gamma_{\rm PPN}-1=-4.32\times10^{-8}$)
+        $(k/\sqrt{2})q y^2+q^2 y^3=1$ ($k=16.03$) under canonical $\sigma=1$ Causal Area Reciprocity shows that the profile passing Cassini
+        ($y_{\rm tb}(1.6\,R_\odot)=2.16\times10^{-8}$, linear $\gamma_{\rm PPN}-1\equiv 0$ at $B_{\rm eff}=0$ and $\delta\gamma_{\rm disf}=+4.62\times10^{-8}$ at natural $B_0=+1$)
         screens the solar scalar gradient at $1\text{ AU}$ by
         $y_{\rm tb}(1\text{ AU})=1.47\times10^{-5}$, suppressing the direct two-way
         scalar optical delay across the Earth&ndash;Moon baseline to
-        $\delta u_\odot^{\rm tb}=7.43\times10^{-16}\cos D$ ($\delta r_{\rm path}^{\rm tb}=-1.43\times10^{-4}$ mm,
-        $\eta_{\rm tb}=-1.10\times10^{-8}$), consistent with direct-fit LLR bounds, whereas an
-        unscreened solar scalar field would give $\gamma_{\rm PPN}-1=-2/3$ at Cassini. Because
-        at a fixed cosmic epoch inside the screened Solar System ($A_{\rm sp}(t_0)=1$) TEP's spatial 3-metric $\tilde\gamma_{ij}=\gamma_{ij}=(1-2\Phi_N/c^2)\delta_{ij}$ is
-        identical to GR's, the Newtonian solar tidal differential
+        $\delta u_\odot^{\rm tb}=7.43\times10^{-16}\cos D$ ($\delta r_{\rm path}^{\rm tb}=-2.86\times10^{-4}$ mm,
+        $\eta_{\rm tb}=-2.20\times10^{-8}$), consistent with direct-fit LLR bounds. Because
+        at a fixed cosmic epoch inside the screened Solar System ($A_{\rm sp}(t_0)=1$) TEP's spatial 3-metric $\tilde\gamma_{ij}=A_{\rm loc}^{-2}(u_{\rm grav})\gamma_{ij}$ matches
+        GR's $\gamma_{ij}=(1-2\Phi_N/c^2)\delta_{ij}$ to $O(10^{-15})$, the Newtonian solar tidal differential
         $\Delta\Phi_{N,\odot}/c^2=2.536\times10^{-11}\cos D$ cancels in the BCRS$\to$GCRS reduction
-        identically to GR; the $-\tfrac12 L\,\delta\phi_{\rm eff}\cos D=-4.85$ mm $\cos D$ scale
-        ($\eta_{\rm ceiling}=-3.73\times10^{-4}$ at $T_{\rm Moon}=0.99685$) is therefore an
+        identically to GR; the $-L\,\delta\phi_{\rm eff}\cos D=-9.70$ mm $\cos D$ scale
+        ($\eta_{\rm ceiling}=-7.46\times10^{-4}$ on $\sigma=1$, or $-4.85$ mm, $\eta_{\rm ceiling}=-3.73\times10^{-4}$ on the $\sigma=0$ half-path comparator at $T_{\rm Moon}=0.99685$) is therefore an
         unscreened reference ceiling rather than a derived TEP coordinate residual, and the
-        measured $\eta_{\rm resid}=-(3.91\pm0.56)\times10^{-4}$ ($-5.08\pm0.73$ mm) stands as an
+        measured $\eta_{\rm resid}=-(3.50\pm0.31)\times10^{-4}$ ($-4.55\pm0.40$ mm) stands as an
         empirical residual-channel detection awaiting a source-level integrator refit. As
         demonstrated in Steps 064-SRP and 081 (Sections 4.33.2 and 5.4.1), forward time-domain
         subtraction of the $-3.00 \pm 0.50$ mm orbital solar-radiation-pressure and retroreflector-thermal
         waveform omitted from the dynamical integrators of INPOP and DE430 (Viswanathan 2017;
-        Ke et al. 2026) absorbs $91.1\%$ of the isotropic static $\cos D$ intercept in the joint
-        kinematic-dipole Model E ($C_{1,0}: -3.30 \pm 0.79\text{ mm} \to -0.29 \pm 0.94\text{ mm}$,
-        $0.31\sigma$ — reconciling the static equivalence-principle null of Ke et al. 2026 with
-        TEP's screened force and optical-path predictions), while leaving the SRP-orthogonal
+        Ke et al. 2026), scaled by the post-fit absorption factor $\kappa = K_{\rm eff} = 0.560$–$0.874$,
+        absorbs $51$–$80\%$ of the isotropic static $\cos D$ intercept in the joint
+        kinematic-dipole Model E ($67\%$ at the central $K_{\rm eff} = 0.740$;
+        $C_{1,0}: -3.30 \pm 0.79\text{ mm} \to -1.62$ to $-0.67\text{ mm}$, central $-1.08\text{ mm}$
+        — bounding the static channel consistently with the equivalence-principle null of Ke et al. 2026
+        and TEP's screened force and optical-path predictions), while leaving the SRP-orthogonal
         heliocentric radial-velocity quadrature ($\eta_{v_r}$, $t = +6.50$), fixed-sky dipole
         orientation ($\eta_\theta$, $t = -11.02$; aligned-versus-antialigned split $9.19\sigma$),
         and $D \pm l'$ sideband power fraction ($33\%$ observed vs. $0.056\%$ for $1/r_\odot^2$ SRP)
@@ -74,7 +75,7 @@
         dipole axis is used as the operational predictor
         ($\eta_\theta = -9.76 \times 10^{-4}$, $t = -11.03$), while heliocentric
         distance remains non-significant ($p = 0.171$). Uniform sky-scramble and
-        Gram–Schmidt direction nulls remain marginal ($p_F \approx 0.096$,
+        Gram–Schmidt direction nulls remain marginal ($p_F \approx 0.089$,
         $p_{F,{\rm eff}} \approx 0.09$; composite specificity $Z = 1.45$,
         $p = 0.074$); galactic north shares a nearly
         collinear subspace ($r = 0.984$) rather than resolving a second
@@ -87,7 +88,7 @@
         Station pooling with proper systematic control supports a common
         negative signal: a mixed model with station-specific systematics yields
         $\eta_{\rm resid} = -4.32 \times 10^{-4} \pm 6.76 \times 10^{-5}$ ($6.40\sigma$;
-        $F(4, 25,410) = 1.19$, $p = 0.31$). Full-model AR(1) GLS ($4.58\sigma$)
+        $F(4, 25,410) = 1.19$, $p = 0.31$). Full-model AR(1) GLS ($4.36\sigma$)
         remains consistent with the primary result after temporal
         autocorrelation is addressed. Frequency-domain orthogonality tests
         indicate why the residual channel is structurally favored for this TEP
@@ -123,13 +124,18 @@
     </p>
 
     <p>
-        DE430 (short baseline, outlier sensitivity) is an independent
-        cross-ephemeris strand that replicates the sign but not the
-        amplitude ($2.77\sigma$ matched-window discrepancy), so it is
-        evidence of the residual-channel direction, not of the
-        amplitude's ephemeris independence. The Planck-axis joint layer is corroborative
+        DE430 (short baseline, outlier sensitivity) is a cross-ephemeris
+        sign-consistency strand under both the static $\cos D$ template and Step 056b's
+        numerically integrated Nordtvedt response template. The hash-locked full-archive
+        integrated extraction gives $\eta_{\rm int} = -7.59 \pm 1.17 \times 10^{-4}$
+        ($6.51\sigma$) for DE430 and $\eta_{\rm int} = -4.80 \pm 0.66 \times 10^{-4}$
+        ($7.28\sigma$) for INPOP19a. Their nominal difference is $2.08\sigma$ on unlike
+        baselines and $4.21\sigma$ on the exact DE430 window, so amplitude equality is not
+        claimed; the invariant result is negative sign consistency, while Step 079b
+        injection/recovery shows order-unity survival of a known lunar-range perturbation
+        after restricted-model state-fit absorption. The Planck-axis joint layer is corroborative
         fixed-sky structure whose uniform sky-scramble specificity is
-        $p_F \approx 0.096$ (100,000 draws) and whose axis is not uniquely identified against
+        $p_F \approx 0.089$ (100,000 draws) and whose axis is not uniquely identified against
         galactic north (Section 4.25.2). Neither reopens the headline pooled
         estimand when read in the order of Section 4.
     </p>
@@ -137,7 +143,7 @@
     <h3>6.2 Interpretative Framework</h3>
 
     <p>
-        The extracted limit of $\eta_{\rm resid} \approx -4.06 \times 10^{-4}$ resolves the
+        The extracted limit of $\eta_{\rm resid} \approx -3.81 \times 10^{-4}$ resolves the
         theoretical suppression ambiguity in TEP. The negative sign supports the
         interpretation that gravitational potential scaling (Temporal Shear
         suppression $\propto \Phi/c^2$) dominates over soliton-radius scaling in
@@ -166,7 +172,7 @@
     </p>
 
     <p>
-        The canonical screening operator (Paper 0 v0.16, Appendix E R11) resolves
+        The canonical screening operator (Paper 0 v0.19, Appendix E R11) resolves
         which TEP sector can carry this residual: pairwise shear suppression in
         the Earth–Moon system reaches $\sim 10^{-14}$, so a dynamical
         differential-fall anomaly is excluded at levels far below the measured
@@ -189,8 +195,8 @@
         Extended systematic sensitivity tests leave the synodic coefficient intact under
         adversarial PCA on an 82-term basis ($\eta_{\rm resid} = -2.93 \times 10^{-4}$,
         $2.95\sigma$ with 20 residual-ranked components) and under blind 5-fold
-        calendar-year cross-validation ($\eta_{\rm resid} = -3.68 \times 10^{-4}$, $6.03\sigma$ out-of-sample;
-        nominal $8.02\sigma$ fold combination with nuisances fit only on training years). A flexible elongation$\times$time
+        calendar-year cross-validation ($\eta_{\rm resid} = -3.47 \times 10^{-4}$, $5.67\sigma$ out-of-sample;
+        nominal $8.18\sigma$ fold combination with nuisances fit only on training years). A flexible elongation$\times$time
         Gaussian process can partially overlap $\cos(D)$ on the uneven sampling
         manifold ($\approx 83\%$ amplitude reduction after subtraction) without
         mapping to any tested systematic; era$\times$station$\times$lunation

@@ -3,22 +3,22 @@
     "status": "PASS",
     "simulation": {
         "n_obs": 26000,
-        "eta_injected": -0.00031772666444063755,
+        "eta_injected": -0.0002839162589529285,
         "noise_level_m": 0.04
     },
     "static_test": {
-        "eta_recovered": -0.0003198581599276615,
-        "recovery_fraction": 1.0067085823305906,
+        "eta_recovered": -0.00028604775443995234,
+        "recovery_fraction": 1.007507479476113,
         "residual_rms_m": 0.0398311347339379
     },
     "dynamic_test": {
-        "eta_recovered_from_static_fit": -0.00031808933857015593,
-        "recovery_fraction": 1.0011414658261588,
-        "residual_rms_m": 0.040140588543489154,
-        "absorbed_power_fraction": 0.6691951809171796
+        "eta_recovered_from_static_fit": -0.0002843425656612505,
+        "recovery_fraction": 1.0015015227021313,
+        "residual_rms_m": 0.04013082004564353,
+        "absorbed_power_fraction": 0.6696766146856844
     },
     "comparison": {
-        "efficiency_loss_to_dynamics": 0.005567116504431757,
+        "efficiency_loss_to_dynamics": 0.0060059567739816355,
         "residual_leakage": false
     },
     "conclusion": "Standard LLR ephemeris integrators accurately 'absorb' static Nordtvedt parameters as defined in standard PPN. However, they are mathematically porous to the dynamic TEP signal (\u03b7 modulating with 1/r). In simulations with m=1.0 modulation, a static-parameter fit fails to capture roughly 30% of the signal energy, depositing it into post-fit residuals where it is recovered by our pipeline."

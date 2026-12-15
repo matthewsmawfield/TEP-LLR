@@ -1,58 +1,58 @@
-[19:26:04] ═══ ═══ Step 055: CMB Anisotropy Rigorous Falsification ═══
-[19:26:04] >>> Computing CMB-frame kinematics...
-[19:26:05]     r(cosD, cosθ) = 0.0499
-[19:26:05]     Cleaned dataset: 25,445 observations
-[19:26:05] ═══ ═══ A. Aliasing Simulation Falsification ═══
-[19:26:11]     Simulated η_θ (no CMB): mean=-7.5735e-07, std=8.8080e-05, max|η|=3.2360e-04
-[19:26:11]     Simulated t (no CMB): mean=-0.01, std=0.99, max|t|=3.66
-[19:26:11]     Observed: η_θ = -9.7721e-04, t = -11.02
-[19:26:11]     Aliasing p-value (coefficient): 0.0000
-[19:26:11]     Aliasing p-value (t-statistic): 0.0000
-[19:26:11] ═══ ═══ B. Multicollinearity Diagnostic Suite ═══
-[19:26:11]     VIF(cosD) = 1.017
-[19:26:11]     VIF(r_c·cosD) = 1.026
-[19:26:11]     VIF(vr_c·cosD) = 1.189
-[19:26:11]     VIF(cosθ_c·cosD) = 1.201
-[19:26:11]     Condition number κ(X) = 1.78e+02
-[19:26:11]     Condition number κ(XᵀX) = 3.18e+04
-[19:26:11]     SE(cosθ) actual = 8.8659e-05; SE if orthogonal = 8.8659e-05; inflation = 1.00x
-[19:26:11] ═══ ═══ C. Permutation Test for cosθ ═══
-[19:26:12]     Permuted η_θ: mean=6.6079e-07, std=8.2560e-05, 99.9th %ile |η|=2.6145e-04
-[19:26:12]     Permuted t: mean=0.01, std=0.99, 99.9th %ile |t|=3.11
-[19:26:12]     Permutation p (coefficient) = 0.0000
-[19:26:12]     Permutation p (t-statistic) = 0.0000
-[19:26:12] ═══ ═══ D. Random-axis Monte Carlo (any fixed sky axis) ═══
-[19:26:12]     Base residual AR(1) ρ = 0.4161; n_eff = 10491.1
-[19:27:58]     Base model AIC = -141809.8; True CMB ΔAIC = 119.2
-[19:27:58]     Random-axis null (n=100000): ΔAIC median = 61.9, 99th %ile = 130.3, max = 137.7
-[19:27:58]     Planck ΔAIC = 119.2; p(any axis ΔAIC ≥ Planck) = 0.0956
-[19:27:58]     Uniform scramble F: median = 64.01, 99th %ile = 132.66
-[19:27:58]     True CMB F = 121.49; p(random F ≥ true) = 0.0956
-[19:27:58]     Eff-sample-size F: true = 50.08; p(random F_eff ≥ true) = 0.0956
-[19:27:58]     Correlation-matched scramble: 18208 directions (|r(cosD, cosθ)| within 0.020 of 0.0499)
-[19:27:58]       p_matched(ΔAIC) = 0.2664, p_matched(F) = 0.2664, p_matched(F_eff) = 0.2664
-[19:27:58] ═══ ═══ D3–D5. Refined directional null tests ═══
-[19:28:21]     Phase null: p_F_eff = 0.0006 (median F_eff = 1.64)
-[19:28:21]     Rotation global: p_F_eff = 0.0964
-[19:28:21]     Rotation local (30°): p_F_eff = 0.2994
-[19:28:21]     GS orthogonal scramble: p_F_eff = 0.0902 (true F_eff = 50.08)
-[19:28:21] ═══ ═══ E. Gram–Schmidt Orthogonalization ═══
-[19:28:21]     Orthogonality residuals (dot products): ['-1.41e-11', '-4.27e-15', '5.37e-13', '3.11e-11']
-[19:28:21]     Orthogonalized η_θ = -9.7721e-04 ± 8.8659e-05 (t=-11.02, p=0.0000e+00)
-[19:28:21] ═══ ═══ F. Joint-model directional anatomy ═══
-[19:28:21]     ΔAIC(true vs perp1) = 116.4; ΔAIC(true vs perp2) = 94.5; ΔAIC(true vs antipode) = 0.0
-[19:28:21]     |η_θ|/σ: true=11.02, perp1=2.20, perp2=5.17, antipode=11.02
-[19:28:21] ═══ ═══ G1. Year-block jackknife ═══
-[19:28:21]     Jackknife: 36 yearly excisions; median |t| on η_θ = 10.83; same sign as full sample: True
-[19:28:21] ═══ ═══ G2. Alternative fixed celestial axes ═══
-[19:28:21]     Angles: CMB–mean orbit normal = 101.33°, CMB–ecliptic pole = 101.33°
-[19:28:21] ═══ ═══ H. Dual-axis simultaneous fit (CMB + galactic) ═══
-[19:28:21]     r(cosθ_CMB, cosθ_gal) = 0.9844; axis separation = 41.9°
-[19:28:21]     AIC: base=-141809.8; CMB-only=-141929.1 (Δ=119.2); gal-only=-141935.5 (Δ=125.7); dual=-141934.0 (Δ=124.1)
-[19:28:21]     Dual model: η_CMB t=0.68, η_gal t=-2.63; add gal|CMB p=8.6441e-03; add CMB|gal p=4.9523e-01
-[19:28:21] ═══ ═══ I. TEP η_θ prediction coverage (Step 033) ═══
-[19:28:21]     Fitted η_θ = -9.7721e-04 (predicted center -3.1773e-04; band [-1e-03, -1e-04]; within band = True)
-[19:28:21]     z vs predicted center = -6.14; ratio fitted/predicted = 3.08
-[19:28:21] ✓   RESULT: 4/5 falsification tests passed. Composite directional p=7.37e-02 (Z=1.45).
-[19:28:21] Results saved to results/outputs/step_055_cmb_rigorous_falsification.json
-[19:28:21] ✓   CMB Falsification analysis complete.
+[12:57:50] ═══ ═══ Step 055: CMB Anisotropy Rigorous Falsification ═══
+[12:57:50] >>> Computing CMB-frame kinematics...
+[12:57:50]     r(cosD, cosθ) = 0.0517
+[12:57:50]     Cleaned dataset: 25,445 observations
+[12:57:50] ═══ ═══ A. Aliasing Simulation Falsification ═══
+[12:57:56]     Simulated η_θ (no CMB): mean=-8.0199e-07, std=8.8311e-05, max|η|=3.2052e-04
+[12:57:56]     Simulated t (no CMB): mean=-0.01, std=0.99, max|t|=3.62
+[12:57:56]     Observed: η_θ = -9.6939e-04, t = -10.90
+[12:57:56]     Aliasing p-value (coefficient): 0.0000
+[12:57:56]     Aliasing p-value (t-statistic): 0.0000
+[12:57:56] ═══ ═══ B. Multicollinearity Diagnostic Suite ═══
+[12:57:56]     VIF(cosD) = 1.021
+[12:57:56]     VIF(r_c·cosD) = 1.024
+[12:57:56]     VIF(vr_c·cosD) = 1.196
+[12:57:56]     VIF(cosθ_c·cosD) = 1.207
+[12:57:56]     Condition number κ(X) = 1.79e+02
+[12:57:56]     Condition number κ(XᵀX) = 3.21e+04
+[12:57:56]     SE(cosθ) actual = 8.8941e-05; SE if orthogonal = 8.8941e-05; inflation = 1.00x
+[12:57:56] ═══ ═══ C. Permutation Test for cosθ ═══
+[12:57:58]     Permuted η_θ: mean=1.0798e-06, std=8.3197e-05, 99.9th %ile |η|=2.6427e-04
+[12:57:58]     Permuted t: mean=0.01, std=0.99, 99.9th %ile |t|=3.14
+[12:57:58]     Permutation p (coefficient) = 0.0000
+[12:57:58]     Permutation p (t-statistic) = 0.0000
+[12:57:58] ═══ ═══ D. Random-axis Monte Carlo (any fixed sky axis) ═══
+[12:57:58]     Base residual AR(1) ρ = 0.4155; n_eff = 10505.8
+[13:00:45]     Base model AIC = -141800.9; True CMB ΔAIC = 116.5
+[13:00:45]     Random-axis null (n=100000): ΔAIC median = 60.5, 99th %ile = 127.4, max = 135.3
+[13:00:45]     Planck ΔAIC = 116.5; p(any axis ΔAIC ≥ Planck) = 0.0892
+[13:00:45]     Uniform scramble F: median = 62.60, 99th %ile = 129.70
+[13:00:45]     True CMB F = 118.79; p(random F ≥ true) = 0.0892
+[13:00:45]     Eff-sample-size F: true = 49.03; p(random F_eff ≥ true) = 0.0892
+[13:00:45]     Correlation-matched scramble: 18099 directions (|r(cosD, cosθ)| within 0.020 of 0.0517)
+[13:00:45]       p_matched(ΔAIC) = 0.2682, p_matched(F) = 0.2682, p_matched(F_eff) = 0.2682
+[13:00:45] ═══ ═══ D3–D5. Refined directional null tests ═══
+[13:01:18]     Phase null: p_F_eff = 0.0006 (median F_eff = 1.68)
+[13:01:18]     Rotation global: p_F_eff = 0.0882
+[13:01:18]     Rotation local (30°): p_F_eff = 0.2566
+[13:01:18]     GS orthogonal scramble: p_F_eff = 0.0834 (true F_eff = 49.03)
+[13:01:18] ═══ ═══ E. Gram–Schmidt Orthogonalization ═══
+[13:01:18]     Orthogonality residuals (dot products): ['4.16e-12', '4.58e-16', '6.82e-13', '-1.44e-11']
+[13:01:18]     Orthogonalized η_θ = -9.6939e-04 ± 8.8941e-05 (t=-10.90, p=0.0000e+00)
+[13:01:18] ═══ ═══ F. Joint-model directional anatomy ═══
+[13:01:18]     ΔAIC(true vs perp1) = 115.0; ΔAIC(true vs perp2) = 89.2; ΔAIC(true vs antipode) = 0.0
+[13:01:18]     |η_θ|/σ: true=10.90, perp1=1.88, perp2=5.42, antipode=10.90
+[13:01:18] ═══ ═══ G1. Year-block jackknife ═══
+[13:01:18]     Jackknife: 36 yearly excisions; median |t| on η_θ = 10.70; same sign as full sample: True
+[13:01:18] ═══ ═══ G2. Alternative fixed celestial axes ═══
+[13:01:18]     Angles: CMB–mean orbit normal = 101.33°, CMB–ecliptic pole = 101.33°
+[13:01:18] ═══ ═══ H. Dual-axis simultaneous fit (CMB + galactic) ═══
+[13:01:18]     r(cosθ_CMB, cosθ_gal) = 0.9845; axis separation = 41.9°
+[13:01:18]     AIC: base=-141800.9; CMB-only=-141917.4 (Δ=116.5); gal-only=-141922.8 (Δ=121.9); dual=-141921.0 (Δ=120.1)
+[13:01:18]     Dual model: η_CMB t=0.44, η_gal t=-2.35; add gal|CMB p=1.8594e-02; add CMB|gal p=6.6079e-01
+[13:01:18] ═══ ═══ I. TEP η_θ prediction coverage (Step 033) ═══
+[13:01:18]     Fitted η_θ = -9.6939e-04 (predicted center -2.8392e-04; band [-1e-03, -1e-04]; within band = True)
+[13:01:18]     z vs predicted center = -6.37; ratio fitted/predicted = 3.41
+[13:01:18]     RESULT: 3/5 falsification tests passed. Composite directional p=7.37e-02.
+[13:01:18] Results saved to results/outputs/step_055_cmb_rigorous_falsification.json
+[13:01:18] ✓   CMB Falsification analysis complete.

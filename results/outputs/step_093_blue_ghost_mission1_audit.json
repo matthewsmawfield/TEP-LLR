@@ -1,0 +1,429 @@
+{
+  "step_id": "step_93",
+  "status": "PASS",
+  "scope": "Blue Ghost Mission 1 (Mare Crisium, March 2025) multi-payload synthesis and empirical audit across LuGRE (cislunar/surface GNSS clock & grazing-ray dataset), LMS/LISTER (non-PKT mantle conductivity symmetry & depth horizon), and NGLR-1 (single-CCR LLR dispersion & eastern-limb selenocentric leverage)",
+  "lugre_gnss_experiment": {
+    "datasets": [
+      "Parker, Dovis et al. 2025, Zenodo 10.5281/zenodo.16411687 (raw L1/E1 + L5/E5a observables, IQ samples, OPTABLE, TLM_CLK)",
+      "Fiorina et al. 2026, arXiv:2610.28695, Zenodo 10.5281/zenodo.23216092 (263 dispersive occultation arcs)",
+      "Han, Park & Rhee 2026, arXiv:2610.01018 (7 lunar-surface OPs, 400,821 L5/E5a observations, nadir-angle Kalman clock filter)"
+    ],
+    "total_scheduled_ops": 25,
+    "total_rtp_clock_ops": 21,
+    "total_valid_1Hz_clock_epochs": 352105,
+    "by_mission_phase": {
+      "Commissioning": {
+        "n_scheduled_ops": 2,
+        "n_clock_telemetry_ops": 2,
+        "altitude_range_R_E": [
+          15.03,
+          25.25
+        ],
+        "n_valid_1Hz_clock_epochs": 4195,
+        "median_1s_fractional_freq_stability_y": 3.6153600000000006e-08,
+        "min_1s_fractional_freq_stability_y": 3.572e-10
+      },
+      "Transit": {
+        "n_scheduled_ops": 9,
+        "n_clock_telemetry_ops": 9,
+        "altitude_range_R_E": [
+          29.91,
+          52.92
+        ],
+        "n_valid_1Hz_clock_epochs": 21124,
+        "median_1s_fractional_freq_stability_y": 1.935e-10,
+        "min_1s_fractional_freq_stability_y": 1.07e-10
+      },
+      "Low_Lunar_Orbit": {
+        "n_scheduled_ops": 5,
+        "n_clock_telemetry_ops": 3,
+        "altitude_range_R_E": [
+          56.44,
+          62.18
+        ],
+        "n_valid_1Hz_clock_epochs": 8011,
+        "median_1s_fractional_freq_stability_y": 1.4335e-10,
+        "min_1s_fractional_freq_stability_y": 1.406e-10
+      },
+      "Lunar_Surface": {
+        "n_scheduled_ops": 9,
+        "n_clock_telemetry_ops": 7,
+        "altitude_range_R_E": [
+          55.85,
+          62.45
+        ],
+        "n_valid_1Hz_clock_epochs": 318775,
+        "median_1s_fractional_freq_stability_y": 1.0592e-10,
+        "min_1s_fractional_freq_stability_y": 7.77e-11
+      }
+    },
+    "surface_kalman_clock_sync_han2026": {
+      "n_surface_ops": 7,
+      "n_satellite_observations": 400821,
+      "n_multi_satellite_epochs_Nk_ge_2": 295604,
+      "elevation_angle_range_deg": [
+        24.2,
+        31.5
+      ],
+      "elevation_angle_mean_std_deg": [
+        27.9,
+        1.4
+      ],
+      "nadir_angle_range_deg": [
+        12.1,
+        66.6
+      ],
+      "nadir_angle_mean_std_deg": [
+        21.2,
+        7.4
+      ],
+      "per_op_rmse_m": [
+        {
+          "op_id": "OP38_0",
+          "equal_m": 7.38,
+          "cn0_m": 6.21,
+          "elevation_m": 7.02,
+          "nadir_cn0_m": 5.19
+        },
+        {
+          "op_id": "OP40_0",
+          "equal_m": 9.67,
+          "cn0_m": 5.1,
+          "elevation_m": 7.64,
+          "nadir_cn0_m": 5.16
+        },
+        {
+          "op_id": "OP74_0",
+          "equal_m": 7.01,
+          "cn0_m": 8.0,
+          "elevation_m": 6.51,
+          "nadir_cn0_m": 5.13
+        },
+        {
+          "op_id": "OP76_0",
+          "equal_m": 11.69,
+          "cn0_m": 8.07,
+          "elevation_m": 11.05,
+          "nadir_cn0_m": 7.22
+        },
+        {
+          "op_id": "OP77_0",
+          "equal_m": 6.56,
+          "cn0_m": 6.26,
+          "elevation_m": 5.67,
+          "nadir_cn0_m": 5.63
+        },
+        {
+          "op_id": "OP77_1",
+          "equal_m": 2.9,
+          "cn0_m": 2.9,
+          "elevation_m": 2.88,
+          "nadir_cn0_m": 2.87
+        },
+        {
+          "op_id": "OP78_1",
+          "equal_m": 1.16,
+          "cn0_m": 1.13,
+          "elevation_m": 1.12,
+          "nadir_cn0_m": 1.06
+        }
+      ],
+      "pooled_summary": {
+        "equal_m": 8.73,
+        "cn0_m": 7.18,
+        "elevation_m": 8.13,
+        "nadir_cn0_proposed_m": 5.78,
+        "nadir_cn0_proposed_ns": 19.28000470245319,
+        "best_pass_OP78_1_m": 1.06,
+        "best_pass_OP78_1_ns": 3.5357794091004116,
+        "gps_galileo_intersystem_offset_m": 2.5,
+        "gps_galileo_intersystem_offset_ns": 8.3391023799538
+      }
+    },
+    "cislunar_grazing_geometry": [
+      {
+        "nadir_angle_deg": 11.0,
+        "r_min_gps_km": 5067.8,
+        "h_grazing_gps_km": -1303.2,
+        "r_min_galileo_km": 5648.0,
+        "h_grazing_galileo_km": -723.0,
+        "han2026_noise_model_at_30dBHz_m": 20.5
+      },
+      {
+        "nadir_angle_deg": 12.1,
+        "r_min_gps_km": 5567.4,
+        "h_grazing_gps_km": -803.6,
+        "r_min_galileo_km": 6204.8,
+        "h_grazing_galileo_km": -166.2,
+        "han2026_noise_model_at_30dBHz_m": 8.497
+      },
+      {
+        "nadir_angle_deg": 13.8,
+        "r_min_gps_km": 6335.4,
+        "h_grazing_gps_km": -35.6,
+        "r_min_galileo_km": 7060.7,
+        "h_grazing_galileo_km": 689.7,
+        "han2026_noise_model_at_30dBHz_m": 2.439
+      },
+      {
+        "nadir_angle_deg": 15.0,
+        "r_min_gps_km": 6874.2,
+        "h_grazing_gps_km": 503.2,
+        "r_min_galileo_km": 7661.1,
+        "h_grazing_galileo_km": 1290.1,
+        "han2026_noise_model_at_30dBHz_m": 1.213
+      },
+      {
+        "nadir_angle_deg": 18.0,
+        "r_min_gps_km": 8207.4,
+        "h_grazing_gps_km": 1836.4,
+        "r_min_galileo_km": 9147.0,
+        "h_grazing_galileo_km": 2776.0,
+        "han2026_noise_model_at_30dBHz_m": 0.559
+      },
+      {
+        "nadir_angle_deg": 21.2,
+        "r_min_gps_km": 9604.6,
+        "h_grazing_gps_km": 3233.6,
+        "r_min_galileo_km": 10704.2,
+        "h_grazing_galileo_km": 4333.2,
+        "han2026_noise_model_at_30dBHz_m": 0.504
+      },
+      {
+        "nadir_angle_deg": 30.0,
+        "r_min_gps_km": 13279.8,
+        "h_grazing_gps_km": 6908.8,
+        "r_min_galileo_km": 14800.1,
+        "h_grazing_galileo_km": 8429.1,
+        "han2026_noise_model_at_30dBHz_m": 0.5
+      },
+      {
+        "nadir_angle_deg": 45.0,
+        "r_min_gps_km": 18780.5,
+        "h_grazing_gps_km": 12409.5,
+        "r_min_galileo_km": 20930.6,
+        "h_grazing_galileo_km": 14559.6,
+        "han2026_noise_model_at_30dBHz_m": 0.5
+      },
+      {
+        "nadir_angle_deg": 66.6,
+        "r_min_gps_km": 24375.3,
+        "h_grazing_gps_km": 18004.3,
+        "r_min_galileo_km": 27165.8,
+        "h_grazing_galileo_km": 20794.8,
+        "han2026_noise_model_at_30dBHz_m": 0.5
+      }
+    ],
+    "dispersive_occultation_catalog": {
+      "citation": "Fiorina et al. 2026, arXiv:2610.28695; Zenodo 10.5281/zenodo.23216092",
+      "n_arcs_total": 263,
+      "by_constellation": {
+        "Galileo": 162,
+        "GPS": 101
+      },
+      "by_phase": {
+        "Commissioning": 15,
+        "Transit": 21,
+        "Low_Lunar_Orbit": 8,
+        "Lunar_Surface": 219
+      },
+      "by_type": {
+        "Egress": {
+          "count": 94,
+          "pct": 35.7,
+          "mean_duration_s": 367.0
+        },
+        "Ingress": {
+          "count": 89,
+          "pct": 33.8,
+          "mean_duration_s": 450.0
+        },
+        "Tangent": {
+          "count": 80,
+          "pct": 30.4,
+          "mean_duration_s": 2110.0
+        }
+      },
+      "grazing_altitude_span_km": [
+        0.0,
+        18000.0
+      ],
+      "rot_threshold_TECU_per_s": 0.007
+    },
+    "tep_clock_channel_comparison": {
+      "gr_lunar_secular_drift_us_per_day": 58.7,
+      "gr_lunar_secular_drift_m_per_day": 17597.82,
+      "lugre_pooled_clock_rmse_m": 5.78,
+      "lugre_best_pass_OP78_1_rmse_m": 1.06,
+      "tep_unscreened_synodic_ceiling_m": 0.004851,
+      "tep_screened_twobranch_path_m": 1.4277220958331238e-07,
+      "resolution_ratio_OP78_1_over_synodic_ceiling": 218.5,
+      "verdict": "LuGRE establishes the first operational cislunar GNSS clock-transfer link out to 62.45 R_E (318,775 surface 1 Hz clock epochs; Kalman clock-bias RMSE 5.78 m pooled, 1.06 m = 3.54 ns on OP78_1). The observed small-nadir noise rise below theta_nad ~ 18 deg maps directly onto Earth-limb grazing rays (h_tan <~ 1,800 km) where the 263 dispersive plasmaspheric/ionospheric arcs dominate code-phase variance. Resolving the -4.85 mm cos D (16.2 ps) synodic clock-frame ceiling or the 1,080-1,330 km lunar spatial correlation scale L_c(Moon) requires ~200x improvement over single-receiver code-leveled VCTCXO synchronization, motivating carrier-phase integer ambiguity resolution paired with optical/atomic clocks across multi-node Artemis / Moonlight surface receivers."
+    }
+  },
+  "lms_magnetotelluric_sounder": {
+    "citations": [
+      "Grimm et al. 2026, 57th LPSC, Abstract #1358 (Mare Crisium vs Apollo 12 magnetic transfer function conductivity & temperature)",
+      "Johnson et al. 2026, EGU General Assembly, EGU26-8526 (doi:10.5194/egusphere-egu26-8526)",
+      "Stillman et al. 2026, 57th LPSC, Abstract #1285 (LMS surface operations, 4 electrodes at ~25 m baseline, 65 nT static field)",
+      "Nagihara et al. 2025/2026, PSJ 6, 232 (LISTER Mare Crisium heat-flow probe)"
+    ],
+    "landing_site_mare_crisium": {
+      "latitude_deg_N": 18.5623,
+      "longitude_deg_E": 61.8103,
+      "radius_km": 1733.75,
+      "static_crustal_magnetic_field_nT": 65.0,
+      "electrode_baselines_m": {
+        "RE1_West": [
+          -24.8,
+          -0.8
+        ],
+        "RE2_East": [
+          24.8,
+          0.9
+        ],
+        "RE3_North": [
+          2.7,
+          25.0
+        ],
+        "RE4_South": [
+          -4.0,
+          -27.8
+        ]
+      }
+    },
+    "apollo12_vs_bgm1_baseline": {
+      "apollo12_pkt_lat_lon_deg": [
+        -3.0124,
+        -23.4216
+      ],
+      "bgm1_non_pkt_lat_lon_deg": [
+        18.5623,
+        61.8103
+      ],
+      "selenocentric_angle_deg": 86.45,
+      "surface_arc_distance_km": 2621.4,
+      "chord_distance_3d_km": 2379.7,
+      "arc_over_Lc_NL_shell_moon": 1.98
+    },
+    "comparative_induction_findings": {
+      "method": "Magnetic Transfer Function (TF) referencing BGM1 surface magnetometer to ARTEMIS THEMIS-B, compared against Apollo 12 + Explorer 35 re-inverted with identical parameters",
+      "conductivity_agreement_depth_range_km": [
+        0.0,
+        600.0
+      ],
+      "empirical_log_conductivity_shift_dex": 0.26,
+      "upper_mantle_temp_diff_A12_minus_BGM1_at_200km_1sigma_K": 230.0,
+      "max_induction_depth_bgm1_km": 600.0,
+      "depth_gap_to_R_T_1sigma_window_km": 32.5,
+      "depth_gap_to_Closure_B_r_grad_NL_km": [
+        108.7,
+        120.3
+      ],
+      "verdict": "Across an 86.45 deg (2621.4 km) selenocentric baseline connecting the PKT interior (Apollo 12) to the non-PKT background Moon (BGM1 Mare Crisium), the derived mantle electrical conductivity profiles agree down to the 500-600 km induction horizon (Delta T < 230 K at 200 km depth), refuting models that attribute nearside mantle conductivity structure to a localized sub-PKT radioactive plume. Because single-lunar-day TF sounding on BGM1 terminates at ~600 km depth \u2014 32.5 km above the 1-sigma R_T window [632.5, 871.4] km and 109-120 km above the Closure-B nonlinear transition centroid (709-720 km) \u2014 probing the >700 km transition zone outside the nearside requires the upcoming farside Schr\u00f6dinger Basin CP12 EM/seismic mission."
+    }
+  },
+  "nglr1_retroreflector": {
+    "citations": [
+      "Currie et al. 2025, Early Ranging Results to NGLR-1 and Validation of the NGLR Project Objectives (UMD NGLR Status Report, Oct 17, 2025)",
+      "Currie et al. 2026, Performance Analysis of the Next Generation Lunar Retroreflector on the Moon in Mare Crisium, Zenodo 10.5281/zenodo.20644023"
+    ],
+    "coordinates_me_frame": {
+      "longitude_deg_E": 61.807,
+      "latitude_deg_N": 18.56,
+      "radius_km": 1733.75,
+      "cartesian_xyz_km": [
+        776.4976,
+        1448.5869,
+        551.8484
+      ]
+    },
+    "early_ranging_performance": {
+      "stations": [
+        "Grasse MeO (1064 nm & 532 nm)",
+        "Wettzell (1064 nm)",
+        "APOLLO (532 nm)"
+      ],
+      "march_3_2025_irms_npis": [
+        1239,
+        19
+      ],
+      "march_4_2025_irms_npis": [
+        2146,
+        36
+      ],
+      "total_initial_irms_npis": [
+        3385,
+        55
+      ],
+      "single_shot_dispersion_ps_upper_bound": 24.0,
+      "dispersion_improvement_factor_vs_Apollo15": 17.0,
+      "wettzell_normal_point_precision_mm": [
+        0.79,
+        1.14
+      ],
+      "optical_cross_section_vs_Apollo11_pct": [
+        100.0,
+        18.0
+      ]
+    },
+    "selenocentric_network_leverage": {
+      "reflectors": [
+        {
+          "name": "Apollo_11",
+          "lat_deg": 0.6734,
+          "lon_deg": 23.4729,
+          "type": "100-CCR array"
+        },
+        {
+          "name": "Apollo_14",
+          "lat_deg": -3.6442,
+          "lon_deg": -17.4786,
+          "type": "100-CCR array"
+        },
+        {
+          "name": "Apollo_15",
+          "lat_deg": 26.1334,
+          "lon_deg": 3.6285,
+          "type": "300-CCR array"
+        },
+        {
+          "name": "Lunokhod_1",
+          "lat_deg": 38.3152,
+          "lon_deg": -35.008,
+          "type": "14-CCR array"
+        },
+        {
+          "name": "Lunokhod_2",
+          "lat_deg": 25.8323,
+          "lon_deg": 30.9221,
+          "type": "14-CCR array"
+        },
+        {
+          "name": "NGLR_1_BGM1",
+          "lat_deg": 18.56,
+          "lon_deg": 61.807,
+          "type": "Single solid CCR"
+        }
+      ],
+      "legacy_longitude_span_deg": 65.9301,
+      "extended_longitude_span_deg": 96.815,
+      "eastward_extension_beyond_Lunokhod2_deg": 30.8849,
+      "longitude_span_increase_pct": 46.84,
+      "nglr1_to_apollo15_separation": {
+        "angle_deg": 53.92,
+        "surface_arc_km": 1635.0,
+        "chord_3d_km": 1575.3
+      }
+    },
+    "tep_synodic_channel_impact": {
+      "measured_synodic_residual_amplitude_mm": 4.55,
+      "single_normal_point_snr_at_wettzell_precision": [
+        3.99,
+        5.76
+      ],
+      "array_libration_and_thermal_skew_elimination": "Unlike the 100-to-300-CCR Apollo arrays \u2014 whose finite panel footprint combines with lunar libration and solar-phase thermal gradients to produce the 1.8-2.5 mm cos D retroreflector-thermal systematic analyzed in steps 064-SRP and 081 \u2014 NGLR-1 is a single solid CCR with zero multi-corner libration spreading (17x lower dispersion). Multi-year NGLR-1 normal points therefore provide a clean hardware control separating array-thermal systematics from a true cislunar synodic range residual."
+    }
+  },
+  "verdict": "All three TEP-relevant Blue Ghost Mission 1 payloads are quantitatively integrated into the lunar evidence ledger: (1) LuGRE (352,105 valid 1 Hz clock epochs across 21 RTP operations to 62.45 R_E; surface clock RMSE 5.78 m pooled, 1.06 m on OP78_1) demonstrates cislunar GNSS time transfer and maps the Earth-limb dispersive grazing zone (theta_nad < 18 deg, 263 occultation arcs), establishing that resolving the -4.85 mm cos D clock-frame ceiling or L_c(Moon) ~ 1,080-1,330 km requires ~200x tighter carrier-phase + atomic-clock links on future Artemis/Moonlight nodes; (2) LMS + ARTEMIS transfer-function sounding in Mare Crisium (86.45 deg = 2621.4 km outside the PKT) matches the Apollo 12 conductivity profile down to 600 km depth (Delta T < 230 K at 200 km), refuting localized PKT-only upper-mantle thermal plume models while terminating 33 km above the 632.5-871.4 km R_T window; and (3) NGLR-1 at 61.81 E demonstrates a 17x pulse-dispersion reduction (<24 ps, 0.79-1.14 mm normal-point precision), extending the active LLR longitude baseline by +46.8% and eliminating multi-corner array libration/thermal skew."
+}

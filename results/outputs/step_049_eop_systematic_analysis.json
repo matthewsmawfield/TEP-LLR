@@ -4,62 +4,62 @@
     "observations": 25445,
     "pole_tide": {
         "range_effect_mm": {
-            "min": -8.247026225007529,
-            "max": 10.311643862564603,
-            "rms": 3.1487133766110684
+            "min": -8.251559459207751,
+            "max": 10.315092502984461,
+            "rms": 3.1501454441022427
         },
         "correlation_residuals": {
-            "r": 0.06816080173390988,
-            "p": 1.3621484631530958e-27
+            "r": 0.068338804093842,
+            "p": 9.959615301085662e-28
         },
         "cos_D_component": {
-            "eta": -2.4673494315319884e-05,
-            "eta_error": 3.087909222388917e-06,
-            "snr": 7.990356107758759
+            "eta": -2.9059759140656726e-05,
+            "eta_error": 3.0927249246320905e-06,
+            "snr": 9.396166761941709
         },
         "annual_part_cosD": {
-            "eta": -1.4190089493031254e-05,
-            "eta_error": 2.2715210631467443e-06,
-            "snr": 6.246954837114161
+            "eta": -1.8488474088752166e-05,
+            "eta_error": 2.2751932759880784e-06,
+            "snr": 8.126111431444404
         },
         "residual_part_cosD": {
-            "eta": -1.0483404822288655e-05,
-            "eta_error": 2.0945331342728244e-06,
-            "snr": 5.005127228950838
+            "eta": -1.0571285051904558e-05,
+            "eta_error": 2.0985248459980997e-06,
+            "snr": 5.037483864946401
         },
-        "randomization_z_score": -8.196402902190327,
+        "randomization_z_score": -9.61301377931782,
         "n_randomizations": 1000
     },
     "tep_after_corrections": {
         "original": {
-            "eta": -0.00031772666444063755,
-            "eta_error": 6.051938437550738e-05,
-            "snr": 5.249998289295616
+            "eta": -0.00028391625895292843,
+            "eta_error": 6.062193120934533e-05,
+            "snr": 4.683391856529318
         },
         "after_pole_tide": {
-            "eta": -0.00029305317012531774,
-            "eta_error": 6.0392267621749354e-05,
-            "snr": 4.852494891577463
+            "eta": -0.00025485649981227184,
+            "eta_error": 6.0494225250702104e-05,
+            "snr": 4.212906252722262
         },
         "after_annual_pole_tide": {
-            "eta": -0.0003035365749476065,
-            "eta_error": 6.040376430146432e-05,
-            "snr": 5.025126802242159
+            "eta": -0.0002654277848641763,
+            "eta_error": 6.050601169048083e-05,
+            "snr": 4.3868002112248785
         }
     },
     "balanced_subsample": {
         "original": {
-            "eta": -0.00031461940537639833,
-            "eta_error": 0.000295998608422315,
-            "snr": 1.0629083935675676,
+            "eta": -0.0003969503683864958,
+            "eta_error": 0.00029665785116856003,
+            "snr": 1.3380747107244093,
             "n_total": 1725,
             "n_per_station": 345,
             "n_stations": 5
         },
         "after_pole_tide": {
-            "eta": -0.0003105830830372244,
-            "eta_error": 0.0002958023397789587,
-            "snr": 1.049968310829829,
+            "eta": -0.0003912240956874094,
+            "eta_error": 0.000296459308819945,
+            "snr": 1.3196552917993205,
             "n_total": 1725,
             "n_per_station": 345,
             "n_stations": 5
@@ -68,53 +68,53 @@
     "per_station": {
         "Grasse": {
             "N": 18742,
-            "eta_orig": -0.00037818228146582576,
-            "eta_error_orig": 6.595420878131981e-05,
-            "snr_orig": 5.734012862162303,
-            "eta_no_pole": -0.0003581796534851481,
-            "eta_error_no_pole": 6.574472500981866e-05,
-            "snr_no_pole": 5.448036377544444,
-            "pole_range_rms_mm": 2.8939705097966524
+            "eta_orig": -0.00033816012359920954,
+            "eta_error_orig": 6.613925114809102e-05,
+            "snr_orig": 5.112850806883831,
+            "eta_no_pole": -0.0003135963681789871,
+            "eta_error_no_pole": 6.592907064743185e-05,
+            "snr_no_pole": 4.756571950725696,
+            "pole_range_rms_mm": 2.89564895735103
         },
         "APO": {
             "N": 2595,
-            "eta_orig": -0.00023983556784707943,
-            "eta_error_orig": 8.664124510162064e-05,
-            "snr_orig": 2.768145443498402,
-            "eta_no_pole": -0.0002588364339566096,
-            "eta_error_no_pole": 8.627019399225122e-05,
-            "snr_no_pole": 3.0002996629387235,
-            "pole_range_rms_mm": 2.073049326473451
+            "eta_orig": -0.00025858762480111477,
+            "eta_error_orig": 8.673654686591836e-05,
+            "snr_orig": 2.9812995115064047,
+            "eta_no_pole": -0.0002753649229421914,
+            "eta_error_no_pole": 8.636602739992072e-05,
+            "snr_no_pole": 3.188347678272906,
+            "pole_range_rms_mm": 2.0737901575743747
         },
         "McDonald2": {
             "N": 3097,
-            "eta_orig": -8.792793726778155e-05,
-            "eta_error_orig": 0.00030644184818751384,
-            "snr_orig": 0.2869318854061272,
-            "eta_no_pole": -6.360592195729528e-05,
-            "eta_error_no_pole": 0.0003068475469272727,
-            "snr_no_pole": 0.20728835082514382,
-            "pole_range_rms_mm": 4.502966297868128
+            "eta_orig": 0.00011954156114661058,
+            "eta_error_orig": 0.0003061763419931748,
+            "snr_orig": 0.39043369702703995,
+            "eta_no_pole": 0.00014833813433229773,
+            "eta_error_no_pole": 0.00030657514347347237,
+            "snr_no_pole": 0.48385571201773986,
+            "pole_range_rms_mm": 4.502798886973518
         },
         "Matera": {
             "N": 345,
-            "eta_orig": 0.0003845938253044743,
-            "eta_error_orig": 0.0008301659369748619,
-            "snr_orig": 0.46327343507484836,
-            "eta_no_pole": 0.0003768723440870944,
-            "eta_error_no_pole": 0.0008240611100151978,
-            "snr_no_pole": 0.45733543241731667,
-            "pole_range_rms_mm": 3.886224921267755
+            "eta_orig": 0.0006333921644376317,
+            "eta_error_orig": 0.0008479681576379628,
+            "snr_orig": 0.7469527702572722,
+            "eta_no_pole": 0.0006358866459876589,
+            "eta_error_no_pole": 0.0008416832660635142,
+            "snr_no_pole": 0.7554939864275195,
+            "pole_range_rms_mm": 3.887126670206071
         },
         "Haleakala": {
             "N": 666,
-            "eta_orig": 0.0025708161272214283,
-            "eta_error_orig": 0.001164501902528554,
-            "snr_orig": 2.207653007383894,
-            "eta_no_pole": 0.002357374402650637,
-            "eta_error_no_pole": 0.0011643899247866035,
-            "snr_no_pole": 2.0245575407934506,
-            "pole_range_rms_mm": 3.3656828067714644
+            "eta_orig": 0.0013923847268256665,
+            "eta_error_orig": 0.0011644030826457124,
+            "snr_orig": 1.195792717812068,
+            "eta_no_pole": 0.0011812118805079254,
+            "eta_error_no_pole": 0.0011639407946655526,
+            "snr_no_pole": 1.014838457352408,
+            "pole_range_rms_mm": 3.3673846897071193
         }
     },
     "conclusion": "Pole tide contributes modestly to the cosD-only signal (0.4\u03c3 reduction), and the signal remains negative after pole-tide correction. The equal-N balanced subsample is underpowered and near zero both before and after EOP correction, so this step supports 'EOP is not the dominant driver' rather than diagnosing a full root cause for station imbalance."

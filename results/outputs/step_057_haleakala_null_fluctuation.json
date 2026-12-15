@@ -2,31 +2,31 @@
     "step_id": "step_057",
     "status": "PASS",
     "upstream": {
-        "eta_obs_step_029": 0.0025708161272214283,
-        "eta_err_obs_step_029": 0.001164501902528554,
-        "eta_true_tep_step_050_m5_full_corrected": -0.00040611545725110945
+        "eta_obs_step_029": 0.0013923847268256665,
+        "eta_err_obs_step_029": 0.0011644030826457124,
+        "eta_true_tep_step_050_m5_full_corrected": -0.00038094616158064313
     },
     "haleakala_simulation_tep": {
         "n_mc": 20000,
         "seed": 57,
-        "eta_true": -0.00040611545725110945,
+        "eta_true": -0.00038094616158064313,
         "n_obs": 737,
         "rms_m": 0.13828276515083554,
-        "eta_observed": 0.0025708161272214283,
-        "eta_error_observed": 0.001164501902528554,
-        "simulated_eta_mean": -0.0004062561874214806,
-        "simulated_eta_std": 0.0014585643423596013,
-        "simulated_eta_median": -0.0003993913267180704,
-        "p_one_tailed_opposite_sign": 0.0197,
-        "p_two_tailed_deviation": 0.03935,
-        "z_score_observed": 2.0410012078429043,
+        "eta_observed": 0.0013923847268256665,
+        "eta_error_observed": 0.0011644030826457124,
+        "simulated_eta_mean": -0.00038528000207956265,
+        "simulated_eta_std": 0.001459661345021642,
+        "simulated_eta_median": -0.0003817824525204372,
+        "p_one_tailed_opposite_sign": 0.1122,
+        "p_two_tailed_deviation": 0.2239,
+        "z_score_observed": 1.2148919983765254,
         "percentiles": {
-            "1": -0.0037382114430133764,
-            "2.5": -0.003234120604175861,
-            "5": -0.0027944685846903105,
-            "95": 0.00199247292765103,
-            "97.5": 0.0024371691168899555,
-            "99": 0.0030258969115324144
+            "1": -0.0037539232241239674,
+            "2.5": -0.0032290766699770955,
+            "5": -0.0027654490120801933,
+            "95": 0.0020094063647579487,
+            "97.5": 0.0024700689262864765,
+            "99": 0.0030680148263848303
         }
     },
     "haleakala_simulation_gr": {
@@ -35,28 +35,28 @@
         "eta_true": 0.0,
         "n_obs": 737,
         "rms_m": 0.13828276515083554,
-        "eta_observed": 0.0025708161272214283,
-        "eta_error_observed": 0.001164501902528554,
-        "simulated_eta_mean": -2.691838914041457e-06,
-        "simulated_eta_std": 0.0014582766272056636,
-        "simulated_eta_median": 3.982679594635771e-06,
-        "p_one_tailed_opposite_sign": 0.03925,
-        "p_two_tailed_deviation": 0.07745,
-        "z_score_observed": 1.7629138938800677,
+        "eta_observed": 0.0013923847268256665,
+        "eta_error_observed": 0.0011644030826457124,
+        "simulated_eta_mean": -8.468513199856302e-07,
+        "simulated_eta_std": 0.001458296952855056,
+        "simulated_eta_median": -1.5532616470366214e-06,
+        "p_one_tailed_opposite_sign": 0.17185,
+        "p_two_tailed_deviation": 0.3423,
+        "z_score_observed": 0.9548019174693149,
         "percentiles": {
-            "1": -0.0033753939540729205,
-            "2.5": -0.0028499208841118806,
-            "5": -0.002396300367662364,
-            "95": 0.002393147393567942,
-            "97.5": 0.0028470159104930738,
-            "99": 0.003406604083207522
+            "1": -0.003392842733770797,
+            "2.5": -0.0028610236286774975,
+            "5": -0.00238883070987625,
+            "95": 0.002401419110495157,
+            "97.5": 0.0028513980838189936,
+            "99": 0.0033635783279797405
         }
     },
     "family_wise_tep": {
         "n_mc": 20000,
         "seed": 257,
-        "eta_true": -0.00040611545725110945,
-        "p_any_station_deviates": 0.04155,
+        "eta_true": -0.00038094616158064313,
+        "p_any_station_deviates": 0.2615,
         "stations_included": [
             "APO",
             "Grasse",
@@ -69,7 +69,7 @@
         "n_mc": 20000,
         "seed": 357,
         "eta_true": 0.0,
-        "p_any_station_deviates": 0.08025,
+        "p_any_station_deviates": 0.41325,
         "stations_included": [
             "APO",
             "Grasse",
@@ -79,10 +79,10 @@
         ]
     },
     "solar_cycle_context": {
-        "solar_cycle_swing_eta": 0.0018875773409302466,
-        "low_activity_eta": -0.0001880771906724221,
-        "high_activity_eta": 0.0016995001502578245,
-        "haleakala_mean_solar_index": 0.4967153595101352
+        "solar_cycle_swing_eta": 0.0022111207518238753,
+        "low_activity_eta": -0.00018838002430224228,
+        "high_activity_eta": 0.002022740727521633,
+        "haleakala_mean_solar_index": 0.4968567489749045
     },
-    "interpretation": "Haleakala's fluctuation is a 2.0\u03c3 event under TEP (p = 0.0394), making it a marginal outlier. The Step-023 extreme-bin contrast (1.888e-03) is of comparable order, but step_080 shows that contrast is an era-composition effect (the idx>0.9 bin contains only 1989-91 epochs) and that the shared within-station solar slope is negative, so solar conditioning does not account for the flip; Haleakala's conditioned excess remains ~2.6\u03c3 (see step_080_haleakala_confound_audit)."
+    "interpretation": "Haleakala's fluctuation is not anomalously large under TEP (p = 0.2239); it falls within the expected distribution of underpowered-station noise."
 }
