@@ -48,6 +48,7 @@ from scripts.utils.statistical_utils import (
     robust_regression,
     wild_cluster_bootstrap,
     wild_cluster_bootstrap_fixed_design,
+    wild_cluster_bootstrap_wcr_t,
     block_bootstrap_station_era,
     cluster_robust_variance,
 )
@@ -208,9 +209,65 @@ def run_wild_cluster_bootstrap(verbose=False):
         "RESULT",
     )
 
-    # --- 3. Station-era block bootstrap ---
-    print_status("--- Station-era block bootstrap ---", "INFO")
+    # --- 3. Restricted-null studentized wild cluster bootstrap (WCR-t) ---
+    # Cameron, Gelbach & Miller (2008); MacKinnon & Webb (2017): imposes H0: eta = 0
+    # and studentizes each bootstrap realization by its CR1 cluster-robust SE.
+    print_status("--- Restricted-null studentized wild cluster bootstrap (WCR-t) ---", "INFO")
+    wcr_ols_webb = wild_cluster_bootstrap_wcr_t(
+        y, X, st, observation_weights=None,
+        n_bootstrap=n_boot, weight_scheme="webb", seed=seed + 10,
+        target_idx=0, scale_factor=ETA_SCALE_FACTOR,
+    )
+    wcr_ols_rad = wild_cluster_bootstrap_wcr_t(
+        y, X, st, observation_weights=None,
+        n_bootstrap=n_boot, weight_scheme="rademacher", seed=seed + 11,
+        target_idx=0, scale_factor=ETA_SCALE_FACTOR,
+    )
+    wcr_wls_webb = wild_cluster_bootstrap_wcr_t(
+        y, X, st, observation_weights=wls_weights,
+        n_bootstrap=n_boot, weight_scheme="webb", seed=seed + 12,
+        target_idx=0, scale_factor=ETA_SCALE_FACTOR,
+    )
+    wcr_wls_rad = wild_cluster_bootstrap_wcr_t(
+        y, X, st, observation_weights=wls_weights,
+        n_bootstrap=n_boot, weight_scheme="rademacher", seed=seed + 13,
+        target_idx=0, scale_factor=ETA_SCALE_FACTOR,
+    )
+    print_status(
+        f"  WCR-t OLS (G=5, Webb): t_obs={wcr_ols_webb['t_obs_cr1']:.2f}, "
+        f"p={wcr_ols_webb['p_value_two_tailed']:.4f} "
+        f"({wcr_ols_webb['n_exceedances_ge']}/{wcr_ols_webb['n_bootstrap']}), "
+        f"q95(|t*|)={wcr_ols_webb['q95_abs_t_star']:.2f}",
+        "RESULT",
+    )
+    print_status(
+        f"  WCR-t WLS (G=5, Webb): t_obs={wcr_wls_webb['t_obs_cr1']:.2f}, "
+        f"p={wcr_wls_webb['p_value_two_tailed']:.4f} "
+        f"({wcr_wls_webb['n_exceedances_ge']}/{wcr_wls_webb['n_bootstrap']}), "
+        f"q95(|t*|)={wcr_wls_webb['q95_abs_t_star']:.2f}",
+        "RESULT",
+    )
+
+    # --- 4. Station-era block bootstrap & WCR-t on G=10 station-era clusters ---
+    print_status("--- Station-era block bootstrap & WCR-t (G=10) ---", "INFO")
     era_ids = assign_era(jd)
+    st_era_clusters = np.array([f"{s}_{e}" for s, e in zip(st, era_ids)])
+    wcr_era_ols = wild_cluster_bootstrap_wcr_t(
+        y, X, st_era_clusters, observation_weights=None,
+        n_bootstrap=n_boot, weight_scheme="webb", seed=seed + 14,
+        target_idx=0, scale_factor=ETA_SCALE_FACTOR,
+    )
+    wcr_era_wls = wild_cluster_bootstrap_wcr_t(
+        y, X, st_era_clusters, observation_weights=wls_weights,
+        n_bootstrap=n_boot, weight_scheme="webb", seed=seed + 15,
+        target_idx=0, scale_factor=ETA_SCALE_FACTOR,
+    )
+    print_status(
+        f"  WCR-t station-era (G={wcr_era_wls['n_clusters']}): "
+        f"OLS p={wcr_era_ols['p_value_two_tailed']:.4f} (t={wcr_era_ols['t_obs_cr1']:.2f}), "
+        f"WLS p={wcr_era_wls['p_value_two_tailed']:.4f} (t={wcr_era_wls['t_obs_cr1']:.2f})",
+        "RESULT",
+    )
     era_boot = block_bootstrap_station_era(
         y, X, st, era_ids,
         n_bootstrap=5000,
@@ -237,21 +294,19 @@ def run_wild_cluster_bootstrap(verbose=False):
     print_status(f"  wild_SE / cluster_SE  = {se_ratio_wild_to_cr:.3f}", "RESULT")
     print_status(f"  era_SE / cluster_SE   = {se_ratio_era_to_cr:.3f}", "RESULT")
 
-    if se_ratio_wild_to_cr > 1.1:
-        diag = (
-            "Wild bootstrap standard error exceeds analytical cluster-robust; "
-            "the headline cluster-robust significance may be anti-conservative."
-        )
-    elif se_ratio_wild_to_cr < 0.9:
-        diag = (
-            "Wild bootstrap standard error is smaller than analytical cluster-robust; "
-            "analytical SEs appear conservative."
-        )
-    else:
-        diag = (
-            "Wild bootstrap and analytical cluster-robust standard errors agree "
-            "to within 10%; small-G bias in analytical SEs is modest."
-        )
+    diag = (
+        f"Under G={n_clusters} severely imbalanced station clusters (Grasse carries "
+        f"{100.0 * wcr_ols_webb['cluster_observation_shares']['Grasse']:.1f}% of shots and "
+        f"{100.0 * wcr_wls_webb['cluster_weight_shares']['Grasse']:.1f}% of hardware-WLS weight), "
+        f"unstudentized unrestricted WCU wild bootstrap SEs are smaller than analytical CR1 SEs "
+        f"(ratio {se_ratio_wild_to_cr:.3f}, reflecting the missing sqrt(G/(G-1)) scaling and lack of "
+        "null imposition/studentization, which over-rejects under cluster imbalance). Conversely, "
+        "restricted-null studentized WCR-t exhibits MacKinnon & Webb (2017) severe-imbalance power "
+        f"loss at G={n_clusters} (OLS p={wcr_ols_webb['p_value_two_tailed']:.3f}, "
+        f"WLS p={wcr_wls_webb['p_value_two_tailed']:.3f}; tightening to "
+        f"WLS p={wcr_era_wls['p_value_two_tailed']:.3f} across G={wcr_era_wls['n_clusters']} "
+        "station-era clusters). Both WCU intervals and WCR-t p-values are reported together."
+    )
     print_status(f"  {diag}", "INFO")
 
     # --- Result packaging ---
@@ -314,6 +369,14 @@ def run_wild_cluster_bootstrap(verbose=False):
             "noise_calibration": hardware_calibration,
             "method_note": "Exact fixed-design weighted wild cluster bootstrap; hardware-era scales are plug-in nuisance parameters.",
         },
+        "wild_cluster_bootstrap_wcr_t": {
+            "unweighted_ols_webb": wcr_ols_webb,
+            "unweighted_ols_rademacher": wcr_ols_rad,
+            "hardware_wls_webb": wcr_wls_webb,
+            "hardware_wls_rademacher": wcr_wls_rad,
+            "station_era_ols_webb": wcr_era_ols,
+            "station_era_wls_webb": wcr_era_wls,
+        },
         "station_era_block_bootstrap": {
             "n_bootstrap": era_boot["n_bootstrap"],
             "n_blocks": era_boot["n_blocks"],
@@ -328,11 +391,11 @@ def run_wild_cluster_bootstrap(verbose=False):
         "interpretation": {
             "small_g_diagnostic": diag,
             "headline_recommendation": (
-                "Report wild cluster bootstrap (Webb) as co-primary uncertainty "
-                "companion to analytical cluster-robust SE.  The Webb-weight wild "
-                "bootstrap is specifically designed for G ≈ 5 and provides "
-                "asymptotically valid inference under heteroskedasticity and "
-                "intra-cluster correlation without relying on large-G normality."
+                "Report restricted-null studentized WCR-t p-values alongside WCU "
+                "percentile intervals. With G=5 stations dominated by Grasse (73.7% "
+                "of shots, 84.7% of WLS weight), unstudentized WCU is anti-conservative "
+                "while G=5 WCR-t suffers severe-imbalance power loss (MacKinnon & Webb "
+                "2017); reporting both makes the small-G inferential envelope transparent."
             ),
         },
     }

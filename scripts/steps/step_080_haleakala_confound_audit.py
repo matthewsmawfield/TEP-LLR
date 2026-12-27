@@ -207,13 +207,17 @@ def run(df):
         "extreme_bin_audit": bins,
         "within_station_solar_slopes": within,
         "era_confound_verdict": (
-            "The idx>0.9 extreme bin contains only the 1989-91 epochs; its "
-            "positive eta persists ex-Haleakala (+1.3e-3, Grasse-dominated), "
-            "so the Step-023 bin contrast is an era-composition effect. The "
-            "joint within-station solar slope is negative (-5.0e-4 +- "
-            "2.5e-4), opposite to the bin-implied direction, so solar-cycle "
-            "conditioning does not account for the Haleakala sign flip; the "
-            "station's conditioned excess remains +3.8e-3 +- 1.5e-3 (~2.6sig)."
+            f"The idx>0.9 extreme bin contains only the 1989-91 epochs; its "
+            f"positive eta persists ex-Haleakala "
+            f"({bins['high_idx_gt_0.9_excl_haleakala']['eta']:+.2e}, "
+            f"Grasse-dominated), so the Step-023 bin contrast is an "
+            f"era-composition effect. The joint within-station solar slope is "
+            f"negative ({b_sol:+.1e} +- {b_sol_err:.1e}), opposite to the "
+            f"bin-implied direction, so solar-cycle conditioning does not "
+            f"account for the Haleakala sign flip; the station's conditioned "
+            f"excess remains {station_slopes['Haleakala']['eta_at_idx0']:+.1e} "
+            f"+- {station_slopes['Haleakala']['eta_err']:.1e} "
+            f"({station_slopes['Haleakala']['snr']:.1f}sig), consistent with noise."
         ),
     }
     return results

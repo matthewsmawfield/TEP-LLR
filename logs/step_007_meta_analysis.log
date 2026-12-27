@@ -1,18 +1,20 @@
-[12:55:36] ═══ Meta-Analysis of INPOP19a and DE430 Results
-[12:55:36] ═══ ================================================================================
-[12:55:36]     Sigma Outlier Detection: median=-0.000, MAD=0.027, sigma=0.040
-[12:55:36]       Threshold=0.239 (6.0σ), Count=762
-[12:55:36]     INPOP19a (from step_003): η = -2.839e-04 ± 6.062e-05 (4.68σ), r = -0.02935
-[12:55:36]     DE430 (from step_006): η = -8.652e-04 ± 1.178e-04 (7.34σ), r = -0.00675
-[12:55:36]     Sign consistency: True
-[12:55:36]     INPOP19a weight: 0.967 (baseline: 35.5 years)
-[12:55:36]     DE430 weight:   0.033 (baseline: 4.5 years)
-[12:55:36]     Meta-Analysis Results:
-[12:55:36]       Combined η (statistical only): -3.029e-04 ± 5.877e-05 (5.15σ)
-[12:55:36]       Systematic uncertainty: 5.813e-04
-[12:55:36]       Combined η (total uncertainty): -3.029e-04 ± 5.843e-04 (0.52σ)
-[12:55:36]       Sign consistency: both ephemerides show same sign (qualitative check)
-[12:55:36] ✓   Meta-Analysis Complete
-[12:55:36]     Primary result: η = -3.029e-04 ± 5.843e-04 (0.52σ)
-[12:55:36] Results saved to results/outputs/step_007_meta_analysis.json
-[12:55:36] ✓   Step 007 Complete
+[12:17:55] ═══ Meta-Analysis of INPOP19a and DE430 Results
+[12:17:55] ═══ ================================================================================
+[12:17:55]     Sigma Outlier Detection: median=-0.000, MAD=0.027, sigma=0.040
+[12:17:55]       Threshold=0.239 (6.0σ), Count=762
+[12:17:55]     Sigma Outlier Detection: median=0.022, MAD=0.033, sigma=0.050
+[12:17:55]       Threshold=0.297 (6.0σ), Count=37
+[12:17:55]     INPOP19a (from step_003): η = -2.839e-04 ± 6.062e-05 (4.68σ), r = -0.02935
+[12:17:55]     DE430 (from step_006): η = -8.652e-04 ± 1.178e-04 (7.34σ), r = -0.10812
+[12:17:55]     Sign consistency: True
+[12:17:55]     INPOP19a weight: 0.967 (baseline: 35.5 years)
+[12:17:55]     DE430 weight:   0.033 (baseline: 4.5 years)
+[12:17:55]     Meta-Analysis Results:
+[12:17:55]       Combined η (statistical only): -3.029e-04 ± 5.877e-05 (5.15σ)
+[12:17:55]       Systematic uncertainty: 5.813e-04
+[12:17:55]       Combined η (total uncertainty): -3.029e-04 ± 5.843e-04 (0.52σ)
+[12:17:55]       Sign consistency: both ephemerides show same sign (qualitative check)
+[12:17:55] ✓   Meta-Analysis Complete
+[12:17:55]     Primary result: η = -3.029e-04 ± 5.843e-04 (0.52σ)
+[12:17:55] Results saved to results/outputs/step_007_meta_analysis.json
+[12:17:55] ✓   Step 007 Complete

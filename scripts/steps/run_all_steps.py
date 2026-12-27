@@ -3,7 +3,7 @@
 TEP-LLR: Full Canonical Analysis Pipeline
 ==========================================
 
-Executes the complete 99-script LLR analysis pipeline in sequence.
+Executes the complete 100-script LLR analysis pipeline in sequence.
 Every step writes a JSON output to results/outputs/ and a detailed
 log to logs/.  Steps are fail-fast: execution halts on the first
 failure so that downstream steps do not consume stale data.
@@ -563,6 +563,10 @@ def main() -> None:
         #        LMS non-PKT mantle conductivity symmetry & depth horizon,
         #        and NGLR-1 single-CCR dispersion & eastern-limb leverage.
         "step_093_blue_ghost_mission1_audit.py",
+        # 093b — EUROLAS/EDC CRDv2 normal-point inventory and synodic-phase
+        #        sensitivity audit for the single-cube NGLR-1 target; this is
+        #        a prospective-gating audit, not a detection claim.
+        "step_093b_eurolas_nglr1_crd_audit.py",
     ]
 
     run_pipeline("Full Canonical", steps, stop_on_failure=True)

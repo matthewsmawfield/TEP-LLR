@@ -1,13 +1,13 @@
 {
   "step_id": "step_075",
   "status": "PASS",
-  "eta_headline": -0.000349861223956453,
+  "eta_headline": -0.0003498612239564529,
   "eta_headline_error": 3.103692178377493e-05,
   "gr_null_test": {
     "gr_eta_expected": 0.0,
-    "eta_measured": -0.000349861223956453,
+    "eta_measured": -0.0003498612239564529,
     "eta_error": 3.103692178377493e-05,
-    "z_score_vs_gr": 11.27242019662365,
+    "z_score_vs_gr": 11.272420196623646,
     "p_value_two_tailed": 0.0,
     "gr_rejected_at_5sigma": true,
     "gr_rejected_at_3sigma": true,
@@ -26,26 +26,56 @@
   },
   "joint_beta_gamma_contour": {
     "beta_best_fit": 0.9999125346940109,
-    "beta_error_joint": 6.82891488866497e-06,
+    "beta_error_joint": 9.657544051841554e-06,
     "gamma_best_fit": 1.0,
-    "gamma_error_joint": 1.6263455967290594e-05,
+    "gamma_error_joint": 2.3e-05,
     "chi2_min": 0.0,
-    "grid_chi2_min_sanity_check": 0.28366291282968387,
-    "gr_chi2": 127.06745708924875,
+    "grid_chi2_min_sanity_check": 0.2836629128296804,
+    "gr_chi2": 127.06745708924866,
     "gr_inside_68_percent": false,
     "gr_inside_95_percent": false,
     "gr_inside_99_percent": false,
-    "conclusion": "Joint (\u03b2,\u03b3) best fit: \u03b2=0.999913 \u00b1 6.83e-06, \u03b3=1.000000 \u00b1 1.63e-05. GR (\u03b2=\u03b3=1) has \u0394chi\u00b2=127.1. GR is outside 99% contour \u2014 rejected at >3\u03c3."
+    "conclusion": "Joint (\u03b2,\u03b3) best fit: \u03b2=0.999913 \u00b1 9.66e-06, \u03b3=1.000000 \u00b1 2.30e-05. GR (\u03b2=\u03b3=1) has \u0394chi\u00b2=127.1. GR is outside 99% contour \u2014 rejected at >3\u03c3."
+  },
+  "bertotti_2003_centered": {
+    "gamma_cassini": 1.000021,
+    "gamma_cassini_error": 2.3e-05,
+    "beta_given_gamma_test": {
+      "beta_implied": 0.9999177846940109,
+      "beta_error": 9.657544051841554e-06,
+      "gamma_assumed": 1.000021,
+      "gamma_error": 2.3e-05,
+      "z_score_vs_beta_1": 8.51306559387495,
+      "p_value_two_tailed": 0.0,
+      "beta_1_rejected_at_5sigma": true,
+      "beta_1_rejected_at_3sigma": true,
+      "conclusion": "Given \u03b3 = 1.000021 \u00b1 2.30e-05 (Cassini), the LLR \u03b7 implies \u03b2 = 0.999918 \u00b1 0.000010. This deviates from GR (\u03b2=1) at 8.51\u03c3 (p = 0.00e+00)."
+    },
+    "joint_beta_gamma_contour": {
+      "beta_best_fit": 0.9999177846940109,
+      "beta_error_joint": 9.657544051841554e-06,
+      "gamma_best_fit": 1.000021,
+      "gamma_error_joint": 2.3e-05,
+      "chi2_min": 0.0,
+      "grid_chi2_min_sanity_check": 0.28366291282462786,
+      "gr_chi2": 127.90110548244724,
+      "gr_inside_68_percent": false,
+      "gr_inside_95_percent": false,
+      "gr_inside_99_percent": false,
+      "conclusion": "Joint (\u03b2,\u03b3) best fit: \u03b2=0.999918 \u00b1 9.66e-06, \u03b3=1.000021 \u00b1 2.30e-05. GR (\u03b2=\u03b3=1) has \u0394chi\u00b2=127.9. GR is outside 99% contour \u2014 rejected at >3\u03c3."
+    }
   },
   "ppn_parameter_constraints": {
     "gamma_cassini": 1.0,
+    "gamma_cassini_convention": "GR-centered sensitivity (\u03b3 = 1.0 \u00b1 2.3e-5); empirical Bertotti et al. (2003) \u03b3 = 1.000021 \u00b1 2.3e-5 reported in bertotti_2003_centered",
+    "gamma_cassini_bertotti_2003": 1.000021,
     "gamma_cassini_error": 2.3e-05,
     "alpha_1": 0.0,
     "alpha_2": 0.0,
     "xi": 0.0,
     "zeta_1": 0.0,
     "zeta_2": 0.0,
-    "constraint_source": "Cassini 2003 (Bertotti et al.), LLR Nordtvedt"
+    "constraint_source": "Cassini 2003 (Bertotti et al. 2003, Nature 425, 374), LLR Nordtvedt"
   },
-  "interpretation": "This step tests whether the LLR signal requires modified gravity in the standard PPN framework, completely independent of TEP. The measured \u03b7 = -3.499e-04 \u00b1 3.104e-05 yields a PPN-interpreted \u03b2 = 0.99991 \u00b1 0.00001. If \u03b2 deviates from 1, scalar-tensor theories are implicated regardless of whether the underlying mechanism is TEP or another framework."
+  "interpretation": "This step tests whether the LLR signal requires modified gravity in the standard PPN framework, completely independent of TEP. The measured \u03b7 = -3.499e-04 \u00b1 3.104e-05 yields a PPN-interpreted \u03b2 = 0.999913 \u00b1 9.66e-06 (GR-centered \u03b3 = 1.0 \u00b1 2.3e-5; joint contour marginal error identical at \u00b1 9.66e-06), or \u03b2 = 0.999918 \u00b1 9.66e-06 when centered on Bertotti et al. (2003) \u03b3 = 1.000021 \u00b1 2.3e-5."
 }

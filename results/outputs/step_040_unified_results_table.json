@@ -2,63 +2,63 @@
     "step_id": "step_040",
     "status": "PASS",
     "metadata": {
-        "generated_at": "2026-12-06T12:57:20.240193",
+        "generated_at": "2026-12-27T12:59:36.727670",
         "step_id": "step_040",
         "purpose": "Consolidate all statistical measures with consistent reporting"
     },
     "primary_estimands": {
         "note": "Primary estimand is the precision-weighted full-systematic WLS from step_050. It uses all 25,445 observations, organically down-weighting high-variance epochs without excising any data. Cook's Distance excision and full-systematic OLS (no excision) are reported as secondary robustness and sensitivity bounds.",
         "precision_weighted_full_systematic": {
-            "eta": -0.000349861223956453,
+            "eta": -0.0003498612239564529,
             "eta_error": 3.103692178377493e-05,
-            "snr": 11.27242019662365,
-            "snr_cluster": 10.318228176512937,
+            "snr": 11.272420196623646,
+            "snr_cluster": 14.252139081736328,
             "n_obs": 25445,
             "method": "Full-systematic WLS with 1/\u03c3\u00b2 per-station weights on cosD + cos2D + sin_m + cos_m + sin_y + cos_y + const",
             "source": "step_050_corrected_tep_analysis",
             "status": "PRIMARY HEADLINE ESTIMAND \u2014 uses every observation; no data deleted"
         },
         "cooks_excised_full_systematic": {
-            "eta": -0.00037292064754983016,
+            "eta": -0.00037292064754983054,
             "eta_error": 4.982053615291324e-05,
-            "snr": 7.485279692800411,
-            "snr_cluster": 8.268460926981199,
+            "snr": 7.485279692800418,
+            "snr_cluster": 4.179764998013234,
             "n_obs": 23833,
             "method": "Full-systematic OLS with Cook's Distance excision (D > 4/n) on cosD + cos2D + sin_m + cos_m + sin_y + cos_y + const",
             "source": "step_050_corrected_tep_analysis",
             "status": "SECONDARY ROBUSTNESS CHECK \u2014 confirms signal persists after removing 1,608 high-leverage points"
         },
         "full_systematic_ols": {
-            "eta": -0.00038094616158064313,
+            "eta": -0.00038094616158064324,
             "eta_error": 6.619820884869792e-05,
-            "snr": 5.754629440976728,
+            "snr": 5.7546294409767285,
             "n_obs": 25445,
             "method": "OLS with full systematic model (cosD + cos2D + sin_m + cos_m + sin_y + cos_y + const)",
             "source": "step_050_corrected_tep_analysis",
             "status": "SYSTEMATIC-CONTROLLED SENSITIVITY - upper bound; most leverage-sensitive"
         },
         "ar1_gls_full_model": {
-            "eta": -0.0004256432068781324,
-            "eta_error": 9.985911022090854e-05,
-            "snr": 4.262437407428562,
+            "eta": -0.0004256432068781325,
+            "eta_error": 2.2199025338973577e-05,
+            "snr": 19.17395923373513,
             "n_obs": 25445,
             "method": "Full-model AR(1) GLS with Cochrane-Orcutt on full design matrix + cluster-robust SE (by station)",
             "source": "step_050_corrected_tep_analysis",
             "status": "ROBUSTNESS CHECK - accounts for temporal autocorrelation with systematic controls"
         },
         "ar1_gls_cosd_only": {
-            "eta": -0.0002961697915947472,
-            "eta_error": 9.508749573025481e-05,
-            "snr": 3.114708083541549,
+            "eta": -0.0002961697915947476,
+            "eta_error": 3.28593436358095e-05,
+            "snr": 9.013259512341179,
             "n_obs": 25445,
             "method": "cosD-only AR(1) GLS with Cochrane-Orcutt + cluster-robust SE (by station)",
             "source": "step_003_statistical_analysis",
             "status": "COMPARISON - cosD-only; superseded by full-systematic model"
         },
         "full_sample_ols": {
-            "eta": -0.0002839162589529285,
+            "eta": -0.00028391625895292887,
             "eta_error": 6.062193120934533e-05,
-            "snr": 4.683391856529319,
+            "snr": 4.683391856529325,
             "n_obs": 25445,
             "method": "cosD-only OLS with 6\u03c3-equivalent (MAD-based) outlier cleaning (step_003)",
             "source": "step_003_statistical_analysis",
@@ -104,9 +104,9 @@
     "inclusion_proxies": {
         "note": "Controlled proxies for \u03b7_dynamical on real INPOP residuals; not a full INPOP/DE430 integrator refit.",
         "keplerian_partialing": {
-            "eta": -0.00038369829527901627,
+            "eta": -0.0003836982952790168,
             "eta_error": 6.619135460508669e-05,
-            "snr": 5.79680379058944,
+            "snr": 5.796803790589448,
             "method": "Keplerian basis {cos(M), sin(M)} on real INPOP residuals, then full-systematic cos(D) recovery",
             "keplerian_only_r2": 0.000923070318495478,
             "post_kepler_rms_mm": 61.63869865290033,
@@ -114,9 +114,9 @@
             "status": "INCLUSION PROXY - \u03b7 after Keplerian partialing"
         },
         "joint_with_kepler_terms": {
-            "eta": -0.0004327900469714799,
+            "eta": -0.00043279004697147994,
             "eta_error": 6.697693540591533e-05,
-            "snr": 6.461777391702761,
+            "snr": 6.461777391702762,
             "method": "Full systematic model with cos(M), sin(M) added",
             "source": "step_050_corrected_tep_analysis",
             "status": "INCLUSION PROXY - joint Keplerian + synodic fit"
@@ -291,11 +291,11 @@
         ]
     },
     "effect_size_analysis": {
-        "primary_eta": -0.000349861223956453,
-        "predicted_amplitude_mm": 4.548195911433889,
+        "primary_eta": -0.0003498612239564529,
+        "predicted_amplitude_mm": 4.548195911433888,
         "residual_rms_mm": 61.66821634687498,
-        "effect_size_r_squared": 0.005439457053804694,
-        "variance_explained_percent": 0.5439457053804694,
+        "effect_size_r_squared": 0.0054394570538046924,
+        "variance_explained_percent": 0.5439457053804693,
         "interpretation": "Small effect size but statistically significant due to large N"
     },
     "power_analysis_correction": {
@@ -437,9 +437,9 @@
             "method": "Pearson correlation"
         },
         "ols_regression": {
-            "eta": -0.0002839162589529285,
+            "eta": -0.00028391625895292887,
             "eta_error": 6.062193120934533e-05,
-            "snr_ols": 4.683391856529319,
+            "snr_ols": 4.683391856529325,
             "interpretation": "Inflated by heavy-tailed 1980s PMT variance"
         },
         "leverage_excised": {
@@ -454,7 +454,7 @@
             "snr": 4.172737299417781,
             "interpretation": "Consistent with leverage-excised OLS"
         },
-        "primary_reported_snr": 11.27242019662365,
+        "primary_reported_snr": 11.272420196623646,
         "rationale": "Precision-weighted full-systematic regression is the primary headline estimand because it retains every observation (N = 25,445) while objectively down-weighting epochs with higher station-specific variance. Cook's Distance excision is retained as a secondary robustness check: removing 1,608 high-leverage points yields a consistent central value and confirms that the detection is not driven by a small subset of influential observations. Full-systematic OLS (no excision) is reported as a sensitivity upper bound. All three full-systematic treatments agree within ~5% on \u03b7."
     }
 }

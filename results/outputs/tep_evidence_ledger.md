@@ -10,7 +10,7 @@ Strong residual-channel evidence for TEP with bounded station and source-level-r
 - eta: -3.499e-04
 - eta_error: 3.104e-05
 - snr: 11.27sigma
-- snr_cluster: 10.32sigma
+- snr_cluster: 14.25sigma
 - n_obs: 25445
 
 ### Uncertainty calibration (prediction intervals and η brackets)

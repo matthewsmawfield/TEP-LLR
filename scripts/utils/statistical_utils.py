@@ -967,7 +967,7 @@ def wild_cluster_bootstrap(
         beta_hat_target0 = float(beta_hat[target_idx])
         # Vectorised enumeration in blocks of full weight-space layers
         grid = np.array(list(itertools.product(weight_values, repeat=G)))
-        beta_boot = beta_hat_target0 + grid @ Atarget
+        beta_boot = beta_hat_target0 + np.sum(grid * Atarget, axis=1)
     else:
         beta_boot = np.empty(n_bootstrap, dtype=float)
 
@@ -1133,7 +1133,7 @@ def wild_cluster_bootstrap_fixed_design(
         import itertools
         enumeration_size = int(n_combinations)
         grid = np.array(list(itertools.product(values, repeat=G)))
-        beta_boot = beta_hat[target_idx] + grid @ score
+        beta_boot = beta_hat[target_idx] + np.sum(grid * score, axis=1)
     else:
         draws = rng.choice(values, size=(int(n_bootstrap), G), replace=True)
         beta_boot = beta_hat[target_idx] + np.einsum("ij,j->i", draws, score, optimize=False)
@@ -1188,6 +1188,158 @@ def wild_cluster_bootstrap_fixed_design(
             "ci_95_upper": float(ci95[1] / scale_factor),
             "ci_99_lower": float(ci99[0] / scale_factor),
             "ci_99_upper": float(ci99[1] / scale_factor),
+        },
+    }
+
+
+def wild_cluster_bootstrap_wcr_t(
+    y: np.ndarray,
+    X: np.ndarray,
+    cluster_ids: np.ndarray,
+    observation_weights: np.ndarray = None,
+    n_bootstrap: int = 10000,
+    weight_scheme: str = "webb",
+    seed: int = 42,
+    target_idx: int = 0,
+    scale_factor: float = 1.0,
+) -> dict:
+    """Restricted-null studentized wild cluster bootstrap (WCR-t).
+
+    Implements the Cameron, Gelbach & Miller (2008) / MacKinnon & Webb (2017)
+    restricted wild cluster bootstrap-t test for H0: beta[target_idx] = 0:
+      1. Estimate unrestricted OLS/WLS beta_hat and CR1 cluster-robust t_obs.
+      2. Estimate restricted model under H0: beta[target_idx] = 0 to get
+         restricted residuals u_tilde.
+      3. For each cluster weight vector v^(b) (exact enumeration when
+         len(values)^G <= max(4*n_bootstrap, 65536), else Monte Carlo),
+         generate y* = X beta_tilde + v_g u_tilde_g, refit the unrestricted
+         model beta* and its CR1 cluster-robust standard error SE_CR1*, and
+         evaluate t* = beta*_target / SE_CR1*_target.
+
+    Uses exact low-rank cluster score algebra (O(G k^2) per realization rather
+    than O(N)) verified against brute-force refits. Under severe cluster-size
+    imbalance with very small G (e.g. G=5 with one dominant cluster >70%),
+    WCR-t is conservative (MacKinnon & Webb 2017), contrasting with unstudentized
+    unrestricted WCU which over-rejects.
+    """
+    y = np.asarray(y, dtype=float)
+    X = np.asarray(X, dtype=float)
+    cluster_ids = np.asarray(cluster_ids)
+    n, k = X.shape
+    if observation_weights is None:
+        weights = np.ones(n, dtype=float)
+    else:
+        weights = np.asarray(observation_weights, dtype=float).copy()
+        if weights.shape != (n,) or not np.all(np.isfinite(weights)) or np.any(weights <= 0):
+            raise ValueError("observation_weights must contain one positive finite value per observation")
+        weights /= np.mean(weights)
+
+    clusters = np.unique(cluster_ids)
+    G = int(len(clusters))
+    if G < 2:
+        raise ValueError("wild_cluster_bootstrap_wcr_t requires at least 2 clusters")
+
+    cr1_factor = (G / (G - 1.0)) * ((n - 1.0) / max(n - k, 1))
+    sqrt_w = np.sqrt(weights)
+    Xw = X * sqrt_w[:, None]
+    yw = y * sqrt_w
+
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        Q = np.linalg.pinv(Xw.T @ Xw, rcond=1e-12, hermitian=True)
+        beta_hat = Q @ (Xw.T @ yw)
+        u_hat = y - X @ beta_hat
+
+    q_j = Q[target_idx]
+    cluster_masks = [cluster_ids == g for g in clusters]
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        s_obs = np.array([X[m].T @ (weights[m] * u_hat[m]) for m in cluster_masks])
+        qs_obs = s_obs @ q_j
+    se_cr1_obs = float(np.sqrt(cr1_factor * np.sum(qs_obs ** 2)))
+    beta_obs = float(beta_hat[target_idx])
+    t_obs = float(beta_obs / max(se_cr1_obs, 1e-30))
+
+    # Restricted fit under H0: beta[target_idx] = 0
+    keep_cols = [i for i in range(k) if i != target_idx]
+    Xr = X[:, keep_cols]
+    Xrw = Xr * sqrt_w[:, None]
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        beta_r = np.linalg.pinv(Xrw.T @ Xrw, rcond=1e-12, hermitian=True) @ (Xrw.T @ yw)
+        u_tilde = y - Xr @ beta_r
+
+    # Precompute cluster score vectors d_g = X_g' W_g u_tilde_g and blocks M_g = X_g' W_g X_g
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        d = np.array([X[m].T @ (weights[m] * u_tilde[m]) for m in cluster_masks])
+        M = np.array([(X[m] * weights[m, None]).T @ X[m] for m in cluster_masks])
+        dq = d @ q_j
+        Mq = np.einsum("gij,i->gj", M, q_j)
+
+    if weight_scheme == "rademacher":
+        values = np.array([-1.0, 1.0])
+    elif weight_scheme == "webb":
+        r32, r12 = np.sqrt(1.5), np.sqrt(0.5)
+        values = np.array([-r32, -1.0, -r12, r12, 1.0, r32])
+    else:
+        raise ValueError(f"weight_scheme must be 'rademacher' or 'webb', got {weight_scheme}")
+
+    n_combinations = len(values) ** G
+    use_exact = n_combinations <= max(4 * int(n_bootstrap), 65536)
+    enumeration_size = int(n_combinations) if use_exact else None
+    if use_exact:
+        import itertools
+        grid = np.array(list(itertools.product(values, repeat=G)), dtype=float)
+    else:
+        rng = np.random.default_rng(seed)
+        grid = rng.choice(values, size=(int(n_bootstrap), G), replace=True)
+
+    B = len(grid)
+    with np.errstate(over="ignore", divide="ignore", invalid="ignore"):
+        db = (grid @ d) @ Q.T
+        beta_j_star = db[:, target_idx]
+        qs_star = grid * dq[None, :] - db @ Mq.T
+    se_star = np.sqrt(cr1_factor * np.sum(qs_star ** 2, axis=1))
+    valid = se_star > 1e-30
+    t_star = np.zeros(B, dtype=float)
+    t_star[valid] = beta_j_star[valid] / se_star[valid]
+
+    # Count two-tailed exceedances |t*| >= |t_obs| with relative tie tolerance
+    tol = 1e-10 * max(abs(t_obs), 1.0)
+    abs_t_star = np.abs(t_star)
+    n_exceed_ge = int(np.sum(abs_t_star >= abs(t_obs) - tol))
+    n_exceed_gt = int(np.sum(abs_t_star > abs(t_obs) + tol))
+    if use_exact:
+        p_two = n_exceed_ge / enumeration_size
+        p_two_strict = n_exceed_gt / enumeration_size
+    else:
+        p_two = (n_exceed_ge + 1.0) / (B + 1.0)
+        p_two_strict = (n_exceed_gt + 1.0) / (B + 1.0)
+
+    total_w = float(np.sum(weights))
+    weight_shares = {str(g): float(np.sum(weights[m]) / total_w) for g, m in zip(clusters, cluster_masks)}
+    obs_shares = {str(g): float(np.mean(m)) for g, m in zip(clusters, cluster_masks)}
+
+    return {
+        "method": "WCR-t (restricted-null studentized wild cluster bootstrap)",
+        "weight_scheme": weight_scheme,
+        "exact_enumeration": bool(use_exact),
+        "enumeration_size": enumeration_size,
+        "n_bootstrap": int(B),
+        "n_clusters": G,
+        "beta_hat": beta_obs,
+        "se_cr1": se_cr1_obs,
+        "t_obs_cr1": t_obs,
+        "p_value_two_tailed": float(p_two),
+        "p_value_two_tailed_strict_gt": float(p_two_strict),
+        "n_exceedances_ge": n_exceed_ge,
+        "n_exceedances_gt": n_exceed_gt,
+        "q95_abs_t_star": float(np.percentile(abs_t_star, 95)),
+        "q99_abs_t_star": float(np.percentile(abs_t_star, 99)),
+        "cluster_observation_shares": obs_shares,
+        "cluster_weight_shares": weight_shares,
+        "max_cluster_weight_share": float(max(weight_shares.values())),
+        "scaled": {
+            "beta": float(beta_obs / scale_factor),
+            "se_cr1": float(se_cr1_obs / scale_factor),
+            "t_obs_cr1": t_obs,
         },
     }
 

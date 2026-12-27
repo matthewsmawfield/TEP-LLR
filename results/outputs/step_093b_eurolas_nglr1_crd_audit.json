@@ -1,0 +1,459 @@
+{
+  "step_id": "step_093b",
+  "step_name": "eurolas_nglr1_crd_audit",
+  "status": "PASS",
+  "scope": "Audit of the 70 EUROLAS Data Center (EDC) CRDv2 normal-point records for the single-cube Next Generation Lunar Retroreflector (NGLR-1, target ID 105) across 31 observing days (2025-03-04 to 2026-06-06), documenting WGL021 quality-control gating, exact DE440 midpoint-UTC 8-octant synodic phase coverage, interval-level (N=51) and day-clustered (N=31) Fisher sensitivities, and the common-ephemeris differential single-cube vs Apollo-array test protocol.",
+  "input_archive": {
+    "source": "EUROLAS Data Center (EDC, DGFI-TUM) CRDv2 normal-point archive (/en/data/npt2/)",
+    "local_csv": "data/eurolas_nglr1_2025_2026_inventory.csv",
+    "sha256": "59315601d1e1c6b2a3ae449918b34688f19e01f727eb61a384a911c4d2bc6116",
+    "ephemeris_kernel": "data/raw/de440.bsp",
+    "target_object": "NGLR-1, 105",
+    "crd_format_version": "CRDv2 (version 00)"
+  },
+  "inventory_summary": {
+    "n_edc_crdv2_records": 70,
+    "n_observing_days": 31,
+    "first_observation_utc": "2025-03-04 17:28:59",
+    "last_observation_utc": "2026-06-06 11:20:43",
+    "date_range": [
+      "2025-03-04",
+      "2026-06-06"
+    ],
+    "baseline_span_days": 459,
+    "synodic_lunations_spanned": 15.54,
+    "by_station_edc_records": {
+      "Apache_Point_70459501": 68,
+      "Wettzell_88341001": 2
+    },
+    "by_station_observing_days": {
+      "Apache_Point_70459501": 30,
+      "Wettzell_88341001": 1
+    },
+    "deduplicated_physical_intervals": {
+      "n_unique_pass_intervals": 51,
+      "by_station_unique_intervals": {
+        "Apache_Point_70459501": 49,
+        "Wettzell_88341001": 2
+      },
+      "max_unique_intervals_single_day": 8,
+      "max_unique_intervals_day": "2025-03-20",
+      "n_dual_ingested_2025_06_27_records": 19,
+      "dual_ingest_note": "19 Apache Point normal points from 2025-03-20 to 2025-05-19 were ingested twice on 2025-06-27 (batches 13:29:01 UTC [npt2/882512-882530] and 15:29:06 UTC [npt2/887777-887850]), yielding 51 distinct physical normal-point intervals within the 70-record EDC CRDv2 catalog.",
+      "median_normal_point_duration_s": 248.0,
+      "duration_range_s": [
+        104.0,
+        494.0
+      ]
+    },
+    "edc_ingestion_batches": {
+      "2025-03-27 07:32:35": 2,
+      "2025-06-27 13:29:01": 19,
+      "2025-06-27 15:29:06": 19,
+      "2025-12-23 13:30:57": 5,
+      "2026-02-07 13:32:13": 14,
+      "2026-04-24 13:28:49": 6,
+      "2026-08-26 13:29:37": 5
+    },
+    "object_counts": {
+      "NGLR-1, 105": 70
+    },
+    "version_counts": {
+      "00": 70
+    }
+  },
+  "quality_control_audit": {
+    "status_counts": {
+      "Warning": 70
+    },
+    "n_warning": 70,
+    "n_ok_validated": 0,
+    "warning_fraction": 1.0,
+    "edc_warning_code": "WGL021",
+    "edc_warning_definition": "Station-coordinate / reference-orbit residual check unvalidated in automated EDC CRDv2 quality control",
+    "metrological_implication": "All 70 NGLR-1 CRDv2 normal points currently carry EDC status Warning (WGL021) because the automated reference-orbit O-C residual validation against finalized selenocentric NGLR-1 target coordinates and station-coordinate reductions has not yet cleared routine ILRS/EDC closure. Direct ingestion into precision synodic regressions prior to WGL021 clearance would conflate unvalidated station/target coordinate offsets with physical range residuals; the archive is therefore inventoried and gated pending validated O-C reductions."
+  },
+  "synodic_phase_distribution": {
+    "phase_convention": "Exact astronomical true Sun-Moon ecliptic elongation p = D(t) / (2*pi) in [0, 1) from JPL DE440 (data/raw/de440.bsp) at each normal-point midpoint UTC timestamp (start + stop)/2, where p = 0 is New Moon (cos D = +1) and p = 0.5 is Full Moon (cos D = -1).",
+    "all_70_edc_records": {
+      "n": 70,
+      "phase_min": 0.089977,
+      "phase_max": 0.90796,
+      "octant_counts": {
+        "O1_[0.000,0.125)_0-45deg_new_to_waxing_crescent": 3,
+        "O2_[0.125,0.250)_45-90deg_waxing_crescent_to_first_quarter": 7,
+        "O3_[0.250,0.375)_90-135deg_first_quarter_to_waxing_gibbous": 4,
+        "O4_[0.375,0.500)_135-180deg_waxing_gibbous_to_full_moon": 8,
+        "O5_[0.500,0.625)_180-225deg_full_moon_to_waning_gibbous": 1,
+        "O6_[0.625,0.750)_225-270deg_waning_gibbous_to_third_quarter": 37,
+        "O7_[0.750,0.875)_270-315deg_third_quarter_to_waning_crescent": 8,
+        "O8_[0.875,1.000)_315-360deg_waning_crescent_to_new_moon": 2
+      },
+      "octant_count_vector": [
+        3,
+        7,
+        4,
+        8,
+        1,
+        37,
+        8,
+        2
+      ],
+      "n_occupied_octants": 8,
+      "n_total_octants": 8,
+      "empty_octants": [],
+      "cos_D_min": -0.933585,
+      "cos_D_max": 0.844404,
+      "mean_cos_D": -0.181076,
+      "mean_sin_D": -0.374257,
+      "rayleigh_R": 0.415761,
+      "circular_mean_phase": 0.678281,
+      "circular_mean_elongation_deg": 244.18,
+      "var_cos_D": 0.202117,
+      "sum_sq_centered_cos_D": 14.1482,
+      "vif_cosD_with_cos2D": 1.0244,
+      "projected_cosD_1sigma_mm_at_0p79_1p14mm": [
+        0.21,
+        0.303
+      ],
+      "projected_cosD_1sigma_with_cos2D_mm_at_0p79_1p14mm": [
+        0.213,
+        0.307
+      ],
+      "projected_paired_diff_1sigma_mm": [
+        0.451,
+        0.659
+      ],
+      "projected_snr_on_4p55mm_cosD_signal": [
+        15.01,
+        21.66
+      ],
+      "projected_snr_on_4p55mm_differential_null": [
+        6.91,
+        10.1
+      ]
+    },
+    "deduplicated_51_unique_intervals": {
+      "n": 51,
+      "phase_min": 0.089977,
+      "phase_max": 0.90796,
+      "octant_counts": {
+        "O1_[0.000,0.125)_0-45deg_new_to_waxing_crescent": 3,
+        "O2_[0.125,0.250)_45-90deg_waxing_crescent_to_first_quarter": 7,
+        "O3_[0.250,0.375)_90-135deg_first_quarter_to_waxing_gibbous": 4,
+        "O4_[0.375,0.500)_135-180deg_waxing_gibbous_to_full_moon": 4,
+        "O5_[0.500,0.625)_180-225deg_full_moon_to_waning_gibbous": 1,
+        "O6_[0.625,0.750)_225-270deg_waning_gibbous_to_third_quarter": 25,
+        "O7_[0.750,0.875)_270-315deg_third_quarter_to_waning_crescent": 5,
+        "O8_[0.875,1.000)_315-360deg_waning_crescent_to_new_moon": 2
+      },
+      "octant_count_vector": [
+        3,
+        7,
+        4,
+        4,
+        1,
+        25,
+        5,
+        2
+      ],
+      "n_occupied_octants": 8,
+      "n_total_octants": 8,
+      "empty_octants": [],
+      "cos_D_min": -0.933585,
+      "cos_D_max": 0.844404,
+      "mean_cos_D": -0.115174,
+      "mean_sin_D": -0.289497,
+      "rayleigh_R": 0.311566,
+      "circular_mean_phase": 0.689737,
+      "circular_mean_elongation_deg": 248.31,
+      "var_cos_D": 0.222678,
+      "sum_sq_centered_cos_D": 11.3566,
+      "vif_cosD_with_cos2D": 1.0004,
+      "projected_cosD_1sigma_mm_at_0p79_1p14mm": [
+        0.234,
+        0.338
+      ],
+      "projected_cosD_1sigma_with_cos2D_mm_at_0p79_1p14mm": [
+        0.234,
+        0.338
+      ],
+      "projected_paired_diff_1sigma_mm": [
+        0.503,
+        0.735
+      ],
+      "projected_snr_on_4p55mm_cosD_signal": [
+        13.45,
+        19.41
+      ],
+      "projected_snr_on_4p55mm_differential_null": [
+        6.19,
+        9.04
+      ]
+    },
+    "unique_31_observing_days": {
+      "n": 31,
+      "phase_min": 0.089977,
+      "phase_max": 0.90796,
+      "octant_counts": {
+        "O1_[0.000,0.125)_0-45deg_new_to_waxing_crescent": 2,
+        "O2_[0.125,0.250)_45-90deg_waxing_crescent_to_first_quarter": 4,
+        "O3_[0.250,0.375)_90-135deg_first_quarter_to_waxing_gibbous": 3,
+        "O4_[0.375,0.500)_135-180deg_waxing_gibbous_to_full_moon": 2,
+        "O5_[0.500,0.625)_180-225deg_full_moon_to_waning_gibbous": 1,
+        "O6_[0.625,0.750)_225-270deg_waning_gibbous_to_third_quarter": 14,
+        "O7_[0.750,0.875)_270-315deg_third_quarter_to_waning_crescent": 3,
+        "O8_[0.875,1.000)_315-360deg_waning_crescent_to_new_moon": 2
+      },
+      "octant_count_vector": [
+        2,
+        4,
+        3,
+        2,
+        1,
+        14,
+        3,
+        2
+      ],
+      "n_occupied_octants": 8,
+      "n_total_octants": 8,
+      "empty_octants": [],
+      "cos_D_min": -0.933585,
+      "cos_D_max": 0.844404,
+      "mean_cos_D": -0.0771,
+      "mean_sin_D": -0.268105,
+      "rayleigh_R": 0.278971,
+      "circular_mean_phase": 0.705434,
+      "circular_mean_elongation_deg": 253.96,
+      "var_cos_D": 0.260697,
+      "sum_sq_centered_cos_D": 8.0816,
+      "vif_cosD_with_cos2D": 1.0008,
+      "projected_cosD_1sigma_mm_at_0p79_1p14mm": [
+        0.278,
+        0.401
+      ],
+      "projected_cosD_1sigma_with_cos2D_mm_at_0p79_1p14mm": [
+        0.278,
+        0.401
+      ],
+      "projected_paired_diff_1sigma_mm": [
+        0.596,
+        0.872
+      ],
+      "projected_snr_on_4p55mm_cosD_signal": [
+        11.35,
+        16.37
+      ],
+      "projected_snr_on_4p55mm_differential_null": [
+        5.22,
+        7.63
+      ]
+    },
+    "delaunay_mean_elongation_51_unique_intervals": {
+      "n": 51,
+      "phase_min": 0.086039,
+      "phase_max": 0.887641,
+      "octant_counts": {
+        "O1_[0.000,0.125)_0-45deg_new_to_waxing_crescent": 1,
+        "O2_[0.125,0.250)_45-90deg_waxing_crescent_to_first_quarter": 9,
+        "O3_[0.250,0.375)_90-135deg_first_quarter_to_waxing_gibbous": 4,
+        "O4_[0.375,0.500)_135-180deg_waxing_gibbous_to_full_moon": 4,
+        "O5_[0.500,0.625)_180-225deg_full_moon_to_waning_gibbous": 2,
+        "O6_[0.625,0.750)_225-270deg_waning_gibbous_to_third_quarter": 24,
+        "O7_[0.750,0.875)_270-315deg_third_quarter_to_waning_crescent": 6,
+        "O8_[0.875,1.000)_315-360deg_waning_crescent_to_new_moon": 1
+      },
+      "octant_count_vector": [
+        1,
+        9,
+        4,
+        4,
+        2,
+        24,
+        6,
+        1
+      ],
+      "n_occupied_octants": 8,
+      "n_total_octants": 8,
+      "empty_octants": [],
+      "cos_D_min": -0.930615,
+      "cos_D_max": 0.857401,
+      "mean_cos_D": -0.09945,
+      "mean_sin_D": -0.293932,
+      "rayleigh_R": 0.3103,
+      "circular_mean_phase": 0.698075,
+      "circular_mean_elongation_deg": 251.31,
+      "var_cos_D": 0.204543,
+      "sum_sq_centered_cos_D": 10.4317,
+      "vif_cosD_with_cos2D": 1.0107,
+      "projected_cosD_1sigma_mm_at_0p79_1p14mm": [
+        0.245,
+        0.353
+      ],
+      "projected_cosD_1sigma_with_cos2D_mm_at_0p79_1p14mm": [
+        0.246,
+        0.355
+      ],
+      "projected_paired_diff_1sigma_mm": [
+        0.525,
+        0.767
+      ],
+      "projected_snr_on_4p55mm_cosD_signal": [
+        12.89,
+        18.6
+      ],
+      "projected_snr_on_4p55mm_differential_null": [
+        5.93,
+        8.67
+      ]
+    },
+    "provenance_vs_daily_csv_column": {
+      "n_unique_intervals_shifted_across_octant_boundaries": 9,
+      "n_total_unique_intervals": 51,
+      "note": "The archived CSV phase column is a daily 00:00 UTC mean-synodic approximation; evaluating true DE440 ecliptic elongation at midpoint UTC shifts 9 of 51 unique intervals across octant boundaries, placing 2025-09-18 12:21:56 UTC (p=0.8923) and 2025-10-18 12:51:37 UTC (p=0.9080) inside octant O8 [0.875, 1.000) and confirming all 8/8 octants are occupied.",
+      "shifted_intervals": [
+        {
+          "start_utc": "2025-04-09 06:30:36",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.362207,
+          "csv_octant": "O3",
+          "true_de440_phase": 0.38595,
+          "true_octant": "O4"
+        },
+        {
+          "start_utc": "2025-04-09 06:47:52",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.362207,
+          "csv_octant": "O3",
+          "true_de440_phase": 0.386332,
+          "true_octant": "O4"
+        },
+        {
+          "start_utc": "2025-09-18 12:21:56",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.848044,
+          "csv_octant": "O7",
+          "true_de440_phase": 0.892312,
+          "true_octant": "O8"
+        },
+        {
+          "start_utc": "2025-10-18 12:51:37",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.86394,
+          "csv_octant": "O7",
+          "true_de440_phase": 0.90796,
+          "true_octant": "O8"
+        },
+        {
+          "start_utc": "2025-11-09 05:41:34",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.60893,
+          "csv_octant": "O5",
+          "true_de440_phase": 0.643978,
+          "true_octant": "O6"
+        },
+        {
+          "start_utc": "2025-12-09 07:37:40",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.624826,
+          "csv_octant": "O5",
+          "true_de440_phase": 0.664757,
+          "true_octant": "O6"
+        },
+        {
+          "start_utc": "2025-12-24 00:50:05",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.132774,
+          "csv_octant": "O2",
+          "true_de440_phase": 0.124196,
+          "true_octant": "O1"
+        },
+        {
+          "start_utc": "2025-12-24 00:57:56",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.132774,
+          "csv_octant": "O2",
+          "true_de440_phase": 0.124373,
+          "true_octant": "O1"
+        },
+        {
+          "start_utc": "2026-02-09 13:00:17",
+          "site": "Apache Point, 70459501",
+          "csv_daily_phase": 0.724344,
+          "csv_octant": "O6",
+          "true_de440_phase": 0.750392,
+          "true_octant": "O7"
+        }
+      ]
+    },
+    "coverage_assessment": "Evaluated at exact midpoint UTC timestamps from DE440, observations populate all 8 of 8 synodic octants across p in [0.0900, 0.9080] (octant counts [3, 7, 4, 8, 1, 37, 8, 2] across all 70 records, [3, 7, 4, 4, 1, 25, 5, 2] across 51 unique intervals, and [2, 4, 3, 2, 1, 14, 3, 2] across 31 observing days, including two pre-New-Moon Apache Point intervals in O8 on 2025-09-18 and 2025-10-18). Across this distribution, cos(D) spans [-0.934, +0.844] with centered leverage sum((cos D - <cos D>)^2) = 11.36 across the 51 unique intervals (8.08 when conservatively clustered to 31 observing days, collapsing up to 8 same-night passes on 2025-03-20, and 14.15 across all 70 records) and negligible collinearity with the thermal cos(2D) harmonic (VIF = 1.000 interval-level, 1.001 day-clustered)."
+  },
+  "differential_single_cube_vs_apollo_protocol": {
+    "step93_context": {
+      "mare_crisium_lon_E_deg": 61.807,
+      "mare_crisium_lat_N_deg": 18.56,
+      "single_ccr_pulse_dispersion_ps_lt": 24.0,
+      "wettzell_np_precision_mm_range": [
+        0.79,
+        1.14
+      ],
+      "multi_ccr_array_thermal_libration_systematic_cosD_mm": [
+        1.8,
+        2.5
+      ],
+      "inpop19a_primary_synodic_residual_cosD_mm": -4.55,
+      "inpop19a_primary_synodic_residual_err_mm": 0.4
+    },
+    "observable_definition": "Delta_r_diff(t) = Delta_r_NGLR1(t; E) - Delta_r_Apollo(t; E)",
+    "error_assumptions_mm": {
+      "single_cube_nglr1_mm": [
+        0.79,
+        1.14
+      ],
+      "single_cube_nglr1_note": "Wettzell demonstrated single-cube normal-point precision (0.79-1.14 mm) applied as a proxy across the 49/51 Apache Point + 2/51 Wettzell archive.",
+      "multi_corner_apollo_mm": [
+        1.5,
+        2.2
+      ],
+      "multi_corner_apollo_note": "Assumed contemporaneous APOLLO/Wettzell multi-corner Apollo 11/14/15 normal-point precision (1.50-2.20 mm), giving quadrature differential precision 1.70-2.48 mm per paired interval."
+    },
+    "common_ephemeris_requirement": "Evaluate observed-minus-computed (O-C) normal-point residuals for single-cube NGLR-1 and multi-corner Apollo 11/14/15 arrays within the same ephemeris solution E (INPOP21a/25a or DE440/442) from contemporaneous Apache Point and Wettzell sessions once EDC WGL021 station-coordinate and selenocentric Mare Crisium tie validations clear.",
+    "common_mode_cancellations": [
+      "Common geocentric/selenocentric center-of-mass orbit and solar-radiation-pressure (SRP) dynamical modeling errors",
+      "Station clock, troposphere, and local monument biases on same-night Apache Point / Wettzell interleaved passes",
+      "True cislunar/synodic range perturbation (-4.55 +- 0.40 mm cos D in INPOP19a), which acts identically on single-cube and multi-corner targets"
+    ],
+    "isolated_differential_channel": "Isolates the multi-corner array optical-center thermal lensing and libration skew (1.8-2.5 mm cos D in Steps 064-SRP and 081): if the historical -4.55 mm cos D residual were an Apollo multi-corner array artifact, Delta_r_NGLR1 would vanish while Delta_r_diff would exhibit +4.55 mm cos D; conversely, under a genuine cislunar synodic residual, NGLR-1 retains the negative cos D signature while |Delta_r_diff| is bounded by the 1.8-2.5 mm array-thermal difference.",
+    "projected_precision_current_51_unique_intervals": {
+      "assumption": "Independent white-noise normal points across all 51 deduplicated intervals",
+      "single_target_nglr1_cosD_1sigma_mm": [
+        0.234,
+        0.338
+      ],
+      "paired_differential_nglr1_minus_apollo_cosD_1sigma_mm": [
+        0.503,
+        0.735
+      ],
+      "projected_snr_on_4p55mm_differential_null": [
+        6.19,
+        9.04
+      ]
+    },
+    "projected_precision_day_clustered_31_days": {
+      "assumption": "Conservative day-clustered floor treating each of the 31 observing days as one independent realization",
+      "single_target_nglr1_cosD_1sigma_mm": [
+        0.278,
+        0.401
+      ],
+      "paired_differential_nglr1_minus_apollo_cosD_1sigma_mm": [
+        0.596,
+        0.872
+      ],
+      "projected_snr_on_4p55mm_differential_null": [
+        5.22,
+        7.63
+      ]
+    },
+    "activation_gate": "Clearance of EDC WGL021 Warning status to validated OK normal points plus publication of finalized Mare Crisium selenocentric reflector coordinates."
+  }
+}

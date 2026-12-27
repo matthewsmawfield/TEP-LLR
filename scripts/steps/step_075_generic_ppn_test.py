@@ -40,11 +40,12 @@ from scripts.utils.llr_constants import ETA_SCALE_FACTOR
 from scripts.utils.logger import TEPLogger, set_step_logger, print_status
 
 
-# External PPN constraints from Cassini and light deflection
-# Cassini 2003: γ - 1 = (2.1 ± 2.3) × 10⁻⁵  (Bertotti et al. 2003)
-# Perihelion precession (Mercury) constrains (2 + 2γ - β)/3, but less tightly
-# than Cassini constrains γ.
-CASSINI_GAMMA = 1.0
+# External PPN constraints from Cassini solar conjunction (Bertotti et al. 2003):
+#   γ - 1 = (2.1 ± 2.3) × 10⁻⁵  ->  γ_Bertotti = 1.000021 ± 2.3 × 10⁻⁵
+# We evaluate both the GR-centered benchmark (γ = 1.0 ± 2.3 × 10⁻⁵) and the
+# empirical Bertotti et al. (2003) central value (γ = 1.000021 ± 2.3 × 10⁻⁵).
+CASSINI_GAMMA = 1.0  # GR-centered sensitivity benchmark
+CASSINI_GAMMA_BERTOTTI = 1.000021  # Bertotti et al. (2003) measured central value
 CASSINI_GAMMA_ERROR = 2.3e-5  # 1-sigma
 
 
@@ -140,8 +141,8 @@ def joint_beta_gamma_contour(eta, eta_err, gamma_cassini, gamma_err, n_grid=200)
     the Hessian at the minimum rather than a coarse grid that misses the
     narrow valley.
     """
-    # Analytical best fit
-    beta_best = 1.0 + eta / 4.0
+    # Analytical best fit: 4*beta - gamma - 3 = eta => beta = (eta + gamma + 3)/4
+    beta_best = (eta + float(gamma_cassini) + 3.0) / 4.0
     gamma_best = float(gamma_cassini)
     chi2_min = 0.0  # exact at minimum
 
@@ -156,13 +157,14 @@ def joint_beta_gamma_contour(eta, eta_err, gamma_cassini, gamma_err, n_grid=200)
     levels = {k: chi2_min + v for k, v in delta_chi2.items()}
     gr_inside = {k: bool(gr_chi2 <= v) for k, v in levels.items()}
 
-    # Covariance from Hessian at minimum
+    # Covariance from Hessian of chi² at minimum:
+    # Since chi² = -2 ln L, the Fisher matrix is F = 0.5 * H, so Cov = F^-1 = 2 * H^-1.
     # H = [[32, -8], [-8, 2]] / η_err²  +  [[0, 0], [0, 2]] / γ_err²
     H_11 = 32.0 / (eta_err ** 2)
     H_22 = 2.0 / (eta_err ** 2) + 2.0 / (gamma_err ** 2)
     H_12 = -8.0 / (eta_err ** 2)
     H = np.array([[H_11, H_12], [H_12, H_22]])
-    cov = np.linalg.inv(H)
+    cov = 2.0 * np.linalg.inv(H)
     beta_err = float(np.sqrt(cov[0, 0]))
     gamma_err_joint = float(np.sqrt(cov[1, 1]))
 
@@ -214,13 +216,22 @@ def run_generic_ppn_test() -> dict:
     gr_test = eval_gr_null(eta, eta_err)
     print_status(gr_test["conclusion"], "RESULT")
 
-    # 2. Test β = 1 given Cassini γ
+    # 2. Test β = 1 given GR-centered Cassini γ = 1.0 ± 2.3e-5
     beta_test = eval_beta_given_gamma(eta, eta_err, CASSINI_GAMMA, CASSINI_GAMMA_ERROR)
     print_status(beta_test["conclusion"], "RESULT")
 
-    # 3. Joint (β, γ) contour
+    # 3. Joint (β, γ) contour (GR-centered γ = 1.0 ± 2.3e-5)
     contour = joint_beta_gamma_contour(eta, eta_err, CASSINI_GAMMA, CASSINI_GAMMA_ERROR)
     print_status(contour["conclusion"], "RESULT")
+
+    # 4. Empirical Bertotti et al. (2003) centered sensitivity (γ = 1.000021 ± 2.3e-5)
+    beta_test_bertotti = eval_beta_given_gamma(
+        eta, eta_err, CASSINI_GAMMA_BERTOTTI, CASSINI_GAMMA_ERROR
+    )
+    contour_bertotti = joint_beta_gamma_contour(
+        eta, eta_err, CASSINI_GAMMA_BERTOTTI, CASSINI_GAMMA_ERROR
+    )
+    print_status("Bertotti et al. (2003) centered: " + contour_bertotti["conclusion"], "RESULT")
 
     # Composite verdict
     gr_rejected = gr_test["gr_rejected_at_3sigma"]
@@ -256,23 +267,32 @@ def run_generic_ppn_test() -> dict:
         "gr_null_test": gr_test,
         "beta_given_gamma_test": beta_test,
         "joint_beta_gamma_contour": contour,
+        "bertotti_2003_centered": {
+            "gamma_cassini": CASSINI_GAMMA_BERTOTTI,
+            "gamma_cassini_error": CASSINI_GAMMA_ERROR,
+            "beta_given_gamma_test": beta_test_bertotti,
+            "joint_beta_gamma_contour": contour_bertotti,
+        },
         "ppn_parameter_constraints": {
             "gamma_cassini": CASSINI_GAMMA,
+            "gamma_cassini_convention": "GR-centered sensitivity (γ = 1.0 ± 2.3e-5); empirical Bertotti et al. (2003) γ = 1.000021 ± 2.3e-5 reported in bertotti_2003_centered",
+            "gamma_cassini_bertotti_2003": CASSINI_GAMMA_BERTOTTI,
             "gamma_cassini_error": CASSINI_GAMMA_ERROR,
             "alpha_1": 0.0,
             "alpha_2": 0.0,
             "xi": 0.0,
             "zeta_1": 0.0,
             "zeta_2": 0.0,
-            "constraint_source": "Cassini 2003 (Bertotti et al.), LLR Nordtvedt",
+            "constraint_source": "Cassini 2003 (Bertotti et al. 2003, Nature 425, 374), LLR Nordtvedt",
         },
         "interpretation": (
             "This step tests whether the LLR signal requires modified gravity "
             "in the standard PPN framework, completely independent of TEP. "
             f"The measured η = {eta:.3e} ± {eta_err:.3e} yields a PPN-interpreted "
-            f"β = {beta_test['beta_implied']:.5f} ± {beta_test['beta_error']:.5f}. "
-            "If β deviates from 1, scalar-tensor theories are implicated regardless "
-            "of whether the underlying mechanism is TEP or another framework."
+            f"β = {beta_test['beta_implied']:.6f} ± {beta_test['beta_error']:.2e} "
+            f"(GR-centered γ = 1.0 ± 2.3e-5; joint contour marginal error identical at ± {contour['beta_error_joint']:.2e}), "
+            f"or β = {beta_test_bertotti['beta_implied']:.6f} ± {beta_test_bertotti['beta_error']:.2e} "
+            "when centered on Bertotti et al. (2003) γ = 1.000021 ± 2.3e-5."
         ),
     }
 

@@ -1,20 +1,24 @@
-[15:36:58] ═══ ═══ Step 074: Wild Cluster Bootstrap (small-G robustness) ═══
-[15:36:58]     Dataset: N=25,445 (removed 762 outliers)
-[15:36:58]       η (OLS)            = -3.8095e-04 ± 6.6198e-05 (5.75σ)
-[15:36:58]       η (cluster-robust) = -3.8095e-04 ± 5.8093e-05 (6.56σ)  G=5
-[15:36:58]     --- Wild cluster bootstrap (Webb 6-point) ---
-[15:36:58]       η = -3.8095e-04 ± 5.1957e-05 (7.33σ wild bootstrap)
-[15:36:58]       95% CI: [-4.7146e-04, -2.9043e-04] (p = 0.0001)
-[15:36:58]       η = -3.8095e-04 ± 5.2785e-05 (7.22σ Rademacher)
-[15:36:58]     --- Hardware-era WLS wild cluster bootstrap (Webb 6-point) ---
-[15:36:58]       η(WLS) = -3.4986e-04 ± 2.1955e-05 (15.94σ wild bootstrap)
-[15:36:58]       95% CI: [-3.8798e-04, -3.1175e-04]
-[15:36:58]     --- Station-era block bootstrap ---
-[15:37:04]       η = -3.8095e-04 ± 2.7567e-04 (1.38σ, 10 blocks)
-[15:37:04]       95% CI: [-1.2231e-03, -5.2809e-05]
-[15:37:04]     --- Small-G diagnostic ---
-[15:37:04]       wild_SE / cluster_SE  = 0.894
-[15:37:04]       era_SE / cluster_SE   = 4.745
-[15:37:04]       Wild bootstrap standard error is smaller than analytical cluster-robust; analytical SEs appear conservative.
-[15:37:04] Results saved to results/outputs/step_074_wild_cluster_bootstrap.json
-[15:37:04] ✓   Step 074 complete.
+[16:55:05] ═══ ═══ Step 074: Wild Cluster Bootstrap (small-G robustness) ═══
+[16:55:05]     Dataset: N=25,445 (removed 762 outliers)
+[16:55:05]       η (OLS)            = -3.8095e-04 ± 6.6198e-05 (5.75σ)
+[16:55:05]       η (cluster-robust) = -3.8095e-04 ± 5.8093e-05 (6.56σ)  G=5
+[16:55:05]     --- Wild cluster bootstrap (Webb 6-point) ---
+[16:55:05]       η = -3.8095e-04 ± 5.1957e-05 (7.33σ wild bootstrap)
+[16:55:05]       95% CI: [-4.7146e-04, -2.9043e-04] (p = 0.0001)
+[16:55:05]       η = -3.8095e-04 ± 5.2785e-05 (7.22σ Rademacher)
+[16:55:05]     --- Hardware-era WLS wild cluster bootstrap (Webb 6-point) ---
+[16:55:05]       η(WLS) = -3.4986e-04 ± 2.1955e-05 (15.94σ wild bootstrap)
+[16:55:05]       95% CI: [-3.8798e-04, -3.1175e-04]
+[16:55:05]     --- Restricted-null studentized wild cluster bootstrap (WCR-t) ---
+[16:55:05]       WCR-t OLS (G=5, Webb): t_obs=-6.56, p=0.2305 (1792/7776), q95(|t*|)=9.45
+[16:55:05]       WCR-t WLS (G=5, Webb): t_obs=-14.25, p=0.3295 (2562/7776), q95(|t*|)=32.12
+[16:55:05]     --- Station-era block bootstrap & WCR-t (G=10) ---
+[16:55:05]       WCR-t station-era (G=10): OLS p=0.1910 (t=-2.43), WLS p=0.0664 (t=-12.46)
+[16:55:14]       η = -3.8095e-04 ± 2.7567e-04 (1.38σ, 10 blocks)
+[16:55:14]       95% CI: [-1.2231e-03, -5.2809e-05]
+[16:55:14]     --- Small-G diagnostic ---
+[16:55:14]       wild_SE / cluster_SE  = 0.894
+[16:55:14]       era_SE / cluster_SE   = 4.745
+[16:55:14]       Under G=5 severely imbalanced station clusters (Grasse carries 73.7% of shots and 84.7% of hardware-WLS weight), unstudentized unrestricted WCU wild bootstrap SEs are smaller than analytical CR1 SEs (ratio 0.894, reflecting the missing sqrt(G/(G-1)) scaling and lack of null imposition/studentization, which over-rejects under cluster imbalance). Conversely, restricted-null studentized WCR-t exhibits MacKinnon & Webb (2017) severe-imbalance power loss at G=5 (OLS p=0.230, WLS p=0.329; tightening to WLS p=0.066 across G=10 station-era clusters). Both WCU intervals and WCR-t p-values are reported together.
+[16:55:14] Results saved to results/outputs/step_074_wild_cluster_bootstrap.json
+[16:55:14] ✓   Step 074 complete.

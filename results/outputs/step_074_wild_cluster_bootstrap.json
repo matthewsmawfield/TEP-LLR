@@ -45,20 +45,20 @@
         "weight_scheme": "webb",
         "n_bootstrap": 7776,
         "n_clusters": 5,
-        "eta": -0.0003498612239564529,
-        "eta_error": 2.1955203554697484e-05,
-        "snr": 15.935230255772211,
-        "ci_95_lower": -0.00038797608175701034,
-        "ci_95_upper": -0.0003117463661558955,
-        "ci_99_lower": -0.0003928747274655362,
-        "ci_99_upper": -0.0003068477204473697,
+        "eta": -0.00034986122395645313,
+        "eta_error": 2.195520355469737e-05,
+        "snr": 15.935230255772304,
+        "ci_95_lower": -0.00038797608175701045,
+        "ci_95_upper": -0.0003117463661558958,
+        "ci_99_lower": -0.00039287472746553625,
+        "ci_99_upper": -0.00030684772044737,
         "p_value_two_tailed": 0.0001286008230452675,
         "cluster_score_contributions": {
-            "APO": 7.148876466909881e-05,
-            "Grasse": -0.0002467154110716484,
-            "Haleakala": 8.265147366084225e-06,
-            "Matera": 5.63953728872548e-05,
-            "McDonald2": 0.00011056612614920622
+            "APO": 7.148876466909919e-05,
+            "Grasse": -0.00024671541107164645,
+            "Haleakala": 8.265147366084237e-06,
+            "Matera": 5.6395372887254804e-05,
+            "McDonald2": 0.00011056612614920631
         },
         "noise_calibration": {
             "APO:era0": {
@@ -114,6 +114,250 @@
         },
         "method_note": "Exact fixed-design weighted wild cluster bootstrap; hardware-era scales are plug-in nuisance parameters."
     },
+    "wild_cluster_bootstrap_wcr_t": {
+        "unweighted_ols_webb": {
+            "method": "WCR-t (restricted-null studentized wild cluster bootstrap)",
+            "weight_scheme": "webb",
+            "exact_enumeration": true,
+            "enumeration_size": 7776,
+            "n_bootstrap": 7776,
+            "n_clusters": 5,
+            "beta_hat": -0.004952300100548348,
+            "se_cr1": 0.0007552085772946294,
+            "t_obs_cr1": -6.557526290669112,
+            "p_value_two_tailed": 0.23045267489711935,
+            "p_value_two_tailed_strict_gt": 0.22968106995884774,
+            "n_exceedances_ge": 1792,
+            "n_exceedances_gt": 1786,
+            "q95_abs_t_star": 9.445587345963057,
+            "q99_abs_t_star": 10.623912814397672,
+            "cluster_observation_shares": {
+                "APO": 0.10198467282373748,
+                "Grasse": 0.7365690705443113,
+                "Haleakala": 0.026174101002161526,
+                "Matera": 0.013558655924543132,
+                "McDonald2": 0.12171349970524661
+            },
+            "cluster_weight_shares": {
+                "APO": 0.10198467282373748,
+                "Grasse": 0.7365690705443113,
+                "Haleakala": 0.026174101002161526,
+                "Matera": 0.013558655924543132,
+                "McDonald2": 0.12171349970524661
+            },
+            "max_cluster_weight_share": 0.7365690705443113,
+            "scaled": {
+                "beta": -0.00038094616158064216,
+                "se_cr1": 5.809296748420226e-05,
+                "t_obs_cr1": -6.557526290669112
+            }
+        },
+        "unweighted_ols_rademacher": {
+            "method": "WCR-t (restricted-null studentized wild cluster bootstrap)",
+            "weight_scheme": "rademacher",
+            "exact_enumeration": true,
+            "enumeration_size": 32,
+            "n_bootstrap": 32,
+            "n_clusters": 5,
+            "beta_hat": -0.004952300100548348,
+            "se_cr1": 0.0007552085772946294,
+            "t_obs_cr1": -6.557526290669112,
+            "p_value_two_tailed": 0.1875,
+            "p_value_two_tailed_strict_gt": 0.125,
+            "n_exceedances_ge": 6,
+            "n_exceedances_gt": 4,
+            "q95_abs_t_star": 8.942830194624259,
+            "q99_abs_t_star": 9.107242668237582,
+            "cluster_observation_shares": {
+                "APO": 0.10198467282373748,
+                "Grasse": 0.7365690705443113,
+                "Haleakala": 0.026174101002161526,
+                "Matera": 0.013558655924543132,
+                "McDonald2": 0.12171349970524661
+            },
+            "cluster_weight_shares": {
+                "APO": 0.10198467282373748,
+                "Grasse": 0.7365690705443113,
+                "Haleakala": 0.026174101002161526,
+                "Matera": 0.013558655924543132,
+                "McDonald2": 0.12171349970524661
+            },
+            "max_cluster_weight_share": 0.7365690705443113,
+            "scaled": {
+                "beta": -0.00038094616158064216,
+                "se_cr1": 5.809296748420226e-05,
+                "t_obs_cr1": -6.557526290669112
+            }
+        },
+        "hardware_wls_webb": {
+            "method": "WCR-t (restricted-null studentized wild cluster bootstrap)",
+            "weight_scheme": "webb",
+            "exact_enumeration": true,
+            "enumeration_size": 7776,
+            "n_bootstrap": 7776,
+            "n_clusters": 5,
+            "beta_hat": -0.004548195911433885,
+            "se_cr1": 0.00031912373892437057,
+            "t_obs_cr1": -14.25213908173646,
+            "p_value_two_tailed": 0.32947530864197533,
+            "p_value_two_tailed_strict_gt": 0.3287037037037037,
+            "n_exceedances_ge": 2562,
+            "n_exceedances_gt": 2556,
+            "q95_abs_t_star": 32.12033232687336,
+            "q99_abs_t_star": 58.34928316095546,
+            "cluster_observation_shares": {
+                "APO": 0.10198467282373748,
+                "Grasse": 0.7365690705443113,
+                "Haleakala": 0.026174101002161526,
+                "Matera": 0.013558655924543132,
+                "McDonald2": 0.12171349970524661
+            },
+            "cluster_weight_shares": {
+                "APO": 0.12344392518004811,
+                "Grasse": 0.847448074118894,
+                "Haleakala": 0.001936780786207724,
+                "Matera": 0.005034374128757368,
+                "McDonald2": 0.022136845786092933
+            },
+            "max_cluster_weight_share": 0.847448074118894,
+            "scaled": {
+                "beta": -0.00034986122395645264,
+                "se_cr1": 2.4547979917259275e-05,
+                "t_obs_cr1": -14.25213908173646
+            }
+        },
+        "hardware_wls_rademacher": {
+            "method": "WCR-t (restricted-null studentized wild cluster bootstrap)",
+            "weight_scheme": "rademacher",
+            "exact_enumeration": true,
+            "enumeration_size": 32,
+            "n_bootstrap": 32,
+            "n_clusters": 5,
+            "beta_hat": -0.004548195911433885,
+            "se_cr1": 0.00031912373892437057,
+            "t_obs_cr1": -14.25213908173646,
+            "p_value_two_tailed": 0.5,
+            "p_value_two_tailed_strict_gt": 0.4375,
+            "n_exceedances_ge": 16,
+            "n_exceedances_gt": 14,
+            "q95_abs_t_star": 22.987583555344056,
+            "q99_abs_t_star": 23.049334686436957,
+            "cluster_observation_shares": {
+                "APO": 0.10198467282373748,
+                "Grasse": 0.7365690705443113,
+                "Haleakala": 0.026174101002161526,
+                "Matera": 0.013558655924543132,
+                "McDonald2": 0.12171349970524661
+            },
+            "cluster_weight_shares": {
+                "APO": 0.12344392518004811,
+                "Grasse": 0.847448074118894,
+                "Haleakala": 0.001936780786207724,
+                "Matera": 0.005034374128757368,
+                "McDonald2": 0.022136845786092933
+            },
+            "max_cluster_weight_share": 0.847448074118894,
+            "scaled": {
+                "beta": -0.00034986122395645264,
+                "se_cr1": 2.4547979917259275e-05,
+                "t_obs_cr1": -14.25213908173646
+            }
+        },
+        "station_era_ols_webb": {
+            "method": "WCR-t (restricted-null studentized wild cluster bootstrap)",
+            "weight_scheme": "webb",
+            "exact_enumeration": false,
+            "enumeration_size": null,
+            "n_bootstrap": 10000,
+            "n_clusters": 10,
+            "beta_hat": -0.004952300100548348,
+            "se_cr1": 0.0020389353308825735,
+            "t_obs_cr1": -2.4288657053211664,
+            "p_value_two_tailed": 0.19098090190980901,
+            "p_value_two_tailed_strict_gt": 0.19098090190980901,
+            "n_exceedances_ge": 1909,
+            "n_exceedances_gt": 1909,
+            "q95_abs_t_star": 3.7105618719123847,
+            "q99_abs_t_star": 5.483262974196886,
+            "cluster_observation_shares": {
+                "APO_post2000": 0.10198467282373748,
+                "Grasse_1990s": 0.2018864216938495,
+                "Grasse_post2000": 0.4842994694438986,
+                "Grasse_pre1990": 0.05038317940656317,
+                "Haleakala_1990s": 0.0016113185301630968,
+                "Haleakala_pre1990": 0.024562782471998428,
+                "Matera_post2000": 0.013558655924543132,
+                "McDonald2_1990s": 0.0890941245824327,
+                "McDonald2_post2000": 0.029160935350756534,
+                "McDonald2_pre1990": 0.0034584397720573787
+            },
+            "cluster_weight_shares": {
+                "APO_post2000": 0.10198467282373748,
+                "Grasse_1990s": 0.2018864216938495,
+                "Grasse_post2000": 0.4842994694438986,
+                "Grasse_pre1990": 0.05038317940656317,
+                "Haleakala_1990s": 0.0016113185301630968,
+                "Haleakala_pre1990": 0.024562782471998428,
+                "Matera_post2000": 0.013558655924543132,
+                "McDonald2_1990s": 0.0890941245824327,
+                "McDonald2_post2000": 0.029160935350756534,
+                "McDonald2_pre1990": 0.0034584397720573787
+            },
+            "max_cluster_weight_share": 0.4842994694438986,
+            "scaled": {
+                "beta": -0.00038094616158064216,
+                "se_cr1": 0.0001568411792986595,
+                "t_obs_cr1": -2.4288657053211664
+            }
+        },
+        "station_era_wls_webb": {
+            "method": "WCR-t (restricted-null studentized wild cluster bootstrap)",
+            "weight_scheme": "webb",
+            "exact_enumeration": false,
+            "enumeration_size": null,
+            "n_bootstrap": 10000,
+            "n_clusters": 10,
+            "beta_hat": -0.004548195911433885,
+            "se_cr1": 0.00036496320670565053,
+            "t_obs_cr1": -12.462066936796967,
+            "p_value_two_tailed": 0.0663933606639336,
+            "p_value_two_tailed_strict_gt": 0.0663933606639336,
+            "n_exceedances_ge": 663,
+            "n_exceedances_gt": 663,
+            "q95_abs_t_star": 13.238398547758761,
+            "q99_abs_t_star": 17.91037234521829,
+            "cluster_observation_shares": {
+                "APO_post2000": 0.10198467282373748,
+                "Grasse_1990s": 0.2018864216938495,
+                "Grasse_post2000": 0.4842994694438986,
+                "Grasse_pre1990": 0.05038317940656317,
+                "Haleakala_1990s": 0.0016113185301630968,
+                "Haleakala_pre1990": 0.024562782471998428,
+                "Matera_post2000": 0.013558655924543132,
+                "McDonald2_1990s": 0.0890941245824327,
+                "McDonald2_post2000": 0.029160935350756534,
+                "McDonald2_pre1990": 0.0034584397720573787
+            },
+            "cluster_weight_shares": {
+                "APO_post2000": 0.12344392518004811,
+                "Grasse_1990s": 0.042964568529908896,
+                "Grasse_post2000": 0.8011524950779002,
+                "Grasse_pre1990": 0.003331010511084957,
+                "Haleakala_1990s": 0.0001192312496013764,
+                "Haleakala_pre1990": 0.0018175495366063474,
+                "Matera_post2000": 0.005034374128757368,
+                "McDonald2_1990s": 0.016204142524079004,
+                "McDonald2_post2000": 0.005303693759535342,
+                "McDonald2_pre1990": 0.0006290095024785849
+            },
+            "max_cluster_weight_share": 0.8011524950779002,
+            "scaled": {
+                "beta": -0.00034986122395645264,
+                "se_cr1": 2.807409282351158e-05,
+                "t_obs_cr1": -12.462066936796967
+            }
+        }
+    },
     "station_era_block_bootstrap": {
         "n_bootstrap": 5000,
         "n_blocks": 10,
@@ -126,7 +370,7 @@
         "se_ratio_to_cluster_robust": 4.745244237896944
     },
     "interpretation": {
-        "small_g_diagnostic": "Wild bootstrap standard error is smaller than analytical cluster-robust; analytical SEs appear conservative.",
-        "headline_recommendation": "Report wild cluster bootstrap (Webb) as co-primary uncertainty companion to analytical cluster-robust SE.  The Webb-weight wild bootstrap is specifically designed for G \u2248 5 and provides asymptotically valid inference under heteroskedasticity and intra-cluster correlation without relying on large-G normality."
+        "small_g_diagnostic": "Under G=5 severely imbalanced station clusters (Grasse carries 73.7% of shots and 84.7% of hardware-WLS weight), unstudentized unrestricted WCU wild bootstrap SEs are smaller than analytical CR1 SEs (ratio 0.894, reflecting the missing sqrt(G/(G-1)) scaling and lack of null imposition/studentization, which over-rejects under cluster imbalance). Conversely, restricted-null studentized WCR-t exhibits MacKinnon & Webb (2017) severe-imbalance power loss at G=5 (OLS p=0.230, WLS p=0.329; tightening to WLS p=0.066 across G=10 station-era clusters). Both WCU intervals and WCR-t p-values are reported together.",
+        "headline_recommendation": "Report restricted-null studentized WCR-t p-values alongside WCU percentile intervals. With G=5 stations dominated by Grasse (73.7% of shots, 84.7% of WLS weight), unstudentized WCU is anti-conservative while G=5 WCR-t suffers severe-imbalance power loss (MacKinnon & Webb 2017); reporting both makes the small-G inferential envelope transparent."
     }
 }

@@ -95,12 +95,20 @@ def meta_analysis_ephemerides(verbose=False):
         )
 
     df_de430 = pd.read_csv(de430_file)
-    de430_residuals = df_de430['residual_m'].values
-    de430_cos_elong = np.cos(df_de430['elongation_rad'].values)
+    de430_raw_residuals = df_de430['residual_m'].values
+    de430_raw_cos_elong = np.cos(df_de430['elongation_rad'].values)
+    with suppress_scipy_array_api_matmul_runtime_warning():
+        de430_raw_r, de430_raw_p = stats.pearsonr(de430_raw_residuals, de430_raw_cos_elong)
+
+    # Apply the same 6σ-equivalent MAD outlier mask used in Step 006 (N = 4,560)
+    out_de430 = detect_outliers_sigma(de430_raw_residuals, sigma_threshold=6.0)
+    df_de430_clean = df_de430[~out_de430]
+    de430_residuals = df_de430_clean['residual_m'].values
+    de430_cos_elong = np.cos(df_de430_clean['elongation_rad'].values)
     with suppress_scipy_array_api_matmul_runtime_warning():
         de430_r, de430_p = stats.pearsonr(de430_residuals, de430_cos_elong)
     baseline_de430 = float(
-        df_de430["date_julian_year"].max() - df_de430["date_julian_year"].min()
+        df_de430_clean["date_julian_year"].max() - df_de430_clean["date_julian_year"].min()
     )
 
     stats_de430 = {
@@ -111,7 +119,10 @@ def meta_analysis_ephemerides(verbose=False):
         'snr': de430_data['snr'],
         'baseline_years': baseline_de430,
         'r': float(de430_r) if de430_r is not None else None,
-        'p_value': float(de430_p) if de430_p is not None else None
+        'p_value': float(de430_p) if de430_p is not None else None,
+        'raw_n_obs': int(len(df_de430)),
+        'raw_r': float(de430_raw_r),
+        'raw_p_value': float(de430_raw_p),
     }
 
     if verbose:
@@ -216,7 +227,10 @@ def meta_analysis_ephemerides(verbose=False):
                 "n_obs": int(stats_de430['n_obs']),
                 "baseline_years": float(stats_de430['baseline_years']),
                 "r": float(stats_de430['r']),
-                "p_value": float(stats_de430['p_value'])
+                "p_value": float(stats_de430['p_value']),
+                "raw_n_obs": int(stats_de430['raw_n_obs']),
+                "raw_r": float(stats_de430['raw_r']),
+                "raw_p_value": float(stats_de430['raw_p_value']),
             }
         },
         "meta_analysis": {

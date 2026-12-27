@@ -2,13 +2,13 @@
     "step_id": "step_007",
     "individual_results": {
         "INPOP19a": {
-            "eta": -0.0002839162589529285,
+            "eta": -0.00028391625895292887,
             "eta_error": 6.062193120934533e-05,
-            "snr": 4.683391856529319,
+            "snr": 4.683391856529325,
             "n_obs": 25445,
             "baseline_years": 35.50789643304665,
-            "r": -0.029348723564232224,
-            "p_value": 2.8362277206318063e-06
+            "r": -0.029348723564232227,
+            "p_value": 2.8362277206317958e-06
         },
         "DE430": {
             "eta": -0.0008652297657682275,
@@ -16,20 +16,23 @@
             "snr": 7.34225370003253,
             "n_obs": 4560,
             "baseline_years": 4.517743626332049,
-            "r": -0.006752705508494973,
-            "p_value": 0.6471521018595938
+            "r": -0.10811576775985438,
+            "p_value": 2.474525013281603e-13,
+            "raw_n_obs": 4597,
+            "raw_r": -0.00675270550849498,
+            "raw_p_value": 0.6471521018595974
         }
     },
     "meta_analysis": {
         "sign_consistent": true,
         "sign_consistent_note": "Qualitative check only; not used for quantitative weighting (identical weights after renormalisation)",
-        "eta_combined_statistical": -0.00030285191051711795,
+        "eta_combined_statistical": -0.00030285191051711833,
         "eta_error_statistical": 5.877272602083222e-05,
-        "snr_statistical": 5.1529328486443005,
-        "systematic_uncertainty": 0.000581313506815299,
-        "eta_combined_total": -0.00030285191051711795,
-        "eta_error_total": 0.0005842770118101691,
-        "snr_total": 0.5183361734168556,
+        "snr_statistical": 5.152932848644307,
+        "systematic_uncertainty": 0.0005813135068152987,
+        "eta_combined_total": -0.00030285191051711833,
+        "eta_error_total": 0.0005842770118101687,
+        "snr_total": 0.5183361734168564,
         "weights": {
             "INPOP19a": 0.9674260939369401,
             "DE430": 0.03257390606305988

@@ -5,10 +5,10 @@
       "pillar": "Primary synodic estimand (precision-weighted WLS)",
       "source": "step_040_unified_results_table.json / step_050_corrected_tep_analysis.json",
       "result": {
-        "eta": -0.000349861223956453,
+        "eta": -0.0003498612239564529,
         "eta_error": 3.103692178377493e-05,
-        "snr": 11.27242019662365,
-        "snr_cluster": 10.318228176512937,
+        "snr": 11.272420196623646,
+        "snr_cluster": 14.252139081736328,
         "n_obs": 25445
       },
       "interpretation": "Headline Nordtvedt estimate from precision-weighted full-systematic WLS on all cleaned shots (no row deletion)."
@@ -30,8 +30,8 @@
       "pillar": "Leverage diagnostic and cross-station support",
       "source": "step_040_unified_results_table.json / step_050_corrected_tep_analysis.json",
       "result": {
-        "cooks_excised_eta": -0.00037292064754983016,
-        "cooks_excised_snr": 7.485279692800411,
+        "cooks_excised_eta": -0.00037292064754983054,
+        "cooks_excised_snr": 7.485279692800418,
         "cooks_excised_n_obs": 23833,
         "common_eta": -0.00040833788357612344,
         "common_eta_snr": 5.998225231083925,

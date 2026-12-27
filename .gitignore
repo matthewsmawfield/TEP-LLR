@@ -57,6 +57,9 @@ Thumbs.db
 
 # Test scripts (development tools)
 test_*.py
+!/tests/test_epoch_and_weight_regressions.py
+!/tests/test_step_062_seed_streams.py
+!/tests/test_cluster_covariance_repair.py
 !scripts/steps/test_step_084_earth_moon_solar_bridge.py
 !tests/test_ephemeris_provenance.py
 

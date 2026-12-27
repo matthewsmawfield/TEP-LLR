@@ -2,7 +2,7 @@
     "step_id": "step_080",
     "status": "PASS",
     "haleakala": {
-        "eta": 0.001974033453990166,
+        "eta": 0.0019740334539901654,
         "eta_err": 0.0014510800603126858,
         "cosD_window": [
             -0.9232169863892409,
@@ -59,28 +59,28 @@
     },
     "coverage_matched_eta": {
         "APO": {
-            "eta_full": -0.00025858762480111466,
+            "eta_full": -0.0002585876248011147,
             "eta_full_err": 8.673654686591836e-05,
             "n_full": 2595,
-            "eta_hal_window": -0.00039683024654063327,
+            "eta_hal_window": -0.00039683024654063305,
             "eta_hal_window_err": 0.0001496908195493422,
             "n_hal_window": 1790,
-            "shift": -0.0001382426217395186
+            "shift": -0.00013824262173951833
         },
         "Grasse": {
-            "eta_full": -0.00032682690557153205,
+            "eta_full": -0.0003268269055715319,
             "eta_full_err": 6.426481358129529e-05,
             "n_full": 18664,
-            "eta_hal_window": -4.0832005970287834e-05,
-            "eta_hal_window_err": 0.0001039609981678725,
+            "eta_hal_window": -4.083200597028821e-05,
+            "eta_hal_window_err": 0.00010396099816787251,
             "n_hal_window": 14756,
-            "shift": 0.0002859948996012442
+            "shift": 0.0002859948996012437
         },
         "Haleakala": {
-            "eta_full": 0.001974033453990166,
+            "eta_full": 0.0019740334539901654,
             "eta_full_err": 0.0014510800603126858,
             "n_full": 737,
-            "eta_hal_window": 0.001974033453990166,
+            "eta_hal_window": 0.0019740334539901654,
             "eta_hal_window_err": 0.0014510800603126858,
             "n_hal_window": 737,
             "shift": 0.0
@@ -89,19 +89,19 @@
             "eta_full": 0.0006333921644376314,
             "eta_full_err": 0.0008479681576379628,
             "n_full": 345,
-            "eta_hal_window": 0.0011378492016592928,
+            "eta_hal_window": 0.0011378492016592926,
             "eta_hal_window_err": 0.0009148279310426254,
             "n_hal_window": 329,
-            "shift": 0.0005044570372216614
+            "shift": 0.0005044570372216612
         },
         "McDonald2": {
-            "eta_full": -6.243255831891549e-05,
+            "eta_full": -6.24325583189134e-05,
             "eta_full_err": 0.00032395128137989546,
             "n_full": 3130,
-            "eta_hal_window": 0.0001705734178686342,
+            "eta_hal_window": 0.00017057341786863334,
             "eta_hal_window_err": 0.0003720403438238618,
             "n_hal_window": 2993,
-            "shift": 0.00023300597618754968
+            "shift": 0.00023300597618754675
         }
     },
     "coverage_verdict": "Restricting every well-covered station to Haleakala's cos(D) window shifts eta by at most 5.0e-04 (~22% of the +2.3e-03 Haleakala-vs-Grasse deviation): coverage restriction does not explain the sign flip.",
@@ -144,7 +144,7 @@
     "extreme_bin_audit": {
         "low_idx_lt_0.1": {
             "n": 10237,
-            "eta": -0.00018087772119933872,
+            "eta": -0.00018087772119933882,
             "eta_err": 6.264147051625703e-05,
             "years": [
                 1984.0,
@@ -173,7 +173,7 @@
         },
         "high_idx_gt_0.9": {
             "n": 1352,
-            "eta": 0.0016732008818313897,
+            "eta": 0.0016732008818313862,
             "eta_err": 0.000561224275715214,
             "years": [
                 1989.0,
@@ -188,8 +188,8 @@
         },
         "high_idx_gt_0.9_excl_haleakala": {
             "n": 1146,
-            "eta": 0.0016289894458700897,
-            "eta_err": 0.0005895372256695199,
+            "eta": 0.001628989445870089,
+            "eta_err": 0.0005895372256695196,
             "station_counts": {
                 "Grasse": 1028,
                 "McDonald2": 118
@@ -223,5 +223,5 @@
             "solar_slope_err": 0.001032904838183848
         }
     },
-    "era_confound_verdict": "The idx>0.9 extreme bin contains only the 1989-91 epochs; its positive eta persists ex-Haleakala (+1.3e-3, Grasse-dominated), so the Step-023 bin contrast is an era-composition effect. The joint within-station solar slope is negative (-5.0e-4 +- 2.5e-4), opposite to the bin-implied direction, so solar-cycle conditioning does not account for the Haleakala sign flip; the station's conditioned excess remains +3.8e-3 +- 1.5e-3 (~2.6sig)."
+    "era_confound_verdict": "The idx>0.9 extreme bin contains only the 1989-91 epochs; its positive eta persists ex-Haleakala (+1.63e-03, Grasse-dominated), so the Step-023 bin contrast is an era-composition effect. The joint within-station solar slope is negative (-4.2e-04 +- 2.5e-04), opposite to the bin-implied direction, so solar-cycle conditioning does not account for the Haleakala sign flip; the station's conditioned excess remains +2.2e-03 +- 1.5e-03 (1.5sig), consistent with noise."
 }
