@@ -116,12 +116,7 @@
  The headline measurement $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$
  ($11.27\sigma$), accompanied by exact 7,776-combination Webb wild cluster bootstrap bounds (WCU $95\%$ interval $[-4.71, -2.90] \times 10^{-4}$ OLS / $[-3.88, -3.12] \times 10^{-4}$ WLS, alongside restricted-null studentized WCR-$t$ $p = 0.230$ OLS and $0.329$ WLS at $G=5$, $0.066$ WLS at $G=10$ station-era clusters; Step 074), with Cook's leverage
  diagnostics and unweighted OLS bounds consistent in sign and magnitude,
- resolves previous theoretical suppression ambiguities.
- Screening of Temporal Shear operates via the continuous spatial
- profile of the time field (Temporal Topology), in which Earth's substantially
- deeper compactness ($\sim 4.17 \times 10^{-10}$) relative to the Moon
- ($\sim 0.2 \times 10^{-10}$) produces stronger suppression of Temporal Shear,
- yielding the observed differential coupling.
+ resolves previous statistical pooling ambiguities while scoping the admissible TEP channel to the post-fit clock-sector projection rather than a static differential free-fall force (since Paper 0's nested two-branch screening yields $\Delta_{\rm EM} \simeq 2.0 \times 10^{-15}$, Section 2.1).
  </p>
 
  <p>
@@ -146,12 +141,12 @@
  $\propto \Phi/c^2$) dominates over soliton-radius surface
  scaling. The geometric Temporal Shear formalism yields an
  order-of-magnitude predicted range $\eta_{\rm resid} \in [-10^{-3}, -10^{-4}]$,
- consistent with the headline pooled parameter near $-3.9 \times 10^{-4}$.
+ consistent with the headline precision-weighted estimate $\eta_{\rm resid} = -3.50 \times 10^{-4}$ (full-systematic OLS $-3.81 \times 10^{-4}$).
  </p>
 
  <p>
  This internal consistency across the framework bridges different regimes:
- results from related work report the coupled-estimator response $\kappa_{\rm Cep}^{\rm coupled} = (0.665 \pm 0.362) \times 10^6$ mag for Cepheid stellar dynamics (Paper 11) and $\kappa_{\rm MSP} \sim 10^6$–$10^7$ for globular
+ results from related work report the Step-62 SH0ES within-host response $\kappa_{P^2} = (1.352 \pm 0.500) \times 10^4$ mag for Cepheid stellar dynamics (Paper 11) and $\kappa_{\rm MSP} \sim 10^6$–$10^7$ for globular
  cluster pulsars (Paper 10), while the LLR residual-channel parameter $\eta_{\rm resid}$ serves as the
  Solar System observable response coefficient, exhibiting a smaller magnitude
  consistent with stronger engagement of the environmental screening operator. That the internal
@@ -241,7 +236,7 @@
  </p>
 
  <p>
- the 82-term basis analysis constructs an 82-parameter ephemeris-like basis and fits it to
+ The 82-term basis analysis constructs an 82-parameter ephemeris-like basis and fits it to
  real INPOP19a residuals without an explicit $\cos(D)$ term. The basis
  condition number is large ($\kappa \sim 10^{19}$), a known numerical
  risk flagged by the step's WARNING status; the defensible positive
@@ -256,10 +251,10 @@
  yet the sideband-to-carrier power ratio survives at $\sim$197% on real
  INPOP residuals (and $\sim$255% on synthetic modulated TEP signals), showing
  that cross-frequency sideband structure is preserved.
- the Keplerian partialing confirms this with high-resolution Lomb-Scargle periodograms:
+ The Keplerian partialing confirms this with high-resolution Lomb-Scargle periodograms:
  mean sideband survival is 90.9% on real INPOP residuals and 90.7% on
  synthetic dynamically modulated TEP signals.
- the synthetic absorption test performs controlled injections onto cleaned real residuals:
+ The synthetic absorption test performs controlled injections onto cleaned real residuals:
  a static Nordtvedt injection ($\eta_{\rm resid} = -3.81 \times 10^{-4}$) is
  absorbed at 97.2% amplitude efficiency, while a dynamically modulated
  injection of identical amplitude is equally absorbed in its mean
@@ -816,7 +811,7 @@
  <td>Earth–Moon (1 AU)</td>
  <td>$-2.86 \times 10^{-4}$ mm (optical)</td>
  <td>$\Delta_{\rm EM} = 2.0 \times 10^{-15}$ (force)</td>
- <td>$-2.20 \times 10^{-4}$ ($\eta_{\rm tb} = -2.20 \times 10^{-8}$)</td>
+ <td>$\eta_{\rm tb} = -2.20 \times 10^{-8}$</td>
  <td>Screened null (matches Ke et al. EP bound)</td>
  <td>—</td>
  </tr>
@@ -960,11 +955,11 @@ The clean-subset and toy Keplerian analyses address the two most serious residua
  orthogonal to the $\{1, \cos M, \sin M\}$ basis of standard Keplerian
  fitting. The perturbation survives in residuals with RMS exactly equal
  to the input amplitude, and the recovered $\eta_{\rm resid}$ matches the input to
- within $0.0001\%$. The precision-weighted regression applies the same Keplerian basis to the
+ within $0.0001\%$. The full-systematic OLS recovery applies the same Keplerian basis to the
  cleaned INPOP19a residuals and recovers
- $\eta_{\rm resid} = -3.84 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($6.22\sigma$)
+ $\eta_{\rm resid} = -3.84 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($5.80\sigma$)
  after partialing $\{1,\cos M,\sin M\}$; the joint full model with
- Keplerian terms gives $\eta_{\rm resid} = -4.54 \times 10^{-4} \pm 6.65 \times
+ Keplerian terms gives $\eta_{\rm resid} = -4.33 \times 10^{-4} \pm 6.70 \times
  10^{-5}$ ($6.46\sigma$). The synthetic absorption and toy Keplerian analyses provide
  orbital orthogonality checks. A full INPOP or DE430 dynamical
  refit with $\eta_{\rm resid}$ free in the orbital integrator remains the definitive
@@ -1283,7 +1278,7 @@ The clean-subset and toy Keplerian analyses address the two most serious residua
 
  <p>
  The Observable Response Coefficient framework exhibits consistent environmental ordering
- across the TEP corpus: $\kappa_{\rm Cep} = (0.665 \pm 0.362) \times 10^6$ mag
+ across the TEP corpus: $\kappa_{P^2} = (1.352 \pm 0.500) \times 10^4$ mag
  from Cepheid stellar dynamics (Paper 11) and $\kappa_{\rm MSP} \sim 10^6$–$10^7$ from globular
  cluster pulsars (Paper 10). The LLR residual-channel parameter $\eta_{\rm resid} \approx -3.50 \times 10^{-4}$
  from the headline precision-weighted model serves as the Solar System observable response coefficient, exhibiting a substantially
@@ -1433,14 +1428,15 @@ bracketing the headline).
 
  <p>
  The persistent full-moon deficit documented by Murphy/Sabhlok
- (attributed to dust + thermal lensing) aligns with TEP's prediction:
- full-moon observations occur when the Earth-Moon system is maximally
- aligned with solar illumination, potentially activating stronger
- scalar-field coupling through the screening of Temporal Shear. The negative
- $\eta_{\rm resid}$ sign and perihelion enhancement suggest gravitational potential
- scaling dominates over soliton-radius effects, producing the observed
- phase-locked modulation across all five hardware epochs regardless of
- dust conditions.
+ (attributed to dust + thermal lensing) is audited alongside the synodic
+ residual channel. As established by the coupled two-source PDE solve
+ (Section 2.1, Step 086), the Earth–Moon interior remains deeply screened
+ at both Full Moon ($P_{,X} \sim 1.2 \times 10^5$) and New Moon
+ ($P_{,X} \sim 1.7 \times 10^3$) with zero unscreened volume fraction,
+ ruling out dynamical shear activation at syzygy; any admissible TEP
+ contribution to the persistent phase-locked modulation across all five
+ hardware epochs therefore enters exclusively through the clock-sector
+ projection rather than a static differential force.
  </p>
 
  <p>
@@ -1531,7 +1527,7 @@ bracketing the headline).
 
  <p>
  Single-Station Geographic Limitations: APOLLO-focused papers (Murphy et al. 2010, 2014;
- Sabhlok et al. 2024 cannot distinguish local instrumental effects
+ Sabhlok et al. 2024) cannot distinguish local instrumental effects
  (dust, thermal) from global gravitational signals. The dust hypothesis
  predicts station-specific degradation at Apache Point only. TEP
  Resolution: Signal extracts consistently at Grasse (France, 74% raw /
@@ -1576,7 +1572,7 @@ bracketing the headline).
  The Moon's current recession rate of $3.82 \pm 0.07$ cm/year, as measured by
  LLRE, is anomalously high compared to the long-term average of ~1.7
  cm/yr inferred from tidal rhythmites over 2–3 Gyr (Riofrio 2012;
- *Planetary Science* 2012). At the current rate, the Moon would have
+ <em>Planetary Science</em> 2012). At the current rate, the Moon would have
  coincided with Earth &lt; 2 Gyr ago, conflicting with the accepted ~4.6 Gyr
  age. Historical literature attributes this 30% discrepancy to North
  Atlantic tidal resonances, though papers explicitly note "significance
@@ -1600,7 +1596,7 @@ bracketing the headline).
  <p>
  A long-standing puzzle in Earth-Moon evolution is that present-day tidal
  dissipation rates, if extrapolated linearly to the past, imply a lunar
- age of ~1.5 Gyr rather than the accepted ~4.6 Gyr (*Geology* 2016;
+ age of ~1.5 Gyr rather than the accepted ~4.6 Gyr (<em>Geology</em> 2016;
  Hansen 1982). The standard resolution—that tidal dissipation was
  significantly weaker in Earth's past—lacks a physical mechanism
  explaining why or how this would occur.
@@ -1637,7 +1633,7 @@ bracketing the headline).
  <tr>
  <td>Tidal dissipation conundrum</td>
  <td>"Weaker in past" (no mechanism)</td>
- <td>Time-varying $G_{\rm eff}$ from $\phi$ evolution</td>
+ <td>Cosmic unit-drift scaling $G_{\rm loc}(z) = G_*(1+z)^{-2}$ bounded by planetary $\dot{\mu}_\odot/\mu_\odot \lesssim 10^{-13}\text{ yr}^{-1}$ (Section 5.13)</td>
  </tr>
  <tr>
  <td>Synodic sampling bias</td>
@@ -1657,7 +1653,7 @@ bracketing the headline).
  <tr>
  <td>Full-moon deficit</td>
  <td>Dust + thermal (8.6× mismatch)</td>
- <td>Scalar-field activation (perihelion test)</td>
+ <td>Clock-sector residual-channel audit (Step 086 rules out dynamical shear activation)</td>
  </tr>
  </table>
 
@@ -1694,8 +1690,7 @@ bracketing the headline).
  via the perihelion enhancement) breaks the time-symmetry of
  the work integral over a closed orbit. The Earth-Moon system accumulates
  a non-zero net work per anomalistic cycle due to the heliocentric
- gradient, driving a secular increase in eccentricity. The measured
- primary parameter $\eta_{\rm resid} \approx -4.16 \times 10^{-4}$ is the order of
+ gradient, driving a secular increase in eccentricity. The measured primary parameter $\eta_{\rm resid} = -3.50 \times 10^{-4}$ (uncleaned baseline $-4.16 \times 10^{-4}$) is the order of
  magnitude required by this reading; it is not a separate fitted
  eccentricity solution.
  </p>
@@ -1841,7 +1836,7 @@ bracketing the headline).
  environmental suppression must be examined. Standard LLR ephemerides
  analyse the standard Nordtvedt parameter $\eta$ as a static invariant. However,
  the TEP framework mandates a coupling that scales with the ambient
- scalar potential, yield a time-varying parameter $\eta_{\rm resid}(t) \approx \eta_0
+ scalar potential, yielding a time-varying parameter $\eta_{\rm resid}(t) \approx \eta_0
  (1 + \epsilon \cos l')$, where $l'$ is the Sun's mean anomaly.
  </p>
 
@@ -1913,7 +1908,7 @@ bracketing the headline).
  this nested model ($M_0 \subset M_1$), producing ${\rm BF}_{10} \approx 115188$ ($\approx 1.2 \times 10^{5}$); the Savage–Dickey ratio in Step 016 is the
  recommended bridge estimator. The stable Bayesian statements are $P(\eta_{\rm resid} &lt; 0 \mid
  {\rm data}) = 1$ and these moderate grid/Laplace factors; the headline signal statistic remains the precision-weighted
- estimand at $11.27\sigma$ (station-clustered coefficient-to-SE ratio $14.25\sigma$), with the linearized post-fit extraction integrator extraction as the
+ estimand at $11.27\sigma$ (station-clustered coefficient-to-SE ratio $14.25\sigma$), with the linearized post-fit integrator extraction as the
  pre-registered dynamical cross-check.
  </p>
 
@@ -2165,14 +2160,14 @@ bracketing the headline).
  <tr>
  <td>LLR (This Work)</td>
  <td>Synodic Nordtvedt Modulation</td>
- <td>$\eta_{\rm resid} \approx -4 \times 10^{-4}$ (Solar System screened regime)</td>
- <td>$5.75\sigma$ (full-systematic primary)</td>
+ <td>$\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$ (Solar System screened regime)</td>
+ <td>$11.27\sigma$ precision-weighted primary ($5.75\sigma$ OLS sensitivity; small-$G$ WCR-$t$ $p = 0.329$ WLS / $0.066$ station-era)</td>
  </tr>
  <tr>
  <td>Cepheids (Paper 11)</td>
  <td>Period-Luminosity Distance Bias</td>
- <td>$\kappa_{\rm Cep} = (0.665 \pm 0.362) \times 10^6$ mag</td>
- <td>Planck tension resolution</td>
+ <td>$\kappa_{P^2} = (1.352 \pm 0.500) \times 10^4$ mag</td>
+ <td>$H_0 = 70.420 \pm 0.971\ {\rm km\,s^{-1}\,Mpc^{-1}}$ ($2.77\sigma$ residual from Planck)</td>
  </tr>
  <tr>
  <td>Globular Cluster Pulsars (Paper 10)</td>
@@ -2181,7 +2176,7 @@ bracketing the headline).
  <td>$p = 0.01$</td>
  </tr>
  <tr>
- <td>GNSS Timing (Papers 2–4)</td>
+ <td>GNSS Timing (Papers 1–3, 14)</td>
  <td>GNSS Timing Covariance</td>
  <td>Screened regime response</td>
  <td>$7$ Independent Signatures</td>
@@ -2210,12 +2205,7 @@ bracketing the headline).
  </p>
 
  <p>
- TEP predicts a non-zero, invariant measure of non-integrability at the
- $10^{-19}$ fractional level. Independent verification through precision
- clock networks would provide refutation or confirmation of the current TEP
- interpretation of LLR anomalies. Detection of the predicted holonomy at the
- anticipated magnitude would provide independent confirmation of the TEP
- interpretation.
+ On Paper 0's canonical $\sigma = 1$ reciprocal metric (Paper 0 §6, §10A; Paper 9 §8.2.3), TEP predicts a dual-channel closed-loop holonomy on 20,000 km MEO triangles (1,000–3,000 km equilateral arcs): a zero-parameter sidereal kinematic-reciprocal floor even at $B_{\rm eff} = 0$ ($|H_{\rm resid}| = 5.08 \times 10^{-21}\text{–}1.51 \times 10^{-20}\text{ s}$, $3.83 \times 10^{-21}\text{ s}$ on the 2,000 km reference loop, extending to $3.17 \times 10^{-20}\text{ s}$ at the $60^\circ$-inclined upper MEO geometry) and an orthogonal solar-diurnal derivative-disformal signal at $Z$-dressed $B_0 = +1$ ($|H_{\rm resid}| = 1.13 \times 10^{-20}\text{–}9.80 \times 10^{-20}\text{ s}$, $2.54 \times 10^{-20}\text{ s}$ reference). Independent verification through precision optical clock loops would provide refutation or confirmation of the current TEP interpretation of LLR anomalies. Detection of the predicted holonomy at the anticipated magnitude would provide independent confirmation of the TEP interpretation.
  </p>
  <h3>5.24 Statistical Hardening and Birge Ratio Scaling</h3>
  <p>

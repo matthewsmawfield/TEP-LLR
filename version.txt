@@ -1,5 +1,4 @@
-v0.7 (Lucknow) — 27 December 2026 — Five-station homogeneity, Haleakala confound resolution, and NGLR-1 audit
+v0.8 (Lucknow) — 31 December 2026 — Sub-micrometre optical delay ceiling and post-fit detection reframing
 
-- Resolved the Haleakala opposite-sign tension under UTC-epoch and outlier controls (1.20 sigma cleaned, p = 0.224), strengthened Apache Point to 2.98 sigma, and established full five-station homogeneity (Cochran Q = 6.39, p = 0.172; headline eta_resid = -3.50e-4 +/- 3.1e-5, 11.27 sigma).
-- Verified dynamical transfer closure across the cleaned residual pipeline (F = 0.899 +/- 0.002), updated the joint PPN beta constraint, and reconciled multi-ephemeris DE430 robustness diagnostics.
-- Catalogued all 70 EUROLAS NGLR-1 normal-point records across 31 observing days for the prospective NGLR-1-minus-Apollo differential test, and standardized equation and table formatting.
+- Corrected the direct scalar optical path excursion across the Earth–Moon baseline to a sub-micrometre ceiling (−0.286 micrometres), showing line-of-sight delay cannot explain the observed signal.
+- Clarified that the measured −4.55 mm residual is reported as an empirical post-fit detection awaiting source-level ephemeris integrator refits.

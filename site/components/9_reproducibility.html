@@ -1,4 +1,9 @@
 <section id="reproducibility">
+ <style>
+  #reproducibility .pipeline-steps-table td:nth-child(2) { white-space: nowrap; }
+  #reproducibility .checklist-box ol { margin: 0.4em 0 0.2em 1.2em; }
+  #reproducibility .checklist-box li { margin-bottom: 0.22em; line-height: 1.32; }
+ </style>
  <h2>Data Availability &amp; Reproducibility</h2>
 
  <div class="reproducibility-box" style="background: #f5f5f5; padding: 1.5em; margin: 1em 0; border-left: 4px solid #2c5aa0;">
@@ -85,7 +90,7 @@ TEP-LLR/
 
  <h3>Pipeline Architecture</h3>
  <p>
- The analysis pipeline comprises 100 scripts organised into logical groups.
+ The analysis pipeline comprises 103 step scripts organised into logical groups.
  Each step is a standalone Python script in <code>scripts/steps/</code> that produces JSON outputs and
  detailed logs in <code>logs/step_*.log</code>. Manuscript step labels in Results and Discussion
  follow the <code>step_XXX</code> script prefix wherever possible (e.g. the primary extraction
@@ -95,7 +100,7 @@ TEP-LLR/
  </p>
 
  <h4>Complete Step Inventory &amp; Runtime</h4>
- <p>The canonical pipeline comprises 100 scripts organised into logical groups. The core statistical analysis (steps 000–003) provides the primary signal extraction, while subsequent steps perform extended systematic checks, robustness validation, and theoretical consistency tests. Recent enhancements include:</p>
+ <p>The analysis repository comprises 103 step scripts organised into logical groups (100 executed sequentially by the canonical runner <code>scripts/steps/run_all_steps.py</code> plus 3 standalone dynamical-transfer and lunar-interior closure scripts: <code>step_079</code>, <code>step_079b</code>, and <code>step_094</code>). The core statistical analysis (steps 000–003) provides the primary signal extraction, while subsequent steps perform extended systematic checks, robustness validation, and theoretical consistency tests. Recent enhancements include:</p>
 
  <ul>
  <li>Temporal autocorrelation analysis with Durbin-Watson statistic and significance testing</li>
@@ -164,7 +169,7 @@ TEP-LLR/
  <td>§4.9</td>
  </tr>
  <tr>
- <td>055 (CMB robustness suite; random-axis ΔAIC null; dual-axis primary; η_θ coverage)</td>
+ <td>055 (CMB robustness suite; random-axis $\Delta\mathrm{AIC}$ null; dual-axis primary; $\eta_\theta$ coverage)</td>
  <td><code>step_055_cmb_rigorous_falsification.py</code></td>
  <td><code>step_055_cmb_rigorous_falsification.json</code></td>
  <td>§4.25.2 / §5.4</td>
@@ -384,13 +389,13 @@ TEP-LLR/
  <td>~25.6s</td>
  </tr>
  <tr>
- <td>Extended Systematic Analysis</td>
- <td>96 (004–093, including 006b, 046b, 056b and 093b)</td>
+ <td>Extended Systematic &amp; Closure Analysis</td>
+ <td>99 (96 in <code>run_all_steps.py</code> across 004–093b, plus standalone closures 079, 079b, and 094)</td>
  <td>~7m</td>
  </tr>
  <tr style="font-weight: bold;">
  <td>Total</td>
- <td>100</td>
+ <td>103 (100 in canonical runner + 3 standalone closures)</td>
  <td>~7m 20s</td>
  </tr>
  </table>
@@ -539,8 +544,8 @@ node site/build.js
  <div class="checklist-box" style="background: #f9f9f9; padding: 1em; border: 1px solid #ddd; margin: 1em 0;">
  <p>To verify successful reproduction:</p>
  <ol>
- <li>All 100 canonical scripts complete with "PASS" status in pipeline output</li>
- <li>Key result (cross-ephemeris decomposition &amp; Ke et al. 2026 reconciliation, Steps 064-SRP &amp; 081): the DE430 uncleaned null is a gross-error leverage artefact — winsorization at the 6σ boundary recovers $\eta_{\rm resid} = -7.39 \times 10^{-4}$ ($5.70\sigma$) without deleting any point; on the shared 2014–2018 window the within-ephemeris composition spread (APO $-3.85 \times 10^{-4}$ vs Grasse $-2.30 \times 10^{-4}$; pooled $-2.57 \times 10^{-4}$ unweighted vs $-3.62 \times 10^{-4}$ under $1/\sigma^2$ weights) is of the same order as the $\sim 2\times$ cross-ephemeris ratio, so the residual-channel sign is the invariant channel and it agrees in both ephemerides; in the Ke et al. (2026) third-order true-ecliptic harmonic basis $D_{\rm ecl}(t)$, precision-weighted INPOP19a yields $C_1 = -5.71 \pm 0.96$ mm ($5.95\sigma$, shifting to $-2.72 \pm 1.08$ mm, $2.51\sigma$ combined after forward orbital-SRP+thermal subtraction; $-7.17 \to -4.23 \pm 1.07$ mm, $3.94\sigma$ on $D_{\rm Del}$), while $K_{\rm eff}$-scaled forward SRP+thermal subtraction absorbs $51$–$80\%$ of the Model E static isotropic intercept ($67\%$ at the central $K_{\rm eff} = 0.740$; $C_{1,0}: -3.30 \to -1.62$ to $-0.67$ mm, central $-1.08$ mm) and leaves $\eta_{v_r}$ ($t = +6.50$) and $\eta_\theta$ ($t = -11.02$) $100.0\%$ invariant</li>
+ <li>All 100 scripts in the canonical runner <code>run_all_steps.py</code> (and all 103 total step scripts including standalone closures <code>step_079</code>, <code>step_079b</code>, and <code>step_094</code>) complete with "PASS" status in pipeline output</li>
+ <li>Key result (cross-ephemeris decomposition &amp; Ke et al. 2026 reconciliation, Steps 064-SRP &amp; 081): the DE430 uncleaned null is a gross-error leverage artefact — winsorization at the 6σ boundary recovers $\eta_{\rm resid} = -9.18 \times 10^{-4}$ ($7.10\sigma$; full-systematic DE430 $-8.56 \times 10^{-4}$, $7.10\sigma$) without deleting any point; on the shared 2014–2018 window the within-ephemeris composition spread (APO $-3.85 \times 10^{-4}$ vs Grasse $-2.30 \times 10^{-4}$; pooled $-2.57 \times 10^{-4}$ unweighted vs $-3.78 \times 10^{-4}$ under $1/\sigma^2$ weights) is of the same order as the $\sim 2\times$ cross-ephemeris ratio, so the residual-channel sign is the invariant channel and it agrees in both ephemerides; in the Ke et al. (2026) third-order true-ecliptic harmonic basis $D_{\rm ecl}(t)$, precision-weighted INPOP19a yields $C_1 = -5.71 \pm 0.96$ mm ($5.95\sigma$, shifting to $-2.72 \pm 1.08$ mm, $2.51\sigma$ combined after forward orbital-SRP+thermal subtraction; $-7.17 \to -4.23 \pm 1.07$ mm, $3.94\sigma$ on $D_{\rm Del}$), while $K_{\rm eff}$-scaled forward SRP+thermal subtraction absorbs $51$–$80\%$ of the Model E static isotropic intercept ($67\%$ at the central $K_{\rm eff} = 0.740$; $C_{1,0}: -3.30 \to -1.62$ to $-0.67$ mm, central $-1.08$ mm) and leaves $\eta_{v_r}$ ($t = +6.50$) and $\eta_\theta$ ($t = -11.02$) $100.0\%$ invariant</li>
  <li>JSON files in <code>results/outputs/</code> (step_000 through step_094, including 006b, 046b, 056b, 079b, 093b, and 064-SRP)</li>
  <li>Key result (headline): Precision-weighted full-systematic consensus $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$ ($11.27\sigma$; $14.25\sigma$ station-clustered coefficient-to-SE ratio; $N = 25{,}445$)</li>
  <li>Key result (uncertainty calibration): prediction-interval coverage 86% at 68% nominal, 98% at 95% ($\chi^2_{\rm red}=0.48$ on published $\sigma$); LOSO conformal 95% band on $\eta_{\rm resid}$ excludes zero</li>
@@ -555,7 +560,7 @@ node site/build.js
  <li>Key result: cosD-only AR(1) GLS robustness check $\eta_{\rm resid} = -3.28 \times 10^{-4} \pm 9.36 \times 10^{-5}$ (SNR = $3.51\sigma$ cluster-robust)</li>
  <li>Key result: AR(1) parameter $\rho = 0.412$ (full model), $\rho = 0.416$ (cosD-only); significant temporal autocorrelation</li>
  <li>Key result: Bootstrap 95% CI = [-0.0411, -0.0197] (excludes zero)</li>
- <li>Key result: Permutation test p &lt; 10<sup>-4</sup> (no permutation achieved observed)</li>
+ <li>Key result: Permutation test $p &lt; 10^{-4}$ (no permutation achieved observed)</li>
  <li>Key result: Station consistency (Step 014): Grasse shows strongest individual detection (SNR = $4.70\sigma$), Cochran's $Q = 6.39$ ($p = 0.172$, $I^2 = 37.4\%$) confirms inter-station consistency, and the common-$\eta_{\rm resid}$ mixed model yields $\eta_{\rm resid} = -4.08 \times 10^{-4} \pm 6.81 \times 10^{-5}$ ($6.00\sigma$; $F(4, 25{,}410) = 2.21$, $p = 0.065$)</li>
  <li>Key result: EUROLAS NGLR-1 CRDv2 audit (Step 093b): 70 archived CRDv2 normal points across 31 observing days (51 deduplicated physical intervals; 2025-03-04 to 2026-06-06), populating all 8/8 synodic elongation octants under exact DE440 midpoint-UTC $D(t)$ ($S_{xx} = 11.36$ interval-level, $8.08$ day-clustered; projected single-target $\cos D$ $1\sigma$ sensitivity $0.23\text{–}0.34$ mm interval-level / $0.28\text{–}0.40$ mm day-clustered under a $0.79\text{–}1.14$ mm proxy, paired $0.50\text{–}0.74$ mm / $0.60\text{–}0.87$ mm assuming $1.50\text{–}2.20$ mm Apollo errors), all gated under WGL021 pending finalized reference-orbit O–C reductions</li>
  <li>Key result: Haleakala null-fluctuation simulation (20,000 MC): $1.2\sigma$ event under TEP (two-tailed $p=0.224$), family-wise rate 26.2% (41.3% under the GR null) — consistent with underpowered-station noise; Step-080 confound audit excludes coverage restriction ($\le 5.0 \times 10^{-4}$ shift) and solar conditioning (conditioned excess $+2.2 \times 10^{-3}$, $1.5\sigma$)</li>

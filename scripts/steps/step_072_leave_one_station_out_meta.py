@@ -105,11 +105,11 @@ def write_loso_forest_plot(
         snr = row["snr"]
         flag = "powered" if row.get("is_full") else row["power_label"]
         ax.text(
-            eta + np.sign(eta) * err * 0.15 if eta != 0 else err * 0.15,
-            i,
-            f"  {snr:.2f}σ [{flag}]",
-            va="center",
-            ha="left" if eta >= 0 else "right",
+            eta,
+            i - 0.22,
+            f"{snr:.2f}σ [{flag}]",
+            va="bottom",
+            ha="center",
             fontsize=8,
             color=color,
         )
@@ -118,12 +118,12 @@ def write_loso_forest_plot(
     ax.axvline(0.0, color="#7f8c8d", linestyle="-", linewidth=0.8, alpha=0.5)
     ax.set_yticks(y_pos)
     ax.set_yticklabels([r["label"] for r in rows])
+    ax.set_ylim(len(rows) - 0.35, -0.75)
     ax.set_xlabel(r"$\eta$ (Nordtvedt parameter)")
     ax.set_title("Leave-one-station-out forest plot (full-systematic model, cluster-robust SE)")
-    ax.invert_yaxis()
     ax.grid(axis="x", alpha=0.25)
     fig.tight_layout()
-    fig.savefig(output_path, dpi=200, bbox_inches="tight")
+    fig.savefig(output_path, dpi=300, bbox_inches="tight")
     plt.close(fig)
 
 

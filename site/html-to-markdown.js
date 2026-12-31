@@ -201,7 +201,7 @@ class HTMLToMarkdownConverter {
             // Load citation metadata for header
             const citationPath = path.join(__dirname, '..', 'CITATION.cff');
             let author = 'Matthew Lukin Smawfield';
-            let version = 'v0.7 (Lucknow)';
+            let version = 'v0.8 (Lucknow)';
             let dateReleased = '2026-05-17';
             let doi = '';
             
@@ -248,7 +248,11 @@ First published: ${dateReleased}${lastUpdated ? `\nLast updated: ${lastUpdated}`
 `;
             const finalMarkdown = header + markdown;
             
-            const outputPath = path.join(__dirname, '..', 'C17-TEP-LLR-v0.7-Lucknow.md');
+            const versionMatch = version.match(/(v[\d.]+)\s*\(([^)]+)\)/);
+            const versionClean = versionMatch ? versionMatch[1] : 'v0.8';
+            const releaseName = versionMatch ? versionMatch[2] : 'Lucknow';
+            const filename = `C17-TEP-LLR-${versionClean}-${releaseName}.md`;
+            const outputPath = path.join(__dirname, '..', filename);
             fs.writeFileSync(outputPath, finalMarkdown, 'utf8');
             console.log(`✅ Markdown saved to: ${outputPath} (${(finalMarkdown.length / 1024).toFixed(1)} KB)`);
 

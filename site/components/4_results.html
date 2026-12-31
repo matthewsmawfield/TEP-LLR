@@ -66,7 +66,7 @@
  </tr>
  <tr>
  <td>9</td>
- <td>4.25.*</td>
+ <td><code>4.25.*</code></td>
  <td>Conditional CMB / heliocentric joint layer</td>
  </tr>
  </tbody>
@@ -470,7 +470,7 @@
  Each row shows the recovered $\eta$ when one
  observatory is excluded, with cluster-robust $1\sigma$ error bars.
  Four of five exclusions are powered (SNR $> 3\sigma$) and remain
- negative; excluding Grasse is underpowered ($1.05\sigma$) because
+ negative; excluding Grasse is underpowered ($1.24\sigma$ cluster-robust; $1.05\sigma$ unclustered OLS) because
  the remaining network lacks Grasse's precision and phase coverage.
  </figcaption>
  </figure>
@@ -549,8 +549,8 @@
  <p>
  To test whether the $\cos(D)$ modulation shape is genuinely sinusoidal
  or merely the best sinusoidal fit to a non-sinusoidal artifact,
- A non-parametric Gaussian Process extraction performs a non-parametric Gaussian Process (GP) extraction
- on 48 elongation bins. The GP uses a periodic
+ a non-parametric Gaussian Process (GP) regression is performed
+ across 48 elongation bins. The GP uses a periodic
  $\mathrm{ExpSineSquared}(\ell=5, p=5)$ plus RBF kernel with learned
  white noise, imposing no functional form on the signal shape.
  </p>
@@ -1095,7 +1095,7 @@ On the cosD-only model, the same Cook's Distance boundary excises 1,041
  </p>
 
  <p>
- the prediction-interval coverage test ties to the abstract as follows: observed prediction-interval
+ The prediction-interval coverage test ties to the abstract as follows: observed prediction-interval
  coverage exceeds nominal levels because errors are conservative, not
  anti-conservative. The $11.27\sigma$ headline uses regression $\sigma_\eta$
  under conservative published $\sigma$; bootstrap and conformal brackets
@@ -1115,28 +1115,29 @@ On the cosD-only model, the same Cook's Distance boundary excises 1,041
 
  <ul>
  <li>
- Near new moon: $N = 500$, mean residual = $-0.0209 \pm 0.0029$ m
- (std. error of mean)
+ Near new moon: $N = 359$, mean residual = $-0.0130 \pm 0.0013$ m
+ ($-12.96 \pm 1.26$ mm; std. error of mean)
  </li>
  <li>
- Near full moon: $N = 2,252$, mean residual = $+0.0020 \pm 0.0021$
- m
+ Near full moon: $N = 1{,}470$, mean residual = $+0.0033 \pm 0.0021$
+ m ($+3.26 \pm 2.08$ mm)
  </li>
- <li>Difference: $-0.0229 \pm 0.0036$ m ($6.3\sigma$)</li>
- <li>Implied $\eta$ from differential: $-8.79 \times 10^{-4}$</li>
+ <li>Difference: $-0.0162 \pm 0.0024$ m ($-16.22 \pm 2.43$ mm; $6.68\sigma$)</li>
+ <li>Implied $\eta$ from differential: $-6.51 \times 10^{-4} \pm 0.97 \times 10^{-4}$ using the exact window-averaged cosine factor $2A\,\sin(w)/w = 24.93\,\eta$ for $w = 0.5$ rad (Steps 044 and 078; $-6.24 \times 10^{-4}$ under the unaveraged endpoint divisor $2A = 26\,\eta$ in Step 004)</li>
  </ul>
 
  <p>
  The differential phase test recovers the same negative sign and an
- order-of-magnitude compatible amplitude, but its larger magnitude
- indicates sensitivity to phase-window selection and new/full Moon
- sampling asymmetry. It is therefore treated as a sign-and-phase
- diagnostic, not an independent precision estimate of $\eta$.
+ order-of-magnitude compatible amplitude, while projecting the headline
+ regression onto the empirical bin structure ($\Delta\langle\cos D\rangle = 1.918$, Step 078)
+ predicts $-6.71 \times 10^{-4}$ (within $0.21\sigma$ of the observed $-6.51 \times 10^{-4}$).
+ Because it uses only extreme-phase windows, it is treated as a sign-and-phase
+ diagnostic rather than a standalone precision estimate of $\eta$.
  </p>
 
  <p>
- The asymmetry between phase bins (N = 500 near new moon vs N = 2,252
- near full moon, 4.6:1 ratio) reflects a genuine observational
+ The asymmetry between phase bins ($N = 359$ near new moon vs. $N = 1{,}470$
+ near full moon, $4.1:1$ ratio) reflects a genuine observational
  constraint: LLR observations are geometrically challenging when the Moon
  is close to the Sun on the sky due to sky background and safety
  constraints. This asymmetry is a feature of the data, not an analysis
@@ -1144,9 +1145,11 @@ On the cosD-only model, the same Cook's Distance boundary excises 1,041
  </p>
 
  <p>
- A balanced analysis with downsampling to N = 500 per bin yields $\eta =
- -7.55 \times 10^{-4}$, confirming the signal persists after addressing
- the asymmetry.
+ A balanced analysis downsampling the full-moon window to $N = 359$ per bin
+ yields $\eta = -4.91 \times 10^{-4}$ ($-5.12 \times 10^{-4}$ window-averaged,
+ $3.35\sigma$, $p = 8.4 \times 10^{-4}$; $-5.76 \times 10^{-4}$ at $5.52\sigma$
+ on the $6\sigma$-cleaned subset $N = 358$ vs. $1{,}441$), confirming that the
+ signal persists after equalizing the phase-bin sample sizes.
  </p>
 
  <p>
@@ -1586,7 +1589,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <h3>4.14 Linearized Post-Fit η Extraction</h3>
 
  <p>
- the linearized post-fit extraction estimates the Nordtvedt parameter in the
+ The linearized post-fit extraction estimates the Nordtvedt parameter in the
  linearized LLR observation model
  $\delta r \approx \eta A\cos D + \text{systematics}$, with
  $A = 13$ m, applied directly to the published INPOP19a and DE430
@@ -1608,20 +1611,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <h3>4.15 Physical Interpretation</h3>
 
  <p>
- The primary amplitude of $\eta_{\rm resid} = -3.50 \times 10^{-4}$ (uncleaned baseline $-4.16 \times 10^{-4}$)
- suggests a violation of the Strong Equivalence Principle at the
- $10^{-4}$ level. If mapped into the static Parametrized Post-Newtonian
- framework for scale comparison only (an interpretation the
- residual-channel estimand does not yet license pending an
- integrator-level refit), the primary amplitude corresponds to
- $\beta_{\rm PPN} = 0.999913 \pm 0.97 \times 10^{-5}$ under GR-centered Cassini $\gamma = 1 \pm 2.3 \times 10^{-5}$ (with identical marginal uncertainty $\pm 0.97 \times 10^{-5}$ in the joint $(\beta_{\rm PPN}, \gamma)$ contour; shifting to $\beta_{\rm PPN} = 0.999918 \pm 0.97 \times 10^{-5}$ when centered on Bertotti et al. 2003 $\gamma = 1.000021 \pm 2.3 \times 10^{-5}$; Step 075). In the context of TEP, this value is consistent with
- the expected suppression behavior given the different internal density
- profiles and gravitational binding energies of Earth and Moon. The
- negative sign indicates that Earth and Moon could experience different
- effective couplings to the scalar field due to their differential
- self-suppression (Earth more strongly self-suppressed than the Moon), which
- would produce the observed synodic-phase modulation of the Earth-Moon
- range.
+ The primary precision-weighted residual-channel amplitude $\eta_{\rm resid} = -3.50 \times 10^{-4} \pm 3.10 \times 10^{-5}$ (uncleaned baseline $-4.16 \times 10^{-4}$) quantifies a synodic-phase structure in the post-fit LLR residuals rather than a direct static violation of the Strong Equivalence Principle: as established in Section 2.1 and Section 5.4.1, Paper 0's nested two-branch screening law suppresses static Earth–Moon differential free-fall to $\Delta_{\rm EM} \simeq 2.0 \times 10^{-15}$ (far below direct-fit LLR bounds), and bounds two-branch line-of-sight optical delay to $-2.86 \times 10^{-4}\text{ mm}$, scoping the admissible TEP interpretation strictly to the post-fit clock-sector / reduction channel. If mapped into the static Parametrized Post-Newtonian framework for scale comparison only (an interpretation the residual-channel estimand does not license pending an integrator-level refit), the primary amplitude corresponds to $\beta_{\rm PPN} = 0.999913 \pm 0.97 \times 10^{-5}$ under GR-centered Cassini $\gamma = 1 \pm 2.3 \times 10^{-5}$ (with identical marginal uncertainty $\pm 0.97 \times 10^{-5}$ in the joint $(\beta_{\rm PPN}, \gamma)$ contour; shifting to $\beta_{\rm PPN} = 0.999918 \pm 0.97 \times 10^{-5}$ when centered on Bertotti et al. 2003 $\gamma = 1.000021 \pm 2.3 \times 10^{-5}$; Step 075).
  </p>
 
  <h3>4.16 Robustness and Systematic Error Analysis</h3>
@@ -1780,7 +1770,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  <td>Tidal modelling</td>
  <td>0.01</td>
  <td>0.01</td>
- <td>Cos(2*elongation) harmonic amplitude in residuals</td>
+ <td>$\cos(2\times\text{elongation})$ harmonic amplitude in residuals</td>
  </tr>
  <tr>
  <td>Thermal expansion</td>
@@ -1910,12 +1900,12 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  </p>
 
  <p style="text-align: center;">
- $\langle \delta r \rangle_{\rm new} - \langle \delta r \rangle_{\rm full} = 2A = 26\,\eta$
+ $\langle \delta r \rangle_{\rm new} - \langle \delta r \rangle_{\rm full} = 2A\,\frac{\sin w}{w} = 24.93\,\eta \quad (w = 0.5\text{ rad})$
  </p>
 
  <p>
  where the intercept and all constant systematics cancel in the
- difference. Results:
+ difference (matching the identical $N = 359$ vs. $N = 1{,}470$ window of Section 4.10; projecting the headline regression onto the empirical bin means gives $\Delta\langle\cos D\rangle = 1.918$ and predicts $-6.71 \times 10^{-4}$, within $0.21\sigma$, Step 078). Results:
  </p>
 
  <ul>
@@ -2024,10 +2014,10 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  </p>
 
  <p>
- Multiple testing considerations: The canonical runner executes
- 100 sequential step scripts, but these are not independent hypothesis tests.
+ Multiple testing considerations: The analysis pipeline comprises
+ 103 step scripts (100 executed sequentially by the canonical runner plus 3 standalone transfer and lunar-interior closure scripts), and these are not independent hypothesis tests.
  They implement one coherent analysis programme on one primary residual
- channel, not 100 independent searches for unrelated signals. Applying a
+ channel, not 103 independent searches for unrelated signals. Applying a
  global Bonferroni correction across every pipeline step would therefore be
  statistically inappropriate: it would treat diagnostics, validation
  sweeps, and robustness re-fits as if they were independent discovery
@@ -2058,9 +2048,9 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <p>
  The differential analysis has a pronounced asymmetry between phase bins
- (N = 500 near new moon vs N = 2,252 near full moon, 4.6:1 ratio); a
- balanced analysis with downsampling to $N = 500$ per bin yields $\eta =
- -7.55 \times 10^{-4}$, confirming the signal persists after addressing
+ ($N = 359$ near new moon vs. $N = 1{,}470$ near full moon, $4.1:1$ ratio); a
+ balanced analysis downsampling to $N = 359$ per bin yields $\eta =
+ -4.91 \times 10^{-4}$ ($-5.12 \times 10^{-4}$ window-averaged, $3.35\sigma$), confirming the signal persists after addressing
  the asymmetry.
  </p>
 
@@ -3982,7 +3972,7 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
 
  <p>
  <strong>Per-Station cosD-Only Regression Supports Manuscript Findings.</strong>
- the validation analysis independently replicates the per-station analysis reported in
+ The validation analysis independently replicates the per-station analysis reported in
  Section 4.11. The cosD-only OLS yields: Grasse $\eta = -5.13 \times 10^{-4}$
  ($4.70\sigma$; per-station robustness check), APO $\eta = -2.59 \times 10^{-4}$
  ($2.98\sigma$; per-station robustness check), McDonald2 $\eta = -2.87 \times 10^{-4}$
@@ -4154,9 +4144,9 @@ $\cos D = -0.316$); Haleakala (expected SNR = $0.27\sigma$, 10.6 cm cleaned RMS)
  $\cos D$ term. The Keplerian-only fit explains $R^2 \approx 0.001$ of
  the residual variance; after partialing $\{1,\cos M,\sin M\}$, the
  full-systematic recovery gives
- $\eta = -3.84 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($6.22\sigma$).
+ $\eta = -3.84 \times 10^{-4} \pm 6.62 \times 10^{-5}$ ($5.80\sigma$).
  Adding $\cos M$ and $\sin M$ directly to the joint full model gives
- $\eta = -4.33 \times 10^{-4} \pm 6.70 \times 10^{-5}$ ($6.82\sigma$;
+ $\eta = -4.33 \times 10^{-4} \pm 6.70 \times 10^{-5}$ ($6.46\sigma$;
  Keplerian joint-model inclusion proxy). This is an inclusion proxy on post-fit residuals, not a full INPOP or
  DE430 dynamical refit with $\eta$ inside the orbital integrator.
  </p>
